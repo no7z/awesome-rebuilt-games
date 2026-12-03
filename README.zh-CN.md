@@ -227,6 +227,7 @@
 | [大金刚64 · n64hub网页版](#game-dk64-web) | 自行构建 / 在线 | 平台跳跃 |
 | [国际象棋大师9000 · Chessmaster-Web](#game-chessmaster-web) | 自行构建 / 在线 | 策略与塔防 |
 | [骰子骑士 · Dicing Knight原生重编译](#game-dicing-knight) | 自行构建 | 角色扮演 |
+| [尘埃3 完整版 · Apple 芯片兼容启动器](#game-dirt3-mac32) | 下载 / 自行构建 | 赛车与驾驶 |
 
 
 ## 浏览器直接运行
@@ -3674,6 +3675,24 @@
      **所需文件：** 自己的日本版Dicing Knight. .wsc卡带镜像；构建结果含由原作生成的代码，仅供自用。
 
      [**构建说明**](https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md) · [项目源码](https://github.com/aoxzh/dicing-knight-static-recomp)
+
+     [↑ 返回目录](#game-index)
+
+198. <a name="game-dirt3-mac32"></a>**尘埃3 完整版 · Apple 芯片兼容启动器**
+
+     <a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="assets/screenshots/dirt3-aspen-macos.png" width="760" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window"></a>
+
+     <sub>截图由启动器项目在 macOS 上使用实验版 mac32 运行 Aspen 赛事时截取。</sub>
+
+     通过 mac32 动态重编译，在 Apple 芯片 Mac 上运行 Feral Interactive 移植的 32 位 Intel Mac 原版《尘埃3 完整版》。
+
+     **平台：** Apple 芯片，macOS 15 或更新版本，需 Rosetta
+
+     **运行：** 从 Releases 安装启动器，选择已安装的原版 Mac 游戏并点击 Play。Steam 版需要保持 Steam 运行。
+
+     **所需文件：** 自己已安装的 32 位 Mac 版《尘埃3 完整版》。支持的独立版和 Steam 版详见项目 README。
+
+     [**下载和运行指南**](https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/tag/v0.5.2) · [构建说明](https://github.com/PipeKnight/dirt3-apple-silicon-launcher#build-from-source)
 
      [↑ 返回目录](#game-index)
 

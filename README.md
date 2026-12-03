@@ -227,6 +227,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Donkey Kong 64 · n64hub web fork](#game-dk64-web) | Source build / browser | Platformers |
 | [Chessmaster 9000 · Chessmaster-Web](#game-chessmaster-web) | Source build / browser | Strategy &amp; tower defense |
 | [Dicing Knight. · Native recompilation](#game-dicing-knight) | Source build | Role-playing |
+| [DiRT 3 Complete Edition · Apple Silicon compatibility launcher](#game-dirt3-mac32) | Download / source build | Racing &amp; driving |
 
 
 ## Run in browser
@@ -3674,6 +3675,24 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own Japanese Dicing Knight. .wsc cartridge image; the resulting build contains game-derived code and is for personal use.
 
      [**Build instructions**](https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md) · [Project source](https://github.com/aoxzh/dicing-knight-static-recomp)
+
+     [↑ Back to directory](#game-index)
+
+198. <a name="game-dirt3-mac32"></a>**DiRT 3 Complete Edition · Apple Silicon compatibility launcher**
+
+     <a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="assets/screenshots/dirt3-aspen-macos.png" width="760" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window"></a>
+
+     <sub>Captured by the launcher project during an Aspen race on an experimental mac32 build on macOS.</sub>
+
+     Run Feral Interactive’s original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon through mac32 dynamic recompilation.
+
+     **Platforms:** Apple silicon, macOS 15+ with Rosetta
+
+     **Run:** Install the launcher from Releases, then choose your Mac game app and press Play. For the Steam edition, keep Steam running.
+
+     **Required files:** Your own installed 32-bit Mac copy of DiRT 3 Complete Edition. See the supported standalone and Steam builds in the project README.
+
+     [**Download and launch guide**](https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/tag/v0.5.2) · [Build instructions](https://github.com/PipeKnight/dirt3-apple-silicon-launcher#build-from-source)
 
      [↑ Back to directory](#game-index)
 

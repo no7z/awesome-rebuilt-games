@@ -24,6 +24,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [dark-colony-import.jpg](dark-colony-import.jpg) | [原页面 / Original page](https://edulazaro.github.io/open-dark-colony/) | 文件导入页 / File import screen |
 | [deus-ex-aerugo.jpg](deus-ex-aerugo.jpg) | [原页面 / Original page](https://www.youtube.com/watch?v=Bo8tDzzFeDg) | 作者原帖所链接的游戏演示视频缩略图 / Game footage thumbnail from the demo video linked by the author |
 | [diabloweb-entry.jpg](diabloweb-entry.jpg) | [原页面 / Original page](https://d07riv.github.io/diabloweb/) | 文件选择与演示入口 / File selection and demo entry |
+| `dirt3-aspen-macos.png` | [DiRT 3 Launcher project](https://github.com/PipeKnight/dirt3-apple-silicon-launcher) | Aspen gameplay on an experimental mac32 build, captured by the project. |
 | [dino-entry.jpg](dino-entry.jpg) | [原页面 / Original page](https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html) | 演示准备画面 / Demo start screen |
 | [dk64-web-entry.jpg](dk64-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/donkey-kong-64/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [dwasm-entry.jpg](dwasm-entry.jpg) | [原页面 / Original page](https://dwasm.m-h.org.uk/) | 当前演示启动/加载页 / Current demo launcher/loading page |
