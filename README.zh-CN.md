@@ -255,6 +255,7 @@
 | [度假岛 · Holiday Island](#game-holiday-island-port) | 自行构建 | 模拟、经营与建造 |
 | [马克思·佩恩 · WebAssembly 重编译](#game-max-payne-re) | 自行构建 | 射击与弹幕 |
 | [SkyRoads · Definitive](#game-skyroads-definitive) | 自行构建 | 赛车与驾驶 |
+| [尘埃3 完整版 · Apple 芯片兼容启动器](#game-dirt3-mac32) | 下载 / 自行构建 | 赛车与驾驶 |
 
 
 ## 浏览器直接运行
@@ -4206,6 +4207,24 @@
      **所需文件：** 自备欧版 CTR-P-ABEP 修订 0 的已解密 .3ds 文件。可选 DLC 另需自备 CIA 和主机密钥。
 
      [**构建说明**](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself) · [项目源码](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360)
+
+     [↑ 返回目录](#game-index)
+
+226. <a name="game-dirt3-mac32"></a>**尘埃3 完整版 · Apple 芯片兼容启动器**
+
+     <a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="assets/screenshots/dirt3-aspen-macos.png" width="760" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window"></a>
+
+     <sub>截图由启动器项目在 macOS 上使用实验版 mac32 运行 Aspen 赛事时截取。</sub>
+
+     通过 mac32 动态重编译，在 Apple 芯片 Mac 上运行 Feral Interactive 移植的 32 位 Intel Mac 原版《尘埃3 完整版》。
+
+     **平台：** Apple 芯片，macOS 15 或更新版本，需 Rosetta
+
+     **运行：** 从 Releases 安装启动器，选择已安装的原版 Mac 游戏并点击 Play。Steam 版需要保持 Steam 运行。
+
+     **所需文件：** 自己已安装的 32 位 Mac 版《尘埃3 完整版》。支持的独立版和 Steam 版详见项目 README。
+
+     [**下载和运行指南**](https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/tag/v0.5.2) · [构建说明](https://github.com/PipeKnight/dirt3-apple-silicon-launcher#build-from-source)
 
      [↑ 返回目录](#game-index)
 

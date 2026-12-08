@@ -255,6 +255,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Holiday Island · Source Port](#game-holiday-island-port) | Source build | Simulation, management &amp; building |
 | [Max Payne · WebAssembly Recompilation](#game-max-payne-re) | Source build | Shooters &amp; bullet hell |
 | [SkyRoads · Definitive](#game-skyroads-definitive) | Source build | Racing &amp; driving |
+| [DiRT 3 Complete Edition · Apple Silicon compatibility launcher](#game-dirt3-mac32) | Download / source build | Racing &amp; driving |
 
 
 ## Run in browser
@@ -4206,6 +4207,24 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own decrypted European revision 0 cartridge dump (CTR-P-ABEP) as a .3ds. Optional DLC needs your own CIA and console keys.
 
      [**Build instructions**](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself) · [Project source](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360)
+
+     [↑ Back to directory](#game-index)
+
+226. <a name="game-dirt3-mac32"></a>**DiRT 3 Complete Edition · Apple Silicon compatibility launcher**
+
+     <a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="assets/screenshots/dirt3-aspen-macos.png" width="760" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window"></a>
+
+     <sub>Captured by the launcher project during an Aspen race on an experimental mac32 build on macOS.</sub>
+
+     Run Feral Interactive’s original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon through mac32 dynamic recompilation.
+
+     **Platforms:** Apple silicon, macOS 15+ with Rosetta
+
+     **Run:** Install the launcher from Releases, then choose your Mac game app and press Play. For the Steam edition, keep Steam running.
+
+     **Required files:** Your own installed 32-bit Mac copy of DiRT 3 Complete Edition. See the supported standalone and Steam builds in the project README.
+
+     [**Download and launch guide**](https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/tag/v0.5.2) · [Build instructions](https://github.com/PipeKnight/dirt3-apple-silicon-launcher#build-from-source)
 
      [↑ Back to directory](#game-index)
 

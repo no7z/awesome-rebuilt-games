@@ -28,6 +28,7 @@ Local images used by the homepage are listed below with their original pages. Ca
 | [dark-souls-ii-sotfs-android.jpg](dark-souls-ii-sotfs-android.jpg) | [原页面 / Original page](https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/docs/media/screens/03.jpg) | 作者在 AYN Thor 上截取的如蜜场景 / Majula screenshot captured by the author on an AYN Thor |
 | [deus-ex-aerugo.jpg](deus-ex-aerugo.jpg) | [原页面 / Original page](https://www.youtube.com/watch?v=Bo8tDzzFeDg) | 作者原帖所链接的游戏演示视频缩略图 / Game footage thumbnail from the demo video linked by the author |
 | [diabloweb-entry.jpg](diabloweb-entry.jpg) | [原页面 / Original page](https://d07riv.github.io/diabloweb/) | 文件选择与演示入口 / File selection and demo entry |
+| `dirt3-aspen-macos.png` | [DiRT 3 Launcher project](https://github.com/PipeKnight/dirt3-apple-silicon-launcher) | Aspen gameplay on an experimental mac32 build, captured by the project. |
 | [dino-entry.jpg](dino-entry.jpg) | [原页面 / Original page](https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html) | 演示准备画面 / Demo start screen |
 | [dk64-web-entry.jpg](dk64-web-entry.jpg) | [原页面 / Original page](https://n64hub.com/donkey-kong-64/) | 当前网页ROM启动器，未载入游戏文件 / Current browser ROM launcher; no game file loaded |
 | [doom-eternal-recomp.jpg](doom-eternal-recomp.jpg) | [原页面 / Original page](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/docs/screenshot.jpg) | 作者在 Apple M5 上捕获的过场画面 / In-game cutscene captured by the project author on Apple M5 |
