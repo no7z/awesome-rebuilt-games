@@ -6,7 +6,7 @@
 
 [游戏资源获取](RESOURCES.md) · [贡献项目](CONTRIBUTING.md)
 
-225 个展示项目 · 92 个浏览器入口。
+226 个展示项目 · 92 个浏览器入口。
 
 可直接体验的项目与需要自行构建的项目分别展示。构建条目写明平台、构建入口和原版文件要求；自行构建仍可能需要ROM或游戏数据。
 
@@ -255,6 +255,7 @@
 | [度假岛 · Holiday Island](#game-holiday-island-port) | 自行构建 | 模拟、经营与建造 |
 | [马克思·佩恩 · WebAssembly 重编译](#game-max-payne-re) | 自行构建 | 射击与弹幕 |
 | [SkyRoads · Definitive](#game-skyroads-definitive) | 自行构建 | 赛车与驾驶 |
+| [Race Driver: GRID（2008）· DRIG](#game-drig) | 下载 | 竞速与驾驶 |
 
 
 ## 浏览器直接运行
@@ -4206,6 +4207,24 @@
      **所需文件：** 自备欧版 CTR-P-ABEP 修订 0 的已解密 .3ds 文件。可选 DLC 另需自备 CIA 和主机密钥。
 
      [**构建说明**](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself) · [项目源码](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360)
+
+     [↑ 返回目录](#game-index)
+
+226. <a name="game-drig"></a>**Race Driver: GRID（2008）· DRIG**
+
+     <a href="https://github.com/PipeKnight/drig-race-driver"><img src="https://github.com/user-attachments/assets/f46aebc0-85d4-422a-9b75-f2b3b9c99744" width="760" alt="DRIG 项目截图"></a>
+
+     <sub>DRIG 项目截图 <a href="https://github.com/PipeKnight/drig-race-driver">图片来源</a></sub>
+
+     使用 Rust 和 Bevy 重实现原版引擎。单场比赛可以完成，生涯模式和还原度仍在开发中。
+
+     **平台：** Windows、Linux、macOS（Apple Silicon）
+
+     **运行：** 下载对应平台的发行版并启动。若未自动找到原版数据，请根据项目说明指定游戏目录。
+
+     **所需文件：** 自备《Race Driver: GRID》（2008）PC 版游戏文件。
+
+     [**下载**](https://github.com/PipeKnight/drig-race-driver/releases/latest) · [项目源码](https://github.com/PipeKnight/drig-race-driver)
 
      [↑ 返回目录](#game-index)
 
