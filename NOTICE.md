@@ -1,15 +1,15 @@
-# Content and attribution / 版权与来源
+# Third-party notices
 
-Maintained by no7z. Original descriptions, translations, editorial text and code authored for this repository are licensed under the [MIT License](LICENSE). Retain the copyright and permission notices as required by the license when copying or distributing this material.
+This collection's original descriptions, translations and arrangement are licensed under [CC BY 4.0](LICENSE). To reuse them, credit “awesome-rebuilt-games by no7z” and link to this repository. The license does not cover any listed game, linked source project, brand, screenshot or other third-party material.
 
-Games, trademarks, logos, screenshots and upstream projects are excluded from this collection's MIT license. Their respective rights and licenses remain with their owners. Screenshots and page previews illustrate the linked projects; image sources are credited per entry, with local images also listed in the [image credits](assets/screenshots/README.md). This collection grants no blanket permission to reuse third-party material.
+Game names and trademarks belong to their respective owners. Preview images identify the listed projects and retain their owners' rights; each game's page names where its image came from. This collection hosts no game executables, ROMs, disc images or game data. Follow each project's own terms for use of its code, game and assets.
 
-This collection distributes no original game executables, ROMs, disc images or game-data packages. Check the original authors' terms and requirements when using linked projects and content. For attribution or link corrections, or removal requests, identify the entry and supporting details in this repository's [Issues](https://github.com/no7z/awesome-rebuilt-games/issues).
+If you hold rights in a game or image shown here and want it removed or corrected, [open an issue](https://github.com/no7z/awesome-rebuilt-games/issues/new) and we will remove or correct it.
 
 ---
 
-本合集由 no7z 维护。原创介绍、翻译、整理文字及本仓库自行编写的代码采用 [MIT 许可证](LICENSE) 授权。复制或分发这些内容时，请按许可证要求保留版权声明和许可声明。
+本合集原创的介绍、翻译和整理采用 [CC BY 4.0](LICENSE)。转载或改编时请署名“awesome-rebuilt-games by no7z”并附本仓库链接。该许可不替第三方游戏、源码项目、品牌、截图或其他素材重新授权。
 
-游戏、商标、标志、截图及上游项目不属于本合集的 MIT 授权范围，各自权利与许可证仍归原权利人。截图或页面预览用于介绍对应项目；每项保留图片来源，本地图片另见[图源列表](assets/screenshots/README.md)。本合集未取得第三方内容的统一再授权。
+游戏名称、商标和预览图的权利仍归各自权利人。预览图用于识别所列项目，每款游戏的页面都注明了图片来源。本合集不提供原版游戏程序、ROM、光盘镜像或游戏数据。使用游戏、代码或素材时请遵守各项目自己的条款。
 
-本合集不提供原版游戏程序、ROM、光盘镜像或游戏资源下载包。使用所链接的项目和内容时，请查看原作者的许可与运行要求。如需更正署名、链接或请求移除内容，请通过本仓库的 [Issues](https://github.com/no7z/awesome-rebuilt-games/issues) 提供对应条目及依据。
+如果你是这里某款游戏或某张图片的权利人，希望移除或更正，请[开 issue](https://github.com/no7z/awesome-rebuilt-games/issues/new) 告诉我们，我们会移除或更正。
