@@ -6,7 +6,7 @@ Discover decompiled, recompiled, reimplemented and ported games. See images, sup
 
 [Game data sources](RESOURCES.en.md) · [Contribute](CONTRIBUTING.md)
 
-232 showcase projects · 93 browser links.
+233 showcase projects · 93 browser links.
 
 Ready-to-run projects and source builds are listed separately. Build entries state the platforms, instructions and original files required; compiling may still require a ROM or game data.
 
@@ -262,6 +262,7 @@ Today's additions are listed first; the remaining games follow the detail sectio
 | [Max Payne · WebAssembly Recompilation](#game-max-payne-re) | Source build | Shooters &amp; bullet hell |
 | [SkyRoads · Definitive](#game-skyroads-definitive) | Source build | Racing &amp; driving |
 | [New Super Mario Bros. 2 · Xbox 360](#game-new-super-mario-bros-2-xbox-360) | Source build | Platformers |
+| [Race Driver: GRID (2008) · DRIG](#game-drig) | Download | Racing &amp; driving |
 
 
 ## Run in browser
@@ -4339,6 +4340,24 @@ Today's additions are listed first; the remaining games follow the detail sectio
      **Required files:** Your own 1998 retail v1.00 installation, including the original strat.exe. Enable Windows DirectPlay before running.
 
      [**Build instructions**](https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/README.md#building-from-source) · [Project source](https://github.com/rodebest/Stratosphere-Remaster) · [Download release](https://github.com/rodebest/Stratosphere-Remaster/releases/tag/v1.0.0)
+
+     [↑ Back to directory](#game-index)
+
+233. <a name="game-drig"></a>**Race Driver: GRID (2008) · DRIG**
+
+     <a href="https://github.com/PipeKnight/drig-race-driver"><img src="https://github.com/user-attachments/assets/f46aebc0-85d4-422a-9b75-f2b3b9c99744" width="760" alt="Gameplay capture from the DRIG project"></a>
+
+     <sub>Gameplay capture from DRIG <a href="https://github.com/PipeKnight/drig-race-driver">Image source</a></sub>
+
+     An early Rust and Bevy engine reimplementation. Individual races can be played through to the finish; career and fidelity work are ongoing.
+
+     **Platforms:** Windows, Linux, and Apple Silicon macOS.
+
+     **Run:** Download the build for your platform and launch it. If it cannot find the original installation, set the game folder as documented in the project README.
+
+     **Required files:** Your own PC copy of Race Driver: GRID (2008).
+
+     [**Download**](https://github.com/PipeKnight/drig-race-driver/releases/latest) · [Project source](https://github.com/PipeKnight/drig-race-driver)
 
      [↑ Back to directory](#game-index)
 

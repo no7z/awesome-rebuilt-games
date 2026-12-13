@@ -6,7 +6,7 @@
 
 [游戏资源获取](RESOURCES.md) · [贡献项目](CONTRIBUTING.md)
 
-232 个展示项目 · 93 个浏览器入口。
+233 个展示项目 · 93 个浏览器入口。
 
 可直接体验的项目与需要自行构建的项目分别展示。构建条目写明平台、构建入口和原版文件要求；自行构建仍可能需要ROM或游戏数据。
 
@@ -262,6 +262,7 @@
 | [马克思·佩恩 · WebAssembly 重编译](#game-max-payne-re) | 自行构建 | 射击与弹幕 |
 | [SkyRoads · Definitive](#game-skyroads-definitive) | 自行构建 | 赛车与驾驶 |
 | [新 超级马力欧兄弟 2 · Xbox 360](#game-new-super-mario-bros-2-xbox-360) | 自行构建 | 平台跳跃 |
+| [Race Driver: GRID（2008）· DRIG](#game-drig) | 下载 | 竞速与驾驶 |
 
 
 ## 浏览器直接运行
@@ -4339,6 +4340,24 @@
      **所需文件：** 自备 1998 年零售 v1.00 安装数据，包括原版 strat.exe。运行时需启用 Windows DirectPlay。
 
      [**构建说明**](https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/README.md#building-from-source) · [项目源码](https://github.com/rodebest/Stratosphere-Remaster) · [下载发布包](https://github.com/rodebest/Stratosphere-Remaster/releases/tag/v1.0.0)
+
+     [↑ 返回目录](#game-index)
+
+233. <a name="game-drig"></a>**Race Driver: GRID（2008）· DRIG**
+
+     <a href="https://github.com/PipeKnight/drig-race-driver"><img src="https://github.com/user-attachments/assets/f46aebc0-85d4-422a-9b75-f2b3b9c99744" width="760" alt="DRIG 项目截图"></a>
+
+     <sub>DRIG 项目截图 <a href="https://github.com/PipeKnight/drig-race-driver">图片来源</a></sub>
+
+     使用 Rust 和 Bevy 重实现原版引擎。单场比赛可以完成，生涯模式和还原度仍在开发中。
+
+     **平台：** Windows、Linux、macOS（Apple Silicon）
+
+     **运行：** 下载对应平台的发行版并启动。若未自动找到原版数据，请根据项目说明指定游戏目录。
+
+     **所需文件：** 自备《Race Driver: GRID》（2008）PC 版游戏文件。
+
+     [**下载**](https://github.com/PipeKnight/drig-race-driver/releases/latest) · [项目源码](https://github.com/PipeKnight/drig-race-driver)
 
      [↑ 返回目录](#game-index)
 
