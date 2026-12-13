@@ -6,7 +6,7 @@
 
 [游戏资源获取](RESOURCES.md) · [贡献项目](CONTRIBUTING.md)
 
-226 个展示项目 · 92 个浏览器入口。
+233 个展示项目 · 93 个浏览器入口。
 
 可直接体验的项目与需要自行构建的项目分别展示。构建条目写明平台、构建入口和原版文件要求；自行构建仍可能需要ROM或游戏数据。
 
@@ -16,15 +16,17 @@
 
 今日新增单列，其余按正文分类排列；点击游戏名称跳转到下方详情。
 
-### 今日更新（2026-12-08）
+### 今日更新（2026-12-13）
 
 | 游戏 | 运行方式 | 玩法说明 |
 | --- | --- | --- |
-| [黑暗之魂 II：原罪学者 · Android](#game-dark-souls-ii-sotfs-android) | 自行构建 | 角色扮演 |
-| [十字军战士：无悔](#game-crusader-no-regret-reimplementation) | 自行构建 | 射击与弹幕 |
-| [爆丸：战斗斗士 · PS3 重编译](#game-bakugan-battle-brawlers-ps3-recomp) | 自行构建 | 角色扮演 |
-| [极品飞车：最高通缉 U · Zen](#game-need-for-speed-most-wanted-u-zen) | 自行构建 | 赛车与驾驶 |
-| [新 超级马力欧兄弟 2 · Xbox 360](#game-new-super-mario-bros-2-xbox-360) | 自行构建 | 平台跳跃 |
+| [侠盗猎车手 2 · reG2](#game-grand-theft-auto-2-reg2) | 自行构建 / 在线 | 动作与冒险 |
+| [极品飞车 III：热力追踪](#game-need-for-speed-iii-hot-pursuit-recomp) | 自行构建 | 赛车与驾驶 |
+| [日落骑士 · 原生移植](#game-sunset-riders-native) | 自行构建 | 射击与弹幕 |
+| [寂静岭 · Rust 重制](#game-silent-hill-rust-remaster) | 自行构建 | 动作与冒险 |
+| [极品飞车：热力追踪 2 · 网页构建](#game-need-for-speed-hot-pursuit-2-web-build) | 自行构建 | 赛车与驾驶 |
+| [死亡之屋 · 本地网页构建](#game-house-of-the-dead-local-web-recomp) | 自行构建 | 射击与弹幕 |
+| [Stratosphere: Conquest of the Skies](#game-stratosphere-conquest-of-the-skies) | 自行构建 | 策略与塔防 |
 
 ### 在线运行
 
@@ -194,6 +196,7 @@
 | [F-Zero · F-Zero Forever](#game-fzero-forever) | 自行构建 | 赛车与驾驶 |
 | [DX-Ball 1.07](#game-dx-ball) | 自行构建 | 益智与休闲 |
 | [007：一切或一无所有 · PC 重编译](#game-007-eon) | 自行构建 | 动作与冒险 |
+| [黑暗之魂 II：原罪学者 · Android](#game-dark-souls-ii-sotfs-android) | 自行构建 | 角色扮演 |
 | [塞尔达传说：御天之剑 HD · SkywardRecomp](#game-skyward-sword-hd-recomp) | 自行构建 | 动作与冒险 |
 | [奥丁领域：里普特拉西尔 · PC移植](#game-odin-sphere-pc) | 自行构建 | 角色扮演 |
 | [极品飞车：特别版 · Spirited Drive](#game-spirited-drive) | 自行构建 | 赛车与驾驶 |
@@ -202,6 +205,7 @@
 | [杀戮地带3 · Project Helghast 早期移植](#game-killzone3-helghast) | 自行构建 | 射击与弹幕 |
 | [特技赛车 · Stunts HD](#game-stunts-hd) | 自行构建 / 在线 | 赛车与驾驶 |
 | [一级方程式冠军版 · F1 CE Recomp](#game-f1-ce-recomp) | 自行构建 | 赛车与驾驶 |
+| [十字军战士：无悔](#game-crusader-no-regret-reimplementation) | 自行构建 | 射击与弹幕 |
 | [Baroque · 原生 PC 移植](#game-baroque-native) | 自行构建 | 角色扮演 |
 | [极品飞车：卡本峡谷 · SpeedBreaker Carbon](#game-speedbreaker-carbon) | 自行构建 | 赛车与驾驶 |
 | [乐雅传说 · Legend of Legaia](#game-legaia) | 自行构建 / 在线 | 角色扮演 |
@@ -214,6 +218,7 @@
 | [跑车浪漫旅 4 · ReGPU](#game-gran-turismo-4-regpu) | 自行构建 | 赛车与驾驶 |
 | [世嘉索尼克刺猬 · 原生移植](#game-segasonic-native) | 自行构建 | 平台跳跃 |
 | [X战警2：克隆人战争 · XMen2 PC](#game-xmen2-pc) | 自行构建 | 动作与冒险 |
+| [爆丸：战斗斗士 · PS3 重编译](#game-bakugan-battle-brawlers-ps3-recomp) | 自行构建 | 角色扮演 |
 | [镜之边缘 iPad版 · Glassline](#game-glassline) | 自行构建 | 平台跳跃 |
 | [杰克与达斯特三部曲 · Precursor](#game-precursor) | 自行构建 | 平台跳跃 |
 | [格兰蒂亚3 · PC重编译](#game-grandia3-pc) | 自行构建 | 角色扮演 |
@@ -244,6 +249,7 @@
 | [披头士：摇滚乐队 · 重编译](#game-the-beatles-rock-band-recomp) | 自行构建 | 音乐节奏 |
 | [松鼠库克：倒霉的一天 · n64hub网页版](#game-conker-web) | 自行构建 / 在线 | 平台跳跃 |
 | [暗黑破坏神2 · Rust/WASM原型](#game-diablo2-rust-wasm) | 自行构建 | 角色扮演 |
+| [极品飞车：最高通缉 U · Zen](#game-need-for-speed-most-wanted-u-zen) | 自行构建 | 赛车与驾驶 |
 | [Open Dark Colony](#game-dark-colony) | 自行构建 / 在线 | 策略与塔防 |
 | [命令与征服：将军绝命时刻 · GeneralsX Web](#game-web-generalsx) | 自行构建 / 在线 | 策略与塔防 |
 | [魔兽世界：影牙城堡 · 单机演示](#game-wow-shadowfang-slice) | 自行构建 | 角色扮演 |
@@ -255,6 +261,7 @@
 | [度假岛 · Holiday Island](#game-holiday-island-port) | 自行构建 | 模拟、经营与建造 |
 | [马克思·佩恩 · WebAssembly 重编译](#game-max-payne-re) | 自行构建 | 射击与弹幕 |
 | [SkyRoads · Definitive](#game-skyroads-definitive) | 自行构建 | 赛车与驾驶 |
+| [新 超级马力欧兄弟 2 · Xbox 360](#game-new-super-mario-bros-2-xbox-360) | 自行构建 | 平台跳跃 |
 | [Race Driver: GRID（2008）· DRIG](#game-drig) | 下载 | 竞速与驾驶 |
 
 
@@ -2286,7 +2293,25 @@
 
      [↑ 返回目录](#game-index)
 
-119. <a name="game-doaxvb-native"></a>**死或生：沙滩排球 · 原生移植**
+119. <a name="game-grand-theft-auto-2-reg2"></a>**侠盗猎车手 2 · reG2**
+
+     <a href="https://github.com/reG2-project/reG2/blob/v0.9.1/port/README.md"><img src="assets/screenshots/grand-theft-auto-2-reg2.png" width="760" alt="作者发布的市中心夜景游戏画面"></a>
+
+     <sub>作者发布的市中心夜景游戏画面 <a href="https://github.com/reG2-project/reG2/blob/v0.9.1/docs/images/pc_night_street.png">图片来源</a></sub>
+
+     在俯视城市中驾车、接任务并与帮派周旋。移植加入可选的光照、宽屏和联机。
+
+     **平台：** 浏览器、Windows 10+、Linux、macOS 11+、Android 8+（ARM64）
+
+     **运行：** 网页打开后选择自己的 GTA2 文件。桌面及 Android 使用对应的发布包。桌面源码按指南用 Clang、CMake、Ninja 和 SDL3 构建。
+
+     **所需文件：** 自备 PC 版 GTA2 安装目录、原版光盘镜像或 Rockstar Classics 2004 安装包。网页端在本地导入。
+
+     [**构建说明**](https://github.com/reG2-project/reG2/blob/v0.9.1/port/README.md) · [项目源码](https://github.com/reG2-project/reG2) · [在线入口 · 查看文件要求](https://reg2-project.github.io/reG2/play/) · [下载发布包](https://github.com/reG2-project/reG2/releases/tag/v0.9.1)
+
+     [↑ 返回目录](#game-index)
+
+120. <a name="game-doaxvb-native"></a>**死或生：沙滩排球 · 原生移植**
 
      <a href="https://github.com/NoRain211/doaxvb-re/blob/main/docs/building.md"><img src="https://github.com/NoRain211/doaxvb-re/releases/download/readme-media/doaxbv-match.jpg" width="760" alt="上游README提供的原生移植排球比赛画面"></a>
 
@@ -2304,7 +2329,7 @@
 
      [↑ 返回目录](#game-index)
 
-120. <a name="game-halo-3-summers-port"></a>**光环 3 · 原生移植**
+121. <a name="game-halo-3-summers-port"></a>**光环 3 · 原生移植**
 
      <a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/screenshots/halo-3-summers-port.jpg" width="760" alt="作者发布的 PC 移植标题菜单"></a>
 
@@ -2322,7 +2347,7 @@
 
      [↑ 返回目录](#game-index)
 
-121. <a name="game-goldenballoon"></a>**迪迪金刚赛车 · Golden Balloon**
+122. <a name="game-goldenballoon"></a>**迪迪金刚赛车 · Golden Balloon**
 
      <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/screenshots/goldenballoon-entry.jpg" width="760" alt="当前ROM导入页"></a>
 
@@ -2340,7 +2365,7 @@
 
      [↑ 返回目录](#game-index)
 
-122. <a name="game-open1560"></a>**疯狂都市 · Open1560**
+123. <a name="game-open1560"></a>**疯狂都市 · Open1560**
 
      <a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/0x1F9F1/Open1560/master/extra/preview.png" width="760" alt="上游城市驾驶预览"></a>
 
@@ -2358,7 +2383,7 @@
 
      [↑ 返回目录](#game-index)
 
-123. <a name="game-troyedwardsjr-z2rs"></a>**塞尔达传说II：林克的冒险 · z2rs**
+124. <a name="game-troyedwardsjr-z2rs"></a>**塞尔达传说II：林克的冒险 · z2rs**
 
      <a href="https://github.com/troyedwardsjr/z2rs/blob/main/README.md"><img src="assets/screenshots/z2rs-import.jpg" width="760" alt="ROM导入页"></a>
 
@@ -2376,7 +2401,7 @@
 
      [↑ 返回目录](#game-index)
 
-124. <a name="game-dune-dynasty"></a>**沙丘2 · Dune Dynasty**
+125. <a name="game-dune-dynasty"></a>**沙丘2 · Dune Dynasty**
 
      <a href="https://github.com/gameflorist/dunedynasty/blob/master/README.md"><img src="https://raw.githubusercontent.com/gameflorist/dunedynasty/master/docs/screenshots.jpg" width="760" alt="上游战斗与菜单截图拼图"></a>
 
@@ -2394,7 +2419,7 @@
 
      [↑ 返回目录](#game-index)
 
-125. <a name="game-tekken-tag2-shihab"></a>**铁拳TT2 · Shihab PC移植**
+126. <a name="game-tekken-tag2-shihab"></a>**铁拳TT2 · Shihab PC移植**
 
      <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/shihabal3amri/tekken-tag-tournament-2-pc/main/.github/assets/screens/00-hero-lei-china.jpg" width="760" alt="上游对战截图"></a>
 
@@ -2412,7 +2437,7 @@
 
      [↑ 返回目录](#game-index)
 
-126. <a name="game-gravity-rush2-pc"></a>**重力异想世界2 · 原生PC移植**
+127. <a name="game-gravity-rush2-pc"></a>**重力异想世界2 · 原生PC移植**
 
      <a href="https://github.com/HayatoG/gr2_pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/HayatoG/gr2_pc/main/docs/screenshots/04-gameplay.jpg" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -2430,7 +2455,7 @@
 
      [↑ 返回目录](#game-index)
 
-127. <a name="game-witch-time"></a>**猎天使魔女3 · Witch Time**
+128. <a name="game-witch-time"></a>**猎天使魔女3 · Witch Time**
 
      <a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="https://github.com/user-attachments/assets/a8e4d26b-d997-4f93-b4a9-fbc1f44bf7d5" width="760" alt="上游用户图形问题报告中的过场画面"></a>
 
@@ -2448,7 +2473,7 @@
 
      [↑ 返回目录](#game-index)
 
-128. <a name="game-gow-native-pc"></a>**战神 · Native PC**
+129. <a name="game-gow-native-pc"></a>**战神 · Native PC**
 
      <a href="https://github.com/Vnnc1/gow-native-pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/cd034304-aac9-4815-8b40-e97e50624e7f" width="760" alt="上游用户问题中的编译准备界面，非游戏画面"></a>
 
@@ -2466,7 +2491,7 @@
 
      [↑ 返回目录](#game-index)
 
-129. <a name="game-wipeout-pc"></a>**反重力赛车：欧米伽合集 · PC移植**
+130. <a name="game-wipeout-pc"></a>**反重力赛车：欧米伽合集 · PC移植**
 
      <a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/6e48d167-094c-4a1f-83ef-49d53bd3e383" width="760" alt="上游问题报告中的PS4模式画面对比"></a>
 
@@ -2484,7 +2509,7 @@
 
      [↑ 返回目录](#game-index)
 
-130. <a name="game-aoe-free-remake"></a>**帝国时代 / 罗马复兴 · 基础玩法重实现**
+131. <a name="game-aoe-free-remake"></a>**帝国时代 / 罗马复兴 · 基础玩法重实现**
 
      <a href="https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md"><img src="https://github.com/FolkertVanVerseveld/aoe/assets/5989565/4920f958-da29-44fd-a263-7ab0d5d9a5f6" width="760" alt="上游README中的基础地图画面"></a>
 
@@ -2502,7 +2527,7 @@
 
      [↑ 返回目录](#game-index)
 
-131. <a name="game-weeping-empire"></a>**塞尔达传说：王国之泪 · Weeping of the Empire**
+132. <a name="game-weeping-empire"></a>**塞尔达传说：王国之泪 · Weeping of the Empire**
 
      <a href="https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md"><img src="https://github.com/daniel-madrid-07/weeping-of-the-empire/releases/download/v0.1.1/screenshot-gliding.jpg" width="760" alt="作者开发构建的滑翔画面，非本合集实测"></a>
 
@@ -2520,7 +2545,7 @@
 
      [↑ 返回目录](#game-index)
 
-132. <a name="game-gow2-santi"></a>**战争机器2 · gow2-recomp**
+133. <a name="game-gow2-santi"></a>**战争机器2 · gow2-recomp**
 
      <a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="https://raw.githubusercontent.com/santiquiroz/gears-of-war-2-pc-port/master/docs/screenshots/act1-jacintomed.jpg" width="760" alt="上游项目展示的Act1医院战斗画面"></a>
 
@@ -2538,7 +2563,7 @@
 
      [↑ 返回目录](#game-index)
 
-133. <a name="game-soulcalibur2-recomp"></a>**灵魂能力 II · Soulcalibur II Recomp**
+134. <a name="game-soulcalibur2-recomp"></a>**灵魂能力 II · Soulcalibur II Recomp**
 
      <a href="https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md#building-macos"><img src="assets/screenshots/soulcalibur2-recomp.jpg" width="760" alt="上游提供的平八对 Spawn 游戏画面"></a>
 
@@ -2556,7 +2581,7 @@
 
      [↑ 返回目录](#game-index)
 
-134. <a name="game-mcla-renan"></a>**湾岸午夜俱乐部：洛杉矶完整版 · Renan分支**
+135. <a name="game-mcla-renan"></a>**湾岸午夜俱乐部：洛杉矶完整版 · Renan分支**
 
      <a href="https://github.com/RenanQueiroz/mcla-recomp/blob/main/docs/building.md"><img src="https://github.com/user-attachments/assets/4b884999-5ada-4c1d-8443-bb248e4ce0c3" width="760" alt="上游用户提供的启动器设置界面，非游戏画面"></a>
 
@@ -2574,7 +2599,7 @@
 
      [↑ 返回目录](#game-index)
 
-135. <a name="game-phantom-hourglass-recomp"></a>**塞尔达传说：幻影沙漏 · Phantom Hourglass Recomp**
+136. <a name="game-phantom-hourglass-recomp"></a>**塞尔达传说：幻影沙漏 · Phantom Hourglass Recomp**
 
      <a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building"><img src="assets/screenshots/phantom-hourglass-recomp.jpg" width="760" alt="项目作者发布的神殿实机画面"></a>
 
@@ -2592,7 +2617,7 @@
 
      [↑ 返回目录](#game-index)
 
-136. <a name="game-th08"></a>**东方永夜抄 TH08**
+137. <a name="game-th08"></a>**东方永夜抄 TH08**
 
      <a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08-web/main/resources/th08-web-social-preview.jpg" width="760" alt="上游标题预览"></a>
 
@@ -2610,7 +2635,7 @@
 
      [↑ 返回目录](#game-index)
 
-137. <a name="game-magic-carpet2-hd"></a>**魔毯2 · Magic Carpet 2 HD**
+138. <a name="game-magic-carpet2-hd"></a>**魔毯2 · Magic Carpet 2 HD**
 
      <a href="https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md"><img src="https://github.com/user-attachments/assets/c6507af5-3be5-4a24-806f-9bb5338ece3b" width="760" alt="上游Configurator启动器界面，非游戏截图"></a>
 
@@ -2628,7 +2653,7 @@
 
      [↑ 返回目录](#game-index)
 
-138. <a name="game-prime-remastered"></a>**密特罗德Prime复刻版 · PrimeRecomp**
+139. <a name="game-prime-remastered"></a>**密特罗德Prime复刻版 · PrimeRecomp**
 
      <a href="https://github.com/gminustwo/primerecomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/gminustwo/primerecomp/main/docs/landing_site.jpg" width="760" alt="上游项目的塔隆IV着陆点游戏画面"></a>
 
@@ -2646,7 +2671,7 @@
 
      [↑ 返回目录](#game-index)
 
-139. <a name="game-007-frwl-xbe"></a>**007：来自俄罗斯的爱情 · Xbox重编译**
+140. <a name="game-007-frwl-xbe"></a>**007：来自俄罗斯的爱情 · Xbox重编译**
 
      <a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/363e9317-6e84-47c4-882f-de36724157ce" width="760" alt="上游README中的重编译设置界面"></a>
 
@@ -2664,7 +2689,7 @@
 
      [↑ 返回目录](#game-index)
 
-140. <a name="game-timesplitters-fp"></a>**时空分裂者：未来完美 · Recomp**
+141. <a name="game-timesplitters-fp"></a>**时空分裂者：未来完美 · Recomp**
 
      <a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="https://raw.githubusercontent.com/TheDoffman/timesplitters-future-perfect-pc/main/docs/assets/gameplay-story1.jpg" width="760" alt="上游v0.3.2故事模式游戏画面"></a>
 
@@ -2682,7 +2707,7 @@
 
      [↑ 返回目录](#game-index)
 
-141. <a name="game-brawl-recompiled"></a>**任天堂明星大乱斗X · Brawl Recompiled**
+142. <a name="game-brawl-recompiled"></a>**任天堂明星大乱斗X · Brawl Recompiled**
 
      <a href="https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/BrawlRecompiled/master/screenshots/05_castle_siege.jpg" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -2700,7 +2725,7 @@
 
      [↑ 返回目录](#game-index)
 
-142. <a name="game-soul-sacrifice-delta-recomp"></a>**灵魂献祭 Delta · ss-delta**
+143. <a name="game-soul-sacrifice-delta-recomp"></a>**灵魂献祭 Delta · ss-delta**
 
      <a href="https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md"><img src="assets/screenshots/soul-sacrifice-delta-recomp.jpg" width="760" alt="项目官网提供的月下任务场景截图"></a>
 
@@ -2718,7 +2743,7 @@
 
      [↑ 返回目录](#game-index)
 
-143. <a name="game-medievil-dans-revival"></a>**骷髅战士 · Dan’s Revival**
+144. <a name="game-medievil-dans-revival"></a>**骷髅战士 · Dan’s Revival**
 
      <a href="https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/README.md#building-from-source"><img src="assets/screenshots/medievil-dans-revival.jpg" width="760" alt="项目作者发布的墓园关卡截图"></a>
 
@@ -2736,7 +2761,7 @@
 
      [↑ 返回目录](#game-index)
 
-144. <a name="game-chupathingy"></a>**光环：战斗进化 · Chupathingy**
+145. <a name="game-chupathingy"></a>**光环：战斗进化 · Chupathingy**
 
      <a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="https://raw.githubusercontent.com/ChupathingyCE/chupathingyce/main/docs/screenshots/lobby.jpg" width="760" alt="上游多人大厅截图"></a>
 
@@ -2754,7 +2779,7 @@
 
      [↑ 返回目录](#game-index)
 
-145. <a name="game-pyrrhus"></a>**杀戮地带 2 · Project Pyrrhus**
+146. <a name="game-pyrrhus"></a>**杀戮地带 2 · Project Pyrrhus**
 
      <a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/screenshots/pyrrhus.png" width="760" alt="上游在 Proton 下运行首关科林斯河的画面"></a>
 
@@ -2772,7 +2797,7 @@
 
      [↑ 返回目录](#game-index)
 
-146. <a name="game-openmerc"></a>**雇佣兵 · openMERC**
+147. <a name="game-openmerc"></a>**雇佣兵 · openMERC**
 
      <a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/screenshots/openmerc.jpg" width="760" alt="项目作者发布的东京场景和玻璃雨滴效果截图"></a>
 
@@ -2790,7 +2815,7 @@
 
      [↑ 返回目录](#game-index)
 
-147. <a name="game-fallout-2-touch"></a>**辐射 2 · F2 Touch**
+148. <a name="game-fallout-2-touch"></a>**辐射 2 · F2 Touch**
 
      <a href="https://github.com/imbaner/fallout2-ce-mobile/blob/v1.3.0-mobile.12/os/web/README.md"><img src="assets/screenshots/fallout-2-touch.jpg" width="760" alt="项目作者发布的双栏物品栏画面"></a>
 
@@ -2808,7 +2833,7 @@
 
      [↑ 返回目录](#game-index)
 
-148. <a name="game-weltall"></a>**异度装甲 · Weltall**
+149. <a name="game-weltall"></a>**异度装甲 · Weltall**
 
      <a href="https://github.com/Roman215/Weltall/blob/main/README.md"><img src="https://github.com/user-attachments/assets/e55e7862-49ae-46b5-ba14-9b5ad9727418" width="760" alt="上游用户颜色问题报告中的机甲对话画面"></a>
 
@@ -2826,7 +2851,7 @@
 
      [↑ 返回目录](#game-index)
 
-149. <a name="game-need-for-speed-underground-2-revived-android"></a>**极品飞车：地下狂飙 2 · Revived Android**
+150. <a name="game-need-for-speed-underground-2-revived-android"></a>**极品飞车：地下狂飙 2 · Revived Android**
 
      <a href="https://github.com/mininxd/NFSU2-Revived-Android/blob/v1.1.beta1/README.md#building-from-source"><img src="assets/screenshots/need-for-speed-underground-2-revived-android.png" width="760" alt="作者发布的 Android 夜间竞速画面"></a>
 
@@ -2844,7 +2869,7 @@
 
      [↑ 返回目录](#game-index)
 
-150. <a name="game-echoes-unbound"></a>**密特罗德Prime 2：回声 · Echoes Unbound**
+151. <a name="game-echoes-unbound"></a>**密特罗德Prime 2：回声 · Echoes Unbound**
 
      <a href="https://github.com/Odrannnn/MetroidPrime2Port/blob/port/README.md"><img src="https://github.com/user-attachments/assets/efe38067-cc57-4ac1-b78c-dc155d4c3978" width="760" alt="上游用户反馈中的游戏画面"></a>
 
@@ -2862,7 +2887,7 @@
 
      [↑ 返回目录](#game-index)
 
-151. <a name="game-openswos"></a>**Sensible World of Soccer · OpenSWOS**
+152. <a name="game-openswos"></a>**Sensible World of Soccer · OpenSWOS**
 
      <a href="https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/BUILDING.md"><img src="assets/screenshots/openswos.png" width="760" alt="项目作者发布的看台视角比赛截图"></a>
 
@@ -2880,7 +2905,7 @@
 
      [↑ 返回目录](#game-index)
 
-152. <a name="game-rekhcom"></a>**王国之心：记忆之链 · ReKHCoM**
+153. <a name="game-rekhcom"></a>**王国之心：记忆之链 · ReKHCoM**
 
      <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="https://raw.githubusercontent.com/MatyMeatBoy/ReKHCoM/main/docs/screenshots/battle.png" width="760" alt="作者提供的项目画面"></a>
 
@@ -2898,7 +2923,7 @@
 
      [↑ 返回目录](#game-index)
 
-153. <a name="game-code-veronica-ps3-recomp"></a>**生化危机：代号维罗妮卡X · PS3重编译**
+154. <a name="game-code-veronica-ps3-recomp"></a>**生化危机：代号维罗妮卡X · PS3重编译**
 
      <a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md"><img src="https://raw.githubusercontent.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/code-veronica/docs/images/gameplay-claire-red-room.jpg" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -2916,7 +2941,7 @@
 
      [↑ 返回目录](#game-index)
 
-154. <a name="game-cps2-recomp"></a>**卡普空街机重编译 · CPS-2 Recomp**
+155. <a name="game-cps2-recomp"></a>**卡普空街机重编译 · CPS-2 Recomp**
 
      <a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/tmcleroy/cps2recomp/main/docs/screenshots/sfa2/training.png" width="760" alt="上游项目提供的Street Fighter Alpha2训练画面"></a>
 
@@ -2934,7 +2959,7 @@
 
      [↑ 返回目录](#game-index)
 
-155. <a name="game-smash4pc"></a>**任天堂明星大乱斗 for Wii U · Smash 4 PC**
+156. <a name="game-smash4pc"></a>**任天堂明星大乱斗 for Wii U · Smash 4 PC**
 
      <a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/Smash4PC/main/screenshots/match.jpg" width="760" alt="上游项目的路易吉洋馆训练场景"></a>
 
@@ -2952,7 +2977,7 @@
 
      [↑ 返回目录](#game-index)
 
-156. <a name="game-nfsu2-mac"></a>**极品飞车：地下狂飙2 · Apple Silicon移植**
+157. <a name="game-nfsu2-mac"></a>**极品飞车：地下狂飙2 · Apple Silicon移植**
 
      <a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/TalhaMudo/NFSU2Recomp/main/screenshots/selected/27_20260924_current-race.jpg" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -2970,7 +2995,7 @@
 
      [↑ 返回目录](#game-index)
 
-157. <a name="game-fzero-forever"></a>**F-Zero · F-Zero Forever**
+158. <a name="game-fzero-forever"></a>**F-Zero · F-Zero Forever**
 
      <a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/RetroPortingToolKit/FZeroSNESRecomp/main/docs/screenshots/bs-forest-iii-race-21x9.png" width="760" alt="上游展示的BS F-Zero扩展赛道画面"></a>
 
@@ -2988,7 +3013,7 @@
 
      [↑ 返回目录](#game-index)
 
-158. <a name="game-dx-ball"></a>**DX-Ball 1.07**
+159. <a name="game-dx-ball"></a>**DX-Ball 1.07**
 
      <a href="https://github.com/N0zoM1z0/dx-ball/blob/main/docs/BUILD.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/dx-ball/main/resources/dxball-title.png" width="760" alt="上游标题画面"></a>
 
@@ -3006,7 +3031,7 @@
 
      [↑ 返回目录](#game-index)
 
-159. <a name="game-007-eon"></a>**007：一切或一无所有 · PC 重编译**
+160. <a name="game-007-eon"></a>**007：一切或一无所有 · PC 重编译**
 
      <a href="https://github.com/hk21x/007eon-recomp/blob/main/README.md#building-from-source-developers"><img src="assets/screenshots/007-eon.jpg" width="760" alt="上游 README 的 PC 移植标题图"></a>
 
@@ -3024,7 +3049,7 @@
 
      [↑ 返回目录](#game-index)
 
-160. <a name="game-dark-souls-ii-sotfs-android"></a>**黑暗之魂 II：原罪学者 · Android**
+161. <a name="game-dark-souls-ii-sotfs-android"></a>**黑暗之魂 II：原罪学者 · Android**
 
      <a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/README.md#building-from-source"><img src="assets/screenshots/dark-souls-ii-sotfs-android.jpg" width="760" alt="作者在 AYN Thor 上截取的如蜜场景"></a>
 
@@ -3042,7 +3067,7 @@
 
      [↑ 返回目录](#game-index)
 
-161. <a name="game-skyward-sword-hd-recomp"></a>**塞尔达传说：御天之剑 HD · SkywardRecomp**
+162. <a name="game-skyward-sword-hd-recomp"></a>**塞尔达传说：御天之剑 HD · SkywardRecomp**
 
      <a href="https://github.com/Ramasanjaya22/SkywardRecomp/blob/v0.8.8/docs/BUILD-windows.md"><img src="assets/screenshots/skyward-sword-hd-recomp.jpg" width="760" alt="项目作者发布的费罗尼森林战斗画面"></a>
 
@@ -3060,7 +3085,7 @@
 
      [↑ 返回目录](#game-index)
 
-162. <a name="game-odin-sphere-pc"></a>**奥丁领域：里普特拉西尔 · PC移植**
+163. <a name="game-odin-sphere-pc"></a>**奥丁领域：里普特拉西尔 · PC移植**
 
      <a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/5a94903d-2680-4679-9098-6cb0cb305b8b" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -3078,7 +3103,7 @@
 
      [↑ 返回目录](#game-index)
 
-163. <a name="game-spirited-drive"></a>**极品飞车：特别版 · Spirited Drive**
+164. <a name="game-spirited-drive"></a>**极品飞车：特别版 · Spirited Drive**
 
      <a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/screenshots/spirited-drive.png" width="760" alt="项目官网提供的红色 Ferrari 512 TR 竞速画面"></a>
 
@@ -3096,7 +3121,7 @@
 
      [↑ 返回目录](#game-index)
 
-164. <a name="game-tmnt-port"></a>**忍者神龟（1989街机）· Native Port**
+165. <a name="game-tmnt-port"></a>**忍者神龟（1989街机）· Native Port**
 
      <a href="https://github.com/cheviman/tmnt-port/blob/main/README.md#building-it"><img src="assets/screenshots/tmnt-port.png" width="760" alt="上游提供的四人街头游戏画面"></a>
 
@@ -3114,7 +3139,7 @@
 
      [↑ 返回目录](#game-index)
 
-165. <a name="game-torchlight-rekindled"></a>**火炬之光 · Rekindled**
+166. <a name="game-torchlight-rekindled"></a>**火炬之光 · Rekindled**
 
      <a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="https://raw.githubusercontent.com/GreenSwampDweller/torchlight-rekindled/main/android.jpg" width="760" alt="上游项目提供的Android矿洞画面"></a>
 
@@ -3132,7 +3157,7 @@
 
      [↑ 返回目录](#game-index)
 
-166. <a name="game-killzone3-helghast"></a>**杀戮地带3 · Project Helghast 早期移植**
+167. <a name="game-killzone3-helghast"></a>**杀戮地带3 · Project Helghast 早期移植**
 
      <a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="https://raw.githubusercontent.com/undecuple/project-helghast/main/docs/screenshots/20261027-191315Z_kz3-frozen-shores-firefight.webp" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -3150,7 +3175,7 @@
 
      [↑ 返回目录](#game-index)
 
-167. <a name="game-stunts-hd"></a>**特技赛车 · Stunts HD**
+168. <a name="game-stunts-hd"></a>**特技赛车 · Stunts HD**
 
      <a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="https://raw.githubusercontent.com/mr-finster/stunts-hd/main/stunts/logo-hd.png" width="760" alt="项目标题预览"></a>
 
@@ -3168,7 +3193,25 @@
 
      [↑ 返回目录](#game-index)
 
-168. <a name="game-f1-ce-recomp"></a>**一级方程式冠军版 · F1 CE Recomp**
+169. <a name="game-need-for-speed-iii-hot-pursuit-recomp"></a>**极品飞车 III：热力追踪**
+
+     <a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/screenshots/need-for-speed-iii-hot-pursuit-recomp.png" width="760" alt="作者发布的 PS3 赛事画面"></a>
+
+     <sub>作者发布的 PS3 赛事画面 <a href="https://github.com/Buyukcaglar/NFS3/blob/media/screenshots/nfs3-ps3.png">图片来源</a></sub>
+
+     在公路赛道上竞速并躲避警车。重编译将 PC 版带到 Windows、PS3 和 PS Vita。
+
+     **平台：** Windows 10+ x64、支持自制程序的 PS3 和 PS Vita
+
+     **运行：** 先按指南给 PC 游戏应用 Modern Patch，再用对应发布包加载。源码构建用 Python、C/C++ 工具链和平台 SDK。
+
+     **所需文件：** 自备 PC 版安装数据或光盘，以及 VEG Modern Patch v1.6.1。
+
+     [**构建说明**](https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md) · [项目源码](https://github.com/Buyukcaglar/NFS3) · [下载发布包](https://github.com/Buyukcaglar/NFS3/releases/tag/v1.3.1)
+
+     [↑ 返回目录](#game-index)
+
+170. <a name="game-f1-ce-recomp"></a>**一级方程式冠军版 · F1 CE Recomp**
 
      <a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/screenshots/f1-ce-recomp.png" width="760" alt="上游 0.0.2 发行页的发车画面"></a>
 
@@ -3186,7 +3229,7 @@
 
      [↑ 返回目录](#game-index)
 
-169. <a name="game-crusader-no-regret-reimplementation"></a>**十字军战士：无悔**
+171. <a name="game-crusader-no-regret-reimplementation"></a>**十字军战士：无悔**
 
      <a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/screenshots/crusader-no-regret-reimplementation.png" width="760" alt="作者发布的重实现画面，显示可选 3D 光照"></a>
 
@@ -3204,7 +3247,25 @@
 
      [↑ 返回目录](#game-index)
 
-170. <a name="game-baroque-native"></a>**Baroque · 原生 PC 移植**
+172. <a name="game-sunset-riders-native"></a>**日落骑士 · 原生移植**
+
+     <a href="https://github.com/cheviman/sunset-port/blob/v1.0.3/README.md#building-it"><img src="assets/screenshots/sunset-riders-native.png" width="760" alt="作者发布的 Most Wanted Edition 第二关游戏画面"></a>
+
+     <sub>作者发布的 Most Wanted Edition 第二关游戏画面 <a href="https://github.com/cheviman/sunset-port/blob/v1.0.3/docs/screenshots/console_four_riders_wide.png">图片来源</a></sub>
+
+     扮演赏金猎人，在西部关卡中并肩闯关。该移植提供街机模式和 Most Wanted Edition。
+
+     **平台：** Windows、Linux、macOS、Raspberry Pi、Switch、Android、iOS/iPadOS、Anbernic H700
+
+     **运行：** 选择对应平台的发布包，并按说明导入 ROM。源码构建使用 Python 3.10+、CMake、C/C++ 编译器和 SDL3。
+
+     **所需文件：** 自备四人 EAC 版街机 ROM 集 ssriders.zip。
+
+     [**构建说明**](https://github.com/cheviman/sunset-port/blob/v1.0.3/README.md#building-it) · [项目源码](https://github.com/cheviman/sunset-port) · [下载发布包](https://github.com/cheviman/sunset-port/releases/tag/v1.0.4)
+
+     [↑ 返回目录](#game-index)
+
+173. <a name="game-baroque-native"></a>**Baroque · 原生 PC 移植**
 
      <a href="https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source"><img src="assets/screenshots/baroque-decomp.jpg" width="760" alt="项目作者发布的游戏内对话截图"></a>
 
@@ -3222,7 +3283,7 @@
 
      [↑ 返回目录](#game-index)
 
-171. <a name="game-speedbreaker-carbon"></a>**极品飞车：卡本峡谷 · SpeedBreaker Carbon**
+174. <a name="game-speedbreaker-carbon"></a>**极品飞车：卡本峡谷 · SpeedBreaker Carbon**
 
      <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="https://raw.githubusercontent.com/SpeedBreakerProject/speedbreaker-carbon/main/assets/screenshots/speedbreaker-carbon-20-16x10-canyon-duel.jpg" width="760" alt="作者Mac版峡谷对决截图，车牌已由上游模糊处理"></a>
 
@@ -3240,7 +3301,7 @@
 
      [↑ 返回目录](#game-index)
 
-172. <a name="game-legaia"></a>**乐雅传说 · Legend of Legaia**
+175. <a name="game-legaia"></a>**乐雅传说 · Legend of Legaia**
 
      <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="https://raw.githubusercontent.com/AndrewAltimit/legend-of-legaia-re/main/site/assets/hero-montage.webp" width="760" alt="作者提供的项目画面"></a>
 
@@ -3258,7 +3319,25 @@
 
      [↑ 返回目录](#game-index)
 
-173. <a name="game-newshoes"></a>**命令与征服：将军绝命时刻 · NewShoes**
+176. <a name="game-silent-hill-rust-remaster"></a>**寂静岭 · Rust 重制**
+
+     <a href="https://github.com/majbal87/silent-hill-rust-remaster/blob/v1.4/README.md#building"><img src="assets/screenshots/silent-hill-rust-remaster.jpg" width="760" alt="作者发布的移植演示视频封面"></a>
+
+     <sub>作者发布的移植演示视频封面 <a href="https://www.youtube.com/watch?v=WkL1p0RmMbk">图片来源</a></sub>
+
+     在雾中的小镇寻找失踪的女儿，解谜并躲避怪物。该移植把初代游戏带到 Apple Silicon。
+
+     **平台：** Apple Silicon Mac，macOS 14+
+
+     **运行：** 安装项目发布包并首次选择游戏光盘镜像。源码构建使用 Rust 1.88+、Apple 命令行工具与项目打包脚本。
+
+     **所需文件：** 自备 PS1 美版 SLUS-00707 v1.1 的 BIN/CUE 光盘镜像。
+
+     [**构建说明**](https://github.com/majbal87/silent-hill-rust-remaster/blob/v1.4/README.md#building) · [项目源码](https://github.com/majbal87/silent-hill-rust-remaster) · [下载发布包](https://github.com/majbal87/silent-hill-rust-remaster/releases/tag/v1.4)
+
+     [↑ 返回目录](#game-index)
+
+177. <a name="game-newshoes"></a>**命令与征服：将军绝命时刻 · NewShoes**
 
      <a href="https://github.com/Agusx1211/NewShoes/blob/main/README.md"><img src="assets/screenshots/newshoes-entry.jpg" width="760" alt="当前游戏文件导入启动器"></a>
 
@@ -3276,7 +3355,7 @@
 
      [↑ 返回目录](#game-index)
 
-174. <a name="game-th095"></a>**东方文花帖 TH095**
+178. <a name="game-th095"></a>**东方文花帖 TH095**
 
      <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th095/main/resources/title-screen.jpg" width="760" alt="上游标题画面"></a>
 
@@ -3294,7 +3373,7 @@
 
      [↑ 返回目录](#game-index)
 
-175. <a name="game-tmb-bozos"></a>**烈火战车：黑暗 · The Bozos**
+179. <a name="game-tmb-bozos"></a>**烈火战车：黑暗 · The Bozos**
 
      <a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/screenshots/tmb-bozos.jpg" width="760" alt="上游移植版垃圾场战斗画面"></a>
 
@@ -3312,7 +3391,7 @@
 
      [↑ 返回目录](#game-index)
 
-176. <a name="game-timesplitters2-native"></a>**时空分裂者2 · Native PC Port**
+180. <a name="game-timesplitters2-native"></a>**时空分裂者2 · Native PC Port**
 
      <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/screenshots/timesplitters2-native.jpg" width="760" alt="上游提供的西伯利亚关卡游戏画面"></a>
 
@@ -3330,7 +3409,7 @@
 
      [↑ 返回目录](#game-index)
 
-177. <a name="game-doom-eternal-recomp"></a>**毁灭战士：永恒 · Apple Silicon 重编译**
+181. <a name="game-doom-eternal-recomp"></a>**毁灭战士：永恒 · Apple Silicon 重编译**
 
      <a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/screenshots/doom-eternal-recomp.jpg" width="760" alt="作者在 Apple M5 上捕获的过场画面"></a>
 
@@ -3348,7 +3427,7 @@
 
      [↑ 返回目录](#game-index)
 
-178. <a name="game-xenogears-project-exodus"></a>**异度装甲 · Project Exodus**
+182. <a name="game-xenogears-project-exodus"></a>**异度装甲 · Project Exodus**
 
      <a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/screenshots/xenogears-project-exodus.png" width="760" alt="作者发布的森林战斗画面"></a>
 
@@ -3366,7 +3445,7 @@
 
      [↑ 返回目录](#game-index)
 
-179. <a name="game-gran-turismo-4-regpu"></a>**跑车浪漫旅 4 · ReGPU**
+183. <a name="game-gran-turismo-4-regpu"></a>**跑车浪漫旅 4 · ReGPU**
 
      <a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/screenshots/gran-turismo-4-regpu.jpg" width="760" alt="项目作者发布的卡普里赛道画面，由游戏电脑驾驶"></a>
 
@@ -3384,7 +3463,7 @@
 
      [↑ 返回目录](#game-index)
 
-180. <a name="game-segasonic-native"></a>**世嘉索尼克刺猬 · 原生移植**
+184. <a name="game-segasonic-native"></a>**世嘉索尼克刺猬 · 原生移植**
 
      <a href="https://github.com/cheviman/segasonic-port/blob/main/README.md"><img src="https://raw.githubusercontent.com/cheviman/segasonic-port/main/docs/screenshots/volcanic_vault.png" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -3402,7 +3481,7 @@
 
      [↑ 返回目录](#game-index)
 
-181. <a name="game-xmen2-pc"></a>**X战警2：克隆人战争 · XMen2 PC**
+185. <a name="game-xmen2-pc"></a>**X战警2：克隆人战争 · XMen2 PC**
 
      <a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/crabsmack/xmen2-pc/main/docs/media/magneto.png" width="760" alt="上游项目的万磁王关卡游戏画面"></a>
 
@@ -3420,7 +3499,7 @@
 
      [↑ 返回目录](#game-index)
 
-182. <a name="game-bakugan-battle-brawlers-ps3-recomp"></a>**爆丸：战斗斗士 · PS3 重编译**
+186. <a name="game-bakugan-battle-brawlers-ps3-recomp"></a>**爆丸：战斗斗士 · PS3 重编译**
 
      <a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/screenshots/bakugan-battle-brawlers-ps3-recomp.png" width="760" alt="作者发布的火属性竞技场游戏画面"></a>
 
@@ -3438,7 +3517,7 @@
 
      [↑ 返回目录](#game-index)
 
-183. <a name="game-glassline"></a>**镜之边缘 iPad版 · Glassline**
+187. <a name="game-glassline"></a>**镜之边缘 iPad版 · Glassline**
 
      <a href="https://github.com/MoonCellar-Team/Glassline/blob/main/README.md"><img src="https://raw.githubusercontent.com/MoonCellar-Team/Glassline/main/docs/screenshots/rooftop-jump.jpg" width="760" alt="上游屋顶跳跃截图"></a>
 
@@ -3456,7 +3535,7 @@
 
      [↑ 返回目录](#game-index)
 
-184. <a name="game-precursor"></a>**杰克与达斯特三部曲 · Precursor**
+188. <a name="game-precursor"></a>**杰克与达斯特三部曲 · Precursor**
 
      <a href="https://github.com/thebardockgames/Precursor/blob/master/README.md"><img src="https://raw.githubusercontent.com/thebardockgames/Precursor/master/docs/img/precursor/estante-horizontal.jpg" width="760" alt="上游游戏启动器截图"></a>
 
@@ -3474,7 +3553,7 @@
 
      [↑ 返回目录](#game-index)
 
-185. <a name="game-grandia3-pc"></a>**格兰蒂亚3 · PC重编译**
+189. <a name="game-grandia3-pc"></a>**格兰蒂亚3 · PC重编译**
 
      <a href="https://github.com/GranasSabre/Grandia3-PC/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVjyGNBWgAAYi7L?format=jpg&amp;name=small" width="760" alt="原帖提供的游戏预览"></a>
 
@@ -3492,7 +3571,7 @@
 
      [↑ 返回目录](#game-index)
 
-186. <a name="game-openkingdoms"></a>**横扫千军：王国 · OpenKingdoms**
+190. <a name="game-openkingdoms"></a>**横扫千军：王国 · OpenKingdoms**
 
      <a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenKingdoms/OpenKingdoms/main/docs/img/fortress-classic.jpg" width="760" alt="作者提供的项目画面"></a>
 
@@ -3510,7 +3589,7 @@
 
      [↑ 返回目录](#game-index)
 
-187. <a name="game-condemned2-bloodier"></a>**Condemned 2: Bloodshot · Bloodier Edition**
+191. <a name="game-condemned2-bloodier"></a>**Condemned 2: Bloodshot · Bloodier Edition**
 
      <a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain"><img src="assets/screenshots/condemned2-launcher.png" width="760" alt="项目作者发布的早期启动器截图"></a>
 
@@ -3528,7 +3607,7 @@
 
      [↑ 返回目录](#game-index)
 
-188. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows重编译**
+192. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows重编译**
 
      <a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md"><img src="https://raw.githubusercontent.com/anishchandra24/NHL2K8-Recompiled/main/docs/screenshots/03-in-game.png" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -3546,7 +3625,7 @@
 
      [↑ 返回目录](#game-index)
 
-189. <a name="game-project-stonehenge"></a>**皇牌空战04 · ProjectStonehenge**
+193. <a name="game-project-stonehenge"></a>**皇牌空战04 · ProjectStonehenge**
 
      <a href="https://github.com/Onaga00/ProjectStonehenge/blob/main/README.md"><img src="https://raw.githubusercontent.com/Onaga00/ProjectStonehenge/main/docs/images/screenshot.png" width="760" alt="上游空战截图"></a>
 
@@ -3564,7 +3643,7 @@
 
      [↑ 返回目录](#game-index)
 
-190. <a name="game-wasteland-recomp"></a>**托尼·霍克：美国荒野 · Wasteland Recomp**
+194. <a name="game-wasteland-recomp"></a>**托尼·霍克：美国荒野 · Wasteland Recomp**
 
      <a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide"><img src="assets/screenshots/wasteland-recomp.png" width="760" alt="项目作者发布的游戏内滑板画面"></a>
 
@@ -3582,7 +3661,25 @@
 
      [↑ 返回目录](#game-index)
 
-191. <a name="game-openciv2"></a>**文明2多人黄金版 · OpenCiv2**
+195. <a name="game-need-for-speed-hot-pursuit-2-web-build"></a>**极品飞车：热力追踪 2 · 网页构建**
+
+     <a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/screenshots/need-for-speed-hot-pursuit-2-web-build.png" width="760" alt="作者发布的网页版启动界面"></a>
+
+     <sub>作者发布的网页版启动界面 <a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/docs/start-page.png">图片来源</a></sub>
+
+     在计时赛和警车追逐中竞速。该项目将 PS2 版移植到 WebAssembly 和 WebGPU。
+
+     **平台：** Chrome 或 Edge（需 WebGPU）；Android Chrome；在 Apple Silicon macOS 或 Linux 上构建
+
+     **运行：** 准备 Python 3、Node.js 20+ 和构建工具，按说明用自备 ISO 运行构建。启动本地服务后在浏览器打开。
+
+     **所需文件：** 自备 PS2 美版 SLUS-20362 ISO。欧版 1.00 若启动程序通过项目校验也可使用。
+
+     [**构建说明**](https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build) · [项目源码](https://github.com/vitorinii/nfshp2-web)
+
+     [↑ 返回目录](#game-index)
+
+196. <a name="game-openciv2"></a>**文明2多人黄金版 · OpenCiv2**
 
      <a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="https://raw.githubusercontent.com/richardpenman/civ2/main/docs/screenshots/city.png" width="760" alt="上游城市管理画面截图"></a>
 
@@ -3600,7 +3697,7 @@
 
      [↑ 返回目录](#game-index)
 
-192. <a name="game-igi-re"></a>**秘密潜入 · IGI-RE**
+197. <a name="game-igi-re"></a>**秘密潜入 · IGI-RE**
 
      <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="https://raw.githubusercontent.com/slickdaddyy/IGI-RE/main/docs/media/igi.jpg" width="760" alt="上游README提供的游戏预览"></a>
 
@@ -3618,7 +3715,7 @@
 
      [↑ 返回目录](#game-index)
 
-193. <a name="game-dreams-recomp"></a>**梦境成真 · Dreams to Reality Recompiled**
+198. <a name="game-dreams-recomp"></a>**梦境成真 · Dreams to Reality Recompiled**
 
      <a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="https://raw.githubusercontent.com/jlagedo/dreams-to-reality-re/main/docs/demo.jpg" width="760" alt="作者重编译版第一关游戏画面"></a>
 
@@ -3636,7 +3733,7 @@
 
      [↑ 返回目录](#game-index)
 
-194. <a name="game-dsouls-nx"></a>**恶魔之魂 · DSouls NX 公开预览**
+199. <a name="game-dsouls-nx"></a>**恶魔之魂 · DSouls NX 公开预览**
 
      <a href="https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/BUILDING.md"><img src="assets/screenshots/dsouls-nx.jpg" width="760" alt="项目作者在 Switch 上截取的教程走廊画面"></a>
 
@@ -3654,7 +3751,25 @@
 
      [↑ 返回目录](#game-index)
 
-195. <a name="game-rush2049"></a>**旧金山狂飙2049 · Rush 2049 Recompiled**
+200. <a name="game-house-of-the-dead-local-web-recomp"></a>**死亡之屋 · 本地网页构建**
+
+     <a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/screenshots/house-of-the-dead-local-web-recomp.png" width="760" alt="作者发布的联机网页版标题画面"></a>
+
+     <sub>作者发布的联机网页版标题画面 <a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/docs/screenshots/web-coop-crosshair.png">图片来源</a></sub>
+
+     在研究设施中迎击僵尸。项目将 1998 年 Windows 版重编译为本机可运行的浏览器版本，并支持双人联机。
+
+     **平台：** 浏览器；也可用 SDL2 构建原生版本
+
+     **运行：** 按指南用 Python 3.9+ 与 Emscripten 从自备安装目录生成本地网页。双人联机需 Node.js 22.13+ 运行本地服务。
+
+     **所需文件：** 自备 1998 年 Windows 版安装目录，包含 THOTD.EXE 与原版数据。
+
+     [**构建说明**](https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start) · [项目源码](https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web)
+
+     [↑ 返回目录](#game-index)
+
+201. <a name="game-rush2049"></a>**旧金山狂飙2049 · Rush 2049 Recompiled**
 
      <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/screenshots/rush2049-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3672,7 +3787,7 @@
 
      [↑ 返回目录](#game-index)
 
-196. <a name="game-kirby-air-ride"></a>**星之卡比：飞天赛车 · 重编译**
+202. <a name="game-kirby-air-ride"></a>**星之卡比：飞天赛车 · 重编译**
 
      <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/sonsegajp/Kirby-Air-Ride-Recompiled/master/docs/images/16x9_city1.jpg" width="760" alt="上游项目提供的16:9 City Trial游戏画面"></a>
 
@@ -3690,7 +3805,7 @@
 
      [↑ 返回目录](#game-index)
 
-197. <a name="game-muppet-racemania"></a>**布偶赛车 · Muppet RaceMania Recompiled**
+203. <a name="game-muppet-racemania"></a>**布偶赛车 · Muppet RaceMania Recompiled**
 
      <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/TekRantGaming/muppet-racemania-recompiled/main/docs/images/race-1.jpg" width="760" alt="上游项目提供的游戏画面"></a>
 
@@ -3708,7 +3823,7 @@
 
      [↑ 返回目录](#game-index)
 
-198. <a name="game-crash-bandicoot-2-online"></a>**古惑狼 2 · CB2-Online**
+204. <a name="game-crash-bandicoot-2-online"></a>**古惑狼 2 · CB2-Online**
 
      <a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/screenshots/crash-bandicoot-2-online.jpg" width="760" alt="作者发布的雪地关卡联机画面"></a>
 
@@ -3726,7 +3841,7 @@
 
      [↑ 返回目录](#game-index)
 
-199. <a name="game-strikers-charged-vita"></a>**马力欧激战前锋 Charged · PS Vita**
+205. <a name="game-strikers-charged-vita"></a>**马力欧激战前锋 Charged · PS Vita**
 
      <a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/CBOC-Vita-Lab/strikers-charged-vita/main/store/screenshots/gameplay-vita.png" width="760" alt="上游PS Vita比赛截图"></a>
 
@@ -3744,7 +3859,7 @@
 
      [↑ 返回目录](#game-index)
 
-200. <a name="game-stunt-race-fx-mabec"></a>**特技赛车FX · Mabec增强移植**
+206. <a name="game-stunt-race-fx-mabec"></a>**特技赛车FX · Mabec增强移植**
 
      <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="https://raw.githubusercontent.com/Mabec-games/Stunt-Race-FX-DECOMP/main/docs/media/smooth-1.gif" width="760" alt="作者README提供的竞速动图"></a>
 
@@ -3762,7 +3877,7 @@
 
      [↑ 返回目录](#game-index)
 
-201. <a name="game-mc3-web"></a>**午夜俱乐部3：DUB版Remix · mc3-web**
+207. <a name="game-mc3-web"></a>**午夜俱乐部3：DUB版Remix · mc3-web**
 
      <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/screenshots/mc3-web.jpg" width="760" alt="The Gaming Emporium 原帖中的游戏配图"></a>
 
@@ -3780,7 +3895,7 @@
 
      [↑ 返回目录](#game-index)
 
-202. <a name="game-deus-ex-aerugo"></a>**杀出重围 · Deus Ex Aerugo**
+208. <a name="game-deus-ex-aerugo"></a>**杀出重围 · Deus Ex Aerugo**
 
      <a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/screenshots/deus-ex-aerugo.jpg" width="760" alt="作者原帖所链接的游戏演示视频缩略图"></a>
 
@@ -3798,7 +3913,7 @@
 
      [↑ 返回目录](#game-index)
 
-203. <a name="game-silent-hill-4-xbox-recomp"></a>**寂静岭 4：密室 · Xbox 重编译**
+209. <a name="game-silent-hill-4-xbox-recomp"></a>**寂静岭 4：密室 · Xbox 重编译**
 
      <a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building"><img src="assets/screenshots/silent-hill-4-xbox-recomp.png" width="760" alt="作者发布的游戏走廊画面"></a>
 
@@ -3816,7 +3931,7 @@
 
      [↑ 返回目录](#game-index)
 
-204. <a name="game-virtua-cop-2-web"></a>**VR 战警 2 · Virtua Cop 2**
+210. <a name="game-virtua-cop-2-web"></a>**VR 战警 2 · Virtua Cop 2**
 
      <a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/screenshots/virtua-cop-2-web.jpg" width="760" alt="当前浏览器文件导入页截图"></a>
 
@@ -3834,7 +3949,7 @@
 
      [↑ 返回目录](#game-index)
 
-205. <a name="game-riddick-escape-from-butcher-bay-recompiled"></a>**星际传奇：逃离屠夫湾 · XBE 重编译**
+211. <a name="game-riddick-escape-from-butcher-bay-recompiled"></a>**星际传奇：逃离屠夫湾 · XBE 重编译**
 
      <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/screenshots/riddick-escape-from-butcher-bay-recompiled.png" width="760" alt="作者发布的监狱场景画面"></a>
 
@@ -3852,7 +3967,7 @@
 
      [↑ 返回目录](#game-index)
 
-206. <a name="game-ultima6"></a>**Ultima VI：Amiga 版移植**
+212. <a name="game-ultima6"></a>**Ultima VI：Amiga 版移植**
 
      <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/screenshots/ultima6-setup.jpg" width="760" alt="设置入口"></a>
 
@@ -3870,7 +3985,7 @@
 
      [↑ 返回目录](#game-index)
 
-207. <a name="game-gunzrs"></a>**GunZ：The Duel · GunZRs**
+213. <a name="game-gunzrs"></a>**GunZ：The Duel · GunZRs**
 
      <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenRsG/GunZRs/main/docs/media/menu.jpg" width="760" alt="作者提供的项目画面"></a>
 
@@ -3888,7 +4003,7 @@
 
      [↑ 返回目录](#game-index)
 
-208. <a name="game-alice-web"></a>**爱丽丝梦游魔境2000 · Alice Web**
+214. <a name="game-alice-web"></a>**爱丽丝梦游魔境2000 · Alice Web**
 
      <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="https://raw.githubusercontent.com/looking-glass-project/LookingGlass/main/docs/media/gameplay/story-poster.jpg" width="760" alt="上游Looking Glass引擎的实录封面"></a>
 
@@ -3906,7 +4021,7 @@
 
      [↑ 返回目录](#game-index)
 
-209. <a name="game-tropico1-recomp"></a>**海岛大亨 · Tropico1Recomp**
+215. <a name="game-tropico1-recomp"></a>**海岛大亨 · Tropico1Recomp**
 
      <a href="https://github.com/twitchplayskh/Tropico1Recomp/blob/5df7a492c4e83ac870f3e9b425a27ba62d1d7095/README.md#building-from-source"><img src="assets/screenshots/tropico1-recomp.png" width="760" alt="项目作者发布的宽屏海岛游戏画面"></a>
 
@@ -3924,7 +4039,7 @@
 
      [↑ 返回目录](#game-index)
 
-210. <a name="game-the-beatles-rock-band-recomp"></a>**披头士：摇滚乐队 · 重编译**
+216. <a name="game-the-beatles-rock-band-recomp"></a>**披头士：摇滚乐队 · 重编译**
 
      <a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md"><img src="assets/screenshots/the-beatles-rock-band-recomp.jpg" width="760" alt="项目作者发布的宽屏吉他演奏画面"></a>
 
@@ -3942,7 +4057,7 @@
 
      [↑ 返回目录](#game-index)
 
-211. <a name="game-conker-web"></a>**松鼠库克：倒霉的一天 · n64hub网页版**
+217. <a name="game-conker-web"></a>**松鼠库克：倒霉的一天 · n64hub网页版**
 
      <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/screenshots/conker-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -3960,7 +4075,7 @@
 
      [↑ 返回目录](#game-index)
 
-212. <a name="game-diablo2-rust-wasm"></a>**暗黑破坏神2 · Rust/WASM原型**
+218. <a name="game-diablo2-rust-wasm"></a>**暗黑破坏神2 · Rust/WASM原型**
 
      <a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="https://raw.githubusercontent.com/shpaw415/diablo2-wasm/master/docs/game-e2e.png" width="760" alt="上游原型截图"></a>
 
@@ -3978,7 +4093,7 @@
 
      [↑ 返回目录](#game-index)
 
-213. <a name="game-need-for-speed-most-wanted-u-zen"></a>**极品飞车：最高通缉 U · Zen**
+219. <a name="game-need-for-speed-most-wanted-u-zen"></a>**极品飞车：最高通缉 U · Zen**
 
      <a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/screenshots/need-for-speed-most-wanted-u-zen.png" width="760" alt="作者发布的 Zen 安装器界面"></a>
 
@@ -3996,7 +4111,7 @@
 
      [↑ 返回目录](#game-index)
 
-214. <a name="game-dark-colony"></a>**Open Dark Colony**
+220. <a name="game-dark-colony"></a>**Open Dark Colony**
 
      <a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/screenshots/dark-colony-import.jpg" width="760" alt="文件导入页"></a>
 
@@ -4014,7 +4129,7 @@
 
      [↑ 返回目录](#game-index)
 
-215. <a name="game-web-generalsx"></a>**命令与征服：将军绝命时刻 · GeneralsX Web**
+221. <a name="game-web-generalsx"></a>**命令与征服：将军绝命时刻 · GeneralsX Web**
 
      <a href="https://github.com/origami-ltd/wasm-generals"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-generals-zero-hour.jpg" width="760" alt="上游提供的在线入口预览"></a>
 
@@ -4032,7 +4147,7 @@
 
      [↑ 返回目录](#game-index)
 
-216. <a name="game-wow-shadowfang-slice"></a>**魔兽世界：影牙城堡 · 单机演示**
+222. <a name="game-wow-shadowfang-slice"></a>**魔兽世界：影牙城堡 · 单机演示**
 
      <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="https://raw.githubusercontent.com/wubing733-prog/wow-mobile-ios/main/docs/screenshot.png" width="760" alt="作者提供的单场景演示截图"></a>
 
@@ -4048,7 +4163,7 @@
 
      [↑ 返回目录](#game-index)
 
-217. <a name="game-banjo-web"></a>**班卓熊大冒险 · n64hub网页版**
+223. <a name="game-banjo-web"></a>**班卓熊大冒险 · n64hub网页版**
 
      <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/banjo-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -4066,7 +4181,7 @@
 
      [↑ 返回目录](#game-index)
 
-218. <a name="game-zelda-web"></a>**塞尔达传说：姆吉拉的假面 · n64hub网页版**
+224. <a name="game-zelda-web"></a>**塞尔达传说：姆吉拉的假面 · n64hub网页版**
 
      <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/zelda-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -4084,7 +4199,7 @@
 
      [↑ 返回目录](#game-index)
 
-219. <a name="game-dk64-web"></a>**大金刚64 · n64hub网页版**
+225. <a name="game-dk64-web"></a>**大金刚64 · n64hub网页版**
 
      <a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/dk64-web-entry.jpg" width="760" alt="当前网页ROM启动器，未载入游戏文件"></a>
 
@@ -4102,7 +4217,7 @@
 
      [↑ 返回目录](#game-index)
 
-220. <a name="game-chessmaster-web"></a>**国际象棋大师9000 · Chessmaster-Web**
+226. <a name="game-chessmaster-web"></a>**国际象棋大师9000 · Chessmaster-Web**
 
      <a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVS6GTsbcAAzxDm?format=jpg&amp;name=small" width="760" alt="作者原帖项目预览"></a>
 
@@ -4120,7 +4235,7 @@
 
      [↑ 返回目录](#game-index)
 
-221. <a name="game-dicing-knight"></a>**骰子骑士 · Dicing Knight原生重编译**
+227. <a name="game-dicing-knight"></a>**骰子骑士 · Dicing Knight原生重编译**
 
      <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/aoxzh/dicing-knight-static-recomp/main/docs/screenshots/tower-interior.png" width="760" alt="作者Windows原生构建的塔内画面"></a>
 
@@ -4138,7 +4253,7 @@
 
      [↑ 返回目录](#game-index)
 
-222. <a name="game-holiday-island-port"></a>**度假岛 · Holiday Island**
+228. <a name="game-holiday-island-port"></a>**度假岛 · Holiday Island**
 
      <a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/README.md#building"><img src="assets/screenshots/holiday-island-port.jpg" width="760" alt="项目作者发布的教程岛经营画面"></a>
 
@@ -4156,7 +4271,7 @@
 
      [↑ 返回目录](#game-index)
 
-223. <a name="game-max-payne-re"></a>**马克思·佩恩 · WebAssembly 重编译**
+229. <a name="game-max-payne-re"></a>**马克思·佩恩 · WebAssembly 重编译**
 
      <a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/screenshots/max-payne-re.jpg" width="760" alt="项目作者发布的停车场场景截图"></a>
 
@@ -4174,7 +4289,7 @@
 
      [↑ 返回目录](#game-index)
 
-224. <a name="game-skyroads-definitive"></a>**SkyRoads · Definitive**
+230. <a name="game-skyroads-definitive"></a>**SkyRoads · Definitive**
 
      <a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/screenshots/skyroads-definitive.png" width="760" alt="项目作者发布的 Road 10 增强 3D 画面"></a>
 
@@ -4192,7 +4307,7 @@
 
      [↑ 返回目录](#game-index)
 
-225. <a name="game-new-super-mario-bros-2-xbox-360"></a>**新 超级马力欧兄弟 2 · Xbox 360**
+231. <a name="game-new-super-mario-bros-2-xbox-360"></a>**新 超级马力欧兄弟 2 · Xbox 360**
 
      <a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/screenshots/new-super-mario-bros-2-xbox-360.jpg" width="760" alt="作者在 Xbox 360 真机录得的第一世界塔楼战斗"></a>
 
@@ -4210,7 +4325,25 @@
 
      [↑ 返回目录](#game-index)
 
-226. <a name="game-drig"></a>**Race Driver: GRID（2008）· DRIG**
+232. <a name="game-stratosphere-conquest-of-the-skies"></a>**Stratosphere: Conquest of the Skies**
+
+     <a href="https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/README.md#building-from-source"><img src="assets/screenshots/stratosphere-conquest-of-the-skies.png" width="760" alt="作者发布的飞行堡垒重实现画面"></a>
+
+     <sub>作者发布的飞行堡垒重实现画面 <a href="https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/docs/img/render_remaster_1440p.png">图片来源</a></sub>
+
+     驾驶并组装飞行堡垒，在空中进行即时战斗。C++ 重实现面向现代 Windows。
+
+     **平台：** Windows 10/11
+
+     **运行：** 将发布包中的程序放进原版目录再启动。源码构建使用 32 位 MinGW-w64 GCC 和项目的 PowerShell 脚本。
+
+     **所需文件：** 自备 1998 年零售 v1.00 安装数据，包括原版 strat.exe。运行时需启用 Windows DirectPlay。
+
+     [**构建说明**](https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/README.md#building-from-source) · [项目源码](https://github.com/rodebest/Stratosphere-Remaster) · [下载发布包](https://github.com/rodebest/Stratosphere-Remaster/releases/tag/v1.0.0)
+
+     [↑ 返回目录](#game-index)
+
+233. <a name="game-drig"></a>**Race Driver: GRID（2008）· DRIG**
 
      <a href="https://github.com/PipeKnight/drig-race-driver"><img src="https://github.com/user-attachments/assets/f46aebc0-85d4-422a-9b75-f2b3b9c99744" width="760" alt="DRIG 项目截图"></a>
 
