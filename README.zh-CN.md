@@ -4,50 +4,45 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>233</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>237</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 41 · <a href="#genre-platformer">平台跳跃</a> 21 · <a href="#genre-shooter">射击与弹幕</a> 47 · <a href="#genre-role-playing">角色扮演</a> 33 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 33 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 3 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 42 · <a href="#genre-platformer">平台跳跃</a> 22 · <a href="#genre-shooter">射击与弹幕</a> 47 · <a href="#genre-role-playing">角色扮演</a> 33 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 33 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 5 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-14）
+## 今日更新（2026-12-15）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/thumbs/day-of-the-viper-3d.jpg" alt="Day of the Viper 3D" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Day of the Viper 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>DOS 迷宫重建到电脑和安卓</sup><br>
-<sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">源码</a> · <a href="games/day-of-the-viper-3d.zh-CN.md">详情</a></sup>
+<a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="惩罚者 · Mega Drive 版移植到 Xbox 360" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;惩罚者 · Mega Drive 版移植到 Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>横版格斗移植到 Xbox 360</sup><br>
+<sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">源码</a> · <a href="games/the-punisher-mega-drive-x360.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/bhuiyah/ff9-recomp-android/blob/v1.0.37/README.md#building-the-apk"><img src="assets/thumbs/final-fantasy-ix-android-ff9recomp.jpg" alt="最终幻想 IX · FF9Recomp" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/bhuiyah/ff9-recomp-android/blob/v1.0.37/README.md#building-the-apk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最终幻想 IX · FF9Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Android 原生移植，支持双屏</sup><br>
-<sup><a href="https://github.com/bhuiyah/ff9-recomp-android">源码</a> · <a href="games/final-fantasy-ix-android-ff9recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/thumbs/super-mario-64-ds-tangos-port.jpg" alt="超级马力欧 64 DS · tangos 移植" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超级马力欧 64 DS · tangos 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DS 版反编译移植到 Windows</sup><br>
+<sup><a href="https://github.com/tangosdev/sm64ds-pc-port">源码</a> · <a href="games/super-mario-64-ds-tangos-port.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/OpenCol/OpenCol/blob/v0.15.0/docs/DEVELOPING.md#building-from-source"><img src="assets/thumbs/sid-meiers-colonization-opencol.jpg" alt="席德·梅尔的殖民帝国 · OpenCol" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/OpenCol/OpenCol/blob/v0.15.0/docs/DEVELOPING.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;席德·梅尔的殖民帝国 · OpenCol&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>DOS 策略重建到桌面平台</sup><br>
-<sup><a href="https://github.com/OpenCol/OpenCol">源码</a> · <a href="games/sid-meiers-colonization-opencol.zh-CN.md">详情</a></sup>
+<a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/thumbs/building-panic-dx.jpg" alt="Building Panic DX" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Building Panic DX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>在大楼外墙跳跃、抢占窗格</sup><br>
+<sup><a href="https://github.com/Nosperad/building-panic-dx">源码</a> · <a href="games/building-panic-dx.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch 2 赛车重编译到 PC</sup><br>
-<sup><a href="https://github.com/Mcm190/FZFr">源码</a> · <a href="games/fast-fusion-fzfr.zh-CN.md">详情</a></sup>
+<a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/thumbs/uno-2006-xbox-360-recomp.jpg" alt="UNO（2006）· Xbox 360 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNO（2006）· Xbox 360 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 版 UNO 重编译到 PC</sup><br>
+<sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">源码</a> · <a href="games/uno-2006-xbox-360-recomp.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/thumbs/fightin-spirit-cd32.jpg" alt="Fightin’ Spirit · CD32 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fightin’ Spirit · CD32 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>CD32 格斗游戏移植到 PC</sup><br>
-<sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">源码</a> · <a href="games/fightin-spirit-cd32.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -56,7 +51,7 @@
 
 ## 动作与冒险
 
-41 款游戏
+42 款游戏
 
 <table>
 <tr>
@@ -332,7 +327,12 @@
 <sup>DOS 迷宫重建到电脑和安卓</sup><br>
 <sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">源码</a> · <a href="games/day-of-the-viper-3d.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="惩罚者 · Mega Drive 版移植到 Xbox 360" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;惩罚者 · Mega Drive 版移植到 Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>横版格斗移植到 Xbox 360</sup><br>
+<sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">源码</a> · <a href="games/the-punisher-mega-drive-x360.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -340,7 +340,7 @@
 
 ## 平台跳跃
 
-21 款游戏
+22 款游戏
 
 <table>
 <tr>
@@ -431,19 +431,25 @@
 <sup><a href="https://github.com/thebardockgames/Precursor">源码</a> · <a href="games/precursor.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/thumbs/super-mario-64-ds-tangos-port.jpg" alt="超级马力欧 64 DS · tangos 移植" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超级马力欧 64 DS · tangos 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DS 版反编译移植到 Windows</sup><br>
+<sup><a href="https://github.com/tangosdev/sm64ds-pc-port">源码</a> · <a href="games/super-mario-64-ds-tangos-port.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/thumbs/crash-bandicoot-2-online.jpg" alt="古惑狼 2 · CB2-Online" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;古惑狼 2 · CB2-Online&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Windows 引擎重制，支持联机房间</sup><br>
 <sup><a href="https://github.com/ignzio/CB2-Online">源码</a> · <a href="games/crash-bandicoot-2-online.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/thumbs/conker-web.jpg" alt="松鼠库克：倒霉的一天 · n64hub网页版" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;松鼠库克：倒霉的一天 · n64hub网页版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>静态重编译版的 WebGPU 网页移植</sup><br>
 <sup><a href="https://github.com/n64hub/CBFD-Recompiled-web">源码</a> · <a href="games/conker-web.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/thumbs/opengoal.jpg" alt="杰克与达斯特 · OpenGOAL" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;杰克与达斯特 · OpenGOAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -456,14 +462,14 @@
 <sup>跨平台 Rust 重实现</sup><br>
 <sup><a href="https://github.com/doukutsu-rs/doukutsu-rs">源码</a> · <a href="games/doukutsu-rs.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="assets/thumbs/vvvvvv.jpg" alt="VVVVVV · 公开源码版" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VVVVVV · 公开源码版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>作者公开源码，跨平台</sup><br>
 <sup><a href="https://github.com/TerryCavanagh/VVVVVV">源码</a> · <a href="games/vvvvvv.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/banjo-web.jpg" alt="班卓熊大冒险 · n64hub网页版" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;班卓熊大冒险 · n64hub网页版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -476,12 +482,16 @@
 <sup>静态重编译版的 WebGPU 网页移植</sup><br>
 <sup><a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web">源码</a> · <a href="games/dk64-web.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/thumbs/new-super-mario-bros-2-xbox-360.jpg" alt="新 超级马力欧兄弟 2 · Xbox 360" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;新 超级马力欧兄弟 2 · Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>3DS 版重编译至 Xbox 360</sup><br>
 <sup><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360">源码</a> · <a href="games/new-super-mario-bros-2-xbox-360.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1690,7 +1700,7 @@
 
 ## 街机合集与派对
 
-3 款游戏
+5 款游戏
 
 <table>
 <tr>
@@ -1701,17 +1711,32 @@
 <sup><a href="games/web-crash-bash-online.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/thumbs/building-panic-dx.jpg" alt="Building Panic DX" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Building Panic DX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>在大楼外墙跳跃、抢占窗格</sup><br>
+<sup><a href="https://github.com/Nosperad/building-panic-dx">源码</a> · <a href="games/building-panic-dx.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="assets/thumbs/namco-2x-systems.jpg" alt="南梦宫街机重建 · Namco 2x Systems" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;南梦宫街机重建 · Namco 2x Systems&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>12 款街机作品的 PC 重建</sup><br>
 <sup><a href="https://github.com/spacestate1/namco22-decompile">源码</a> · <a href="games/namco-2x-systems.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="assets/thumbs/cps2-recomp.jpg" alt="卡普空街机重编译 · CPS-2 Recomp" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;卡普空街机重编译 · CPS-2 Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>跨平台 CPS-2 街机重编译合集</sup><br>
 <sup><a href="https://github.com/tmcleroy/cps2recomp">源码</a> · <a href="games/cps2-recomp.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/thumbs/uno-2006-xbox-360-recomp.jpg" alt="UNO（2006）· Xbox 360 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNO（2006）· Xbox 360 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 版 UNO 重编译到 PC</sup><br>
+<sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">源码</a> · <a href="games/uno-2006-xbox-360-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 

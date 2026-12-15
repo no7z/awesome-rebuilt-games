@@ -4,50 +4,45 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>233</b> games · <b>13</b> genres</p>
+<p align="center"><b>237</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 41 · <a href="#genre-platformer">Platformers</a> 21 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 47 · <a href="#genre-role-playing">Role-playing</a> 33 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 13 · <a href="#genre-racing">Racing &amp; driving</a> 33 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 3 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 42 · <a href="#genre-platformer">Platformers</a> 22 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 47 · <a href="#genre-role-playing">Role-playing</a> 33 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 13 · <a href="#genre-racing">Racing &amp; driving</a> 33 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 5 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-14)
+## Today’s additions (2026-12-15)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/thumbs/day-of-the-viper-3d.jpg" alt="Day of the Viper 3D" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Day of the Viper 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>DOS maze rebuilt for Windows and Android</sup><br>
-<sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">Source</a> · <a href="games/day-of-the-viper-3d.md">Details</a></sup>
+<a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="The Punisher · Mega Drive to Xbox 360" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Punisher · Mega Drive to Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Mega Drive brawler ported to Xbox 360</sup><br>
+<sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">Source</a> · <a href="games/the-punisher-mega-drive-x360.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/bhuiyah/ff9-recomp-android/blob/v1.0.37/README.md#building-the-apk"><img src="assets/thumbs/final-fantasy-ix-android-ff9recomp.jpg" alt="Final Fantasy IX · FF9Recomp" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/bhuiyah/ff9-recomp-android/blob/v1.0.37/README.md#building-the-apk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Final Fantasy IX · FF9Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Android port with dual-screen support</sup><br>
-<sup><a href="https://github.com/bhuiyah/ff9-recomp-android">Source</a> · <a href="games/final-fantasy-ix-android-ff9recomp.md">Details</a></sup>
+<a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/thumbs/super-mario-64-ds-tangos-port.jpg" alt="Super Mario 64 DS · tangos port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario 64 DS · tangos port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DS decompilation ported to Windows</sup><br>
+<sup><a href="https://github.com/tangosdev/sm64ds-pc-port">Source</a> · <a href="games/super-mario-64-ds-tangos-port.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/OpenCol/OpenCol/blob/v0.15.0/docs/DEVELOPING.md#building-from-source"><img src="assets/thumbs/sid-meiers-colonization-opencol.jpg" alt="Sid Meier’s Colonization · OpenCol" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/OpenCol/OpenCol/blob/v0.15.0/docs/DEVELOPING.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sid Meier’s Colonization · OpenCol&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>DOS strategy game rebuilt for modern desktops</sup><br>
-<sup><a href="https://github.com/OpenCol/OpenCol">Source</a> · <a href="games/sid-meiers-colonization-opencol.md">Details</a></sup>
+<a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/thumbs/building-panic-dx.jpg" alt="Building Panic DX" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Building Panic DX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cover windows while dodging rival workers</sup><br>
+<sup><a href="https://github.com/Nosperad/building-panic-dx">Source</a> · <a href="games/building-panic-dx.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch 2 racer recompiled for Windows and Linux</sup><br>
-<sup><a href="https://github.com/Mcm190/FZFr">Source</a> · <a href="games/fast-fusion-fzfr.md">Details</a></sup>
+<a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/thumbs/uno-2006-xbox-360-recomp.jpg" alt="UNO (2006) · Xbox 360 recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNO (2006) · Xbox 360 recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 UNO recompiled for Windows</sup><br>
+<sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">Source</a> · <a href="games/uno-2006-xbox-360-recomp.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/thumbs/fightin-spirit-cd32.jpg" alt="Fightin’ Spirit · CD32 port" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fightin’ Spirit · CD32 port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>CD32 fighting game port for Windows and Linux</sup><br>
-<sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">Source</a> · <a href="games/fightin-spirit-cd32.md">Details</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -56,7 +51,7 @@
 
 ## Action & adventure
 
-41 games
+42 games
 
 <table>
 <tr>
@@ -332,7 +327,12 @@
 <sup>DOS maze rebuilt for Windows and Android</sup><br>
 <sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">Source</a> · <a href="games/day-of-the-viper-3d.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="The Punisher · Mega Drive to Xbox 360" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Punisher · Mega Drive to Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Mega Drive brawler ported to Xbox 360</sup><br>
+<sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">Source</a> · <a href="games/the-punisher-mega-drive-x360.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -340,7 +340,7 @@
 
 ## Platformers
 
-21 games
+22 games
 
 <table>
 <tr>
@@ -431,19 +431,25 @@
 <sup><a href="https://github.com/thebardockgames/Precursor">Source</a> · <a href="games/precursor.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/thumbs/super-mario-64-ds-tangos-port.jpg" alt="Super Mario 64 DS · tangos port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario 64 DS · tangos port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DS decompilation ported to Windows</sup><br>
+<sup><a href="https://github.com/tangosdev/sm64ds-pc-port">Source</a> · <a href="games/super-mario-64-ds-tangos-port.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/thumbs/crash-bandicoot-2-online.jpg" alt="Crash Bandicoot 2 · CB2-Online" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bandicoot 2 · CB2-Online&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Engine remake for Windows with online rooms</sup><br>
 <sup><a href="https://github.com/ignzio/CB2-Online">Source</a> · <a href="games/crash-bandicoot-2-online.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/thumbs/conker-web.jpg" alt="Conker&#x27;s Bad Fur Day · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Conker&#x27;s Bad Fur Day · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WebGPU browser fork of the static recompilation</sup><br>
 <sup><a href="https://github.com/n64hub/CBFD-Recompiled-web">Source</a> · <a href="games/conker-web.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/thumbs/opengoal.jpg" alt="Jak and Daxter · OpenGOAL" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jak and Daxter · OpenGOAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -456,14 +462,14 @@
 <sup>Cross-platform Rust reimplementation</sup><br>
 <sup><a href="https://github.com/doukutsu-rs/doukutsu-rs">Source</a> · <a href="games/doukutsu-rs.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="assets/thumbs/vvvvvv.jpg" alt="VVVVVV · Source release" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VVVVVV · Source release&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Author-released source, cross-platform</sup><br>
 <sup><a href="https://github.com/TerryCavanagh/VVVVVV">Source</a> · <a href="games/vvvvvv.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/banjo-web.jpg" alt="Banjo-Kazooie · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Banjo-Kazooie · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -476,12 +482,16 @@
 <sup>WebGPU browser fork of the static recompilation</sup><br>
 <sup><a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web">Source</a> · <a href="games/dk64-web.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/thumbs/new-super-mario-bros-2-xbox-360.jpg" alt="New Super Mario Bros. 2 · Xbox 360" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;New Super Mario Bros. 2 · Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>3DS recompilation for homebrew Xbox 360</sup><br>
 <sup><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360">Source</a> · <a href="games/new-super-mario-bros-2-xbox-360.md">Details</a></sup>
 </td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1690,7 +1700,7 @@
 
 ## Arcade collections & party
 
-3 games
+5 games
 
 <table>
 <tr>
@@ -1701,17 +1711,32 @@
 <sup><a href="games/web-crash-bash-online.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/thumbs/building-panic-dx.jpg" alt="Building Panic DX" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Building Panic DX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cover windows while dodging rival workers</sup><br>
+<sup><a href="https://github.com/Nosperad/building-panic-dx">Source</a> · <a href="games/building-panic-dx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="assets/thumbs/namco-2x-systems.jpg" alt="Namco 2x Systems · arcade reconstructions" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Namco 2x Systems · arcade reconstructions&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>12 arcade reconstructions for Windows and Linux</sup><br>
 <sup><a href="https://github.com/spacestate1/namco22-decompile">Source</a> · <a href="games/namco-2x-systems.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="assets/thumbs/cps2-recomp.jpg" alt="Capcom arcade recompilations · CPS-2 Recomp" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Capcom arcade recompilations · CPS-2 Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Cross-platform CPS-2 arcade recompilations</sup><br>
 <sup><a href="https://github.com/tmcleroy/cps2recomp">Source</a> · <a href="games/cps2-recomp.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/thumbs/uno-2006-xbox-360-recomp.jpg" alt="UNO (2006) · Xbox 360 recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNO (2006) · Xbox 360 recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 UNO recompiled for Windows</sup><br>
+<sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">Source</a> · <a href="games/uno-2006-xbox-360-recomp.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 
