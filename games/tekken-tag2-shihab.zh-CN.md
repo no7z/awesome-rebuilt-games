@@ -18,7 +18,7 @@
 
 **所需文件**: 自己的Xbox360美/欧版ISO与Title Update3、约13GB空间；在线功能还需Steam。
 
-[构建说明](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md) · [源码](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc)
+[构建说明](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md) · [源码](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc) · [8gram Labs 联机分支](https://git.8gramlabs.com/8gramlabs/TTT2-Recomp)
 
 ---
 
