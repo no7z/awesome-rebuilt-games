@@ -18,7 +18,7 @@ Switch fighters and chain combos in tag-team 3D combat through a community stati
 
 **Files needed**: Your own Xbox 360 USA/Europe ISO and Title Update 3, plus about 13 GB free space; online play also needs Steam.
 
-[Build instructions](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md) · [Source](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc)
+[Build instructions](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md) · [Source](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc) · [8gram Labs online-play fork](https://git.8gramlabs.com/8gramlabs/TTT2-Recomp)
 
 ---
 
