@@ -4,36 +4,46 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>240</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>244</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 43 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 47 · <a href="#genre-role-playing">角色扮演</a> 33 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 34 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 5 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 44 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 48 · <a href="#genre-role-playing">角色扮演</a> 33 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 35 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-16）
+## 今日更新（2026-12-17）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/thumbs/the-bouncer-recompiled.jpg" alt="保镖 · The Bouncer Recompiled" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;保镖 · The Bouncer Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 格斗动作游戏重编译到 PC</sup><br>
-<sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">源码</a> · <a href="games/the-bouncer-recompiled.zh-CN.md">详情</a></sup>
+<a href="https://github.com/retrogameworld/PoPClassic-Recomp/blob/main/README.md#install"><img src="assets/thumbs/prince-of-persia-classic-recomp.jpg" alt="波斯王子 经典版 · PoPClassic-Recomp" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/retrogameworld/PoPClassic-Recomp/blob/main/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;波斯王子 经典版 · PoPClassic-Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>XBLA 经典版重编译到 Windows</sup><br>
+<sup><a href="https://github.com/retrogameworld/PoPClassic-Recomp">源码</a> · <a href="games/prince-of-persia-classic-recomp.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/blob/main/README.md#building-from-source"><img src="assets/thumbs/super-mario-odyssey-pc-recomp.jpg" alt="超级马力欧 奥德赛 · PC 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超级马力欧 奥德赛 · PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch 版奥德赛重编译到 PC</sup><br>
-<sup><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp">源码</a> · <a href="games/super-mario-odyssey-pc-recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/Angle-Brackets/UprisingRecompiled/blob/main/README.md#technical-architecture--building-from-source"><img src="assets/thumbs/kid-icarus-uprising-recompiled.jpg" alt="新 光神话：帕尔提娜之镜 · Recompiled" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Angle-Brackets/UprisingRecompiled/blob/main/README.md#technical-architecture--building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;新 光神话：帕尔提娜之镜 · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>3DS 空战与地面战斗移植到现代平台</sup><br>
+<sup><a href="https://github.com/Angle-Brackets/UprisingRecompiled">源码</a> · <a href="games/kid-icarus-uprising-recompiled.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/adriadam10/mkw-recomp/blob/main/README.md#building-from-source"><img src="assets/thumbs/mario-kart-world-mkw-recomp.jpg" alt="马力欧卡丁车 世界 · mkw-recomp" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/adriadam10/mkw-recomp/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;马力欧卡丁车 世界 · mkw-recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch 2 赛车重编译到 PC</sup><br>
-<sup><a href="https://github.com/adriadam10/mkw-recomp">源码</a> · <a href="games/mario-kart-world-mkw-recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/OddTrie/MotorstormPCificRift/blob/main/README.md#install"><img src="assets/thumbs/motorstorm-pacific-rift-pcific.jpg" alt="机车风暴：太平洋裂谷 · PCific Rift" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/OddTrie/MotorstormPCificRift/blob/main/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;机车风暴：太平洋裂谷 · PCific Rift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 越野竞速重编译到 PC</sup><br>
+<sup><a href="https://github.com/OddTrie/MotorstormPCificRift">源码</a> · <a href="games/motorstorm-pacific-rift-pcific.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mario910/buzz-quizworld-recomp/blob/main/README.md#how-to-play"><img src="assets/thumbs/buzz-quiz-world-recomp.jpg" alt="Buzz! Quiz World · 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/mario910/buzz-quizworld-recomp/blob/main/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Buzz! Quiz World · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 多人益智问答重编译到 PC</sup><br>
+<sup><a href="https://github.com/mario910/buzz-quizworld-recomp">源码</a> · <a href="games/buzz-quiz-world-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -41,7 +51,7 @@
 
 ## 动作与冒险
 
-43 款游戏
+44 款游戏
 
 <table>
 <tr>
@@ -306,6 +316,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/retrogameworld/PoPClassic-Recomp/blob/main/README.md#install"><img src="assets/thumbs/prince-of-persia-classic-recomp.jpg" alt="波斯王子 经典版 · PoPClassic-Recomp" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/retrogameworld/PoPClassic-Recomp/blob/main/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;波斯王子 经典版 · PoPClassic-Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>XBLA 经典版重编译到 Windows</sup><br>
+<sup><a href="https://github.com/retrogameworld/PoPClassic-Recomp">源码</a> · <a href="games/prince-of-persia-classic-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/zelda-web.jpg" alt="塞尔达传说：姆吉拉的假面 · n64hub网页版" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;塞尔达传说：姆吉拉的假面 · n64hub网页版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>静态重编译版的 WebGPU 网页移植</sup><br>
@@ -317,21 +333,20 @@
 <sup>DOS 迷宫重建到电脑和安卓</sup><br>
 <sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">源码</a> · <a href="games/day-of-the-viper-3d.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="惩罚者 · Mega Drive 版移植到 Xbox 360" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;惩罚者 · Mega Drive 版移植到 Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>横版格斗移植到 Xbox 360</sup><br>
 <sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">源码</a> · <a href="games/the-punisher-mega-drive-x360.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/thumbs/the-bouncer-recompiled.jpg" alt="保镖 · The Bouncer Recompiled" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;保镖 · The Bouncer Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS2 格斗动作游戏重编译到 PC</sup><br>
 <sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">源码</a> · <a href="games/the-bouncer-recompiled.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -504,7 +519,7 @@
 
 ## 射击与弹幕
 
-47 款游戏
+48 款游戏
 
 <table>
 <tr>
@@ -695,19 +710,25 @@
 <sup><a href="https://github.com/summers-aaron/halo-3">源码</a> · <a href="games/halo-3-summers-port.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Angle-Brackets/UprisingRecompiled/blob/main/README.md#technical-architecture--building-from-source"><img src="assets/thumbs/kid-icarus-uprising-recompiled.jpg" alt="新 光神话：帕尔提娜之镜 · Recompiled" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Angle-Brackets/UprisingRecompiled/blob/main/README.md#technical-architecture--building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;新 光神话：帕尔提娜之镜 · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>3DS 空战与地面战斗移植到现代平台</sup><br>
+<sup><a href="https://github.com/Angle-Brackets/UprisingRecompiled">源码</a> · <a href="games/kid-icarus-uprising-recompiled.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="assets/thumbs/gow2-santi.jpg" alt="战争机器2 · gow2-recomp" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;战争机器2 · gow2-recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 360 版重编译至 Windows</sup><br>
 <sup><a href="https://github.com/santiquiroz/gears-of-war-2-pc-port">源码</a> · <a href="games/gow2-santi.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="assets/thumbs/th08.jpg" alt="东方永夜抄 TH08" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;东方永夜抄 TH08&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Windows 与 Linux 源码重建</sup><br>
 <sup><a href="https://github.com/N0zoM1z0/th08">源码</a> · <a href="games/th08.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="assets/thumbs/007-frwl-xbe.jpg" alt="007：来自俄罗斯的爱情 · Xbox重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;007：来自俄罗斯的爱情 · Xbox重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -720,14 +741,14 @@
 <sup>初代 Xbox 版的 PC 与 Mac 移植</sup><br>
 <sup><a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc">源码</a> · <a href="games/timesplitters-fp.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="assets/thumbs/chupathingy.jpg" alt="光环：战斗进化 · Chupathingy" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;光环：战斗进化 · Chupathingy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>基于反编译的社区移植，含 Android</sup><br>
 <sup><a href="https://github.com/ChupathingyCE/chupathingyce">源码</a> · <a href="games/chupathingy.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/thumbs/pyrrhus.jpg" alt="杀戮地带 2 · Project Pyrrhus" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;杀戮地带 2 · Project Pyrrhus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -740,14 +761,14 @@
 <sup>基于 Yamagi 的引擎重实现，尚未完善</sup><br>
 <sup><a href="https://github.com/sidreshot/openMERC">源码</a> · <a href="games/openmerc.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="assets/thumbs/killzone3-helghast.jpg" alt="杀戮地带3 · Project Helghast 早期移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;杀戮地带3 · Project Helghast 早期移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>部分可玩的 PS3 重编译，以首关为主</sup><br>
 <sup><a href="https://github.com/undecuple/project-helghast">源码</a> · <a href="games/killzone3-helghast.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/thumbs/crusader-no-regret-reimplementation.jpg" alt="十字军战士：无悔" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十字军战士：无悔&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -760,14 +781,14 @@
 <sup>多平台原生移植，含 Switch 与 iOS</sup><br>
 <sup><a href="https://github.com/cheviman/sunset-port">源码</a> · <a href="games/sunset-riders-native.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/thumbs/th095.jpg" alt="东方文花帖 TH095" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;东方文花帖 TH095&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>原版 Windows 程序重建</sup><br>
 <sup><a href="https://github.com/N0zoM1z0/th095">源码</a> · <a href="games/th095.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/thumbs/timesplitters2-native.jpg" alt="时空分裂者2 · Native PC Port" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;时空分裂者2 · Native PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -780,14 +801,14 @@
 <sup>Mac 原生重编译，Metal 渲染</sup><br>
 <sup><a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp">源码</a> · <a href="games/doom-eternal-recomp.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/thumbs/igi-re.jpg" alt="秘密潜入 · IGI-RE" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;秘密潜入 · IGI-RE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>可编译的 C 语言重建，面向 Windows</sup><br>
 <sup><a href="https://github.com/slickdaddyy/IGI-RE">源码</a> · <a href="games/igi-re.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/thumbs/house-of-the-dead-local-web-recomp.jpg" alt="死亡之屋 · 本地网页构建" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;死亡之屋 · 本地网页构建&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -800,14 +821,14 @@
 <sup>反编译为 C，移植到浏览器与 Linux</sup><br>
 <sup><a href="https://github.com/awkto/virtua-cop-2-decomp">源码</a> · <a href="games/virtua-cop-2-web.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/thumbs/riddick-escape-from-butcher-bay-recompiled.jpg" alt="星际传奇：逃离屠夫湾 · XBE 重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星际传奇：逃离屠夫湾 · XBE 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>初代 Xbox 版重编译至 Windows</sup><br>
 <sup><a href="https://github.com/jeremybris/Riddick-Recompiled">源码</a> · <a href="games/riddick-escape-from-butcher-bay-recompiled.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="assets/thumbs/gunzrs.jpg" alt="GunZ：The Duel · GunZRs" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GunZ：The Duel · GunZRs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -820,7 +841,6 @@
 <sup>x86 程序重编译为 WebAssembly</sup><br>
 <sup><a href="https://github.com/Caliko06/maxpayne-re">源码</a> · <a href="games/max-payne-re.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1295,7 +1315,7 @@
 
 ## 赛车与驾驶
 
-34 款游戏
+35 款游戏
 
 <table>
 <tr>
@@ -1392,13 +1412,19 @@
 <sup><a href="https://github.com/mininxd/NFSU2-Revived-Android">源码</a> · <a href="games/need-for-speed-underground-2-revived-android.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/OddTrie/MotorstormPCificRift/blob/main/README.md#install"><img src="assets/thumbs/motorstorm-pacific-rift-pcific.jpg" alt="机车风暴：太平洋裂谷 · PCific Rift" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/OddTrie/MotorstormPCificRift/blob/main/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;机车风暴：太平洋裂谷 · PCific Rift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 越野竞速重编译到 PC</sup><br>
+<sup><a href="https://github.com/OddTrie/MotorstormPCificRift">源码</a> · <a href="games/motorstorm-pacific-rift-pcific.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="assets/thumbs/nfsu2-mac.jpg" alt="极品飞车：地下狂飙2 · Apple Silicon移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车：地下狂飙2 · Apple Silicon移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PC 版的 Mac 原生重编译</sup><br>
 <sup><a href="https://github.com/TalhaMudo/NFSU2Recomp">源码</a> · <a href="games/nfsu2-mac.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="assets/thumbs/fzero-forever.jpg" alt="F-Zero · F-Zero Forever" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero · F-Zero Forever&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1411,14 +1437,14 @@
 <sup>跨平台 C 语言重实现</sup><br>
 <sup><a href="https://github.com/BytesNRust/spirited-drive">源码</a> · <a href="games/spirited-drive.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="assets/thumbs/stunts-hd.jpg" alt="特技赛车 · Stunts HD" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;特技赛车 · Stunts HD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>DOS 版静态重编译，含浏览器入口</sup><br>
 <sup><a href="https://github.com/mr-finster/stunts-hd">源码</a> · <a href="games/stunts-hd.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-iii-hot-pursuit-recomp.jpg" alt="极品飞车 III：热力追踪" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 III：热力追踪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1431,14 +1457,14 @@
 <sup>Windows 重编译版，含快速比赛</sup><br>
 <sup><a href="https://github.com/mauricristiano95-hub/F1_CE_PS3">源码</a> · <a href="games/f1-ce-recomp.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="assets/thumbs/speedbreaker-carbon.jpg" alt="极品飞车：卡本峡谷 · SpeedBreaker Carbon" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车：卡本峡谷 · SpeedBreaker Carbon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 360 版原生移植，多平台</sup><br>
 <sup><a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon">源码</a> · <a href="games/speedbreaker-carbon.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/thumbs/tmb-bozos.jpg" alt="烈火战车：黑暗 · The Bozos" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;烈火战车：黑暗 · The Bozos&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1451,14 +1477,14 @@
 <sup>基于 PS2 反编译的 Windows 移植</sup><br>
 <sup><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU">源码</a> · <a href="games/gran-turismo-4-regpu.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/thumbs/need-for-speed-hot-pursuit-2-web-build.jpg" alt="极品飞车：热力追踪 2 · 网页构建" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车：热力追踪 2 · 网页构建&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS2 版的 WebAssembly 移植</sup><br>
 <sup><a href="https://github.com/vitorinii/nfshp2-web">源码</a> · <a href="games/need-for-speed-hot-pursuit-2-web-build.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/thumbs/rush2049.jpg" alt="旧金山狂飙2049 · Rush 2049 Recompiled" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;旧金山狂飙2049 · Rush 2049 Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1471,14 +1497,14 @@
 <sup>GameCube 版重编译至 Windows</sup><br>
 <sup><a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled">源码</a> · <a href="games/kirby-air-ride.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/thumbs/muppet-racemania.jpg" alt="布偶赛车 · Muppet RaceMania Recompiled" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;布偶赛车 · Muppet RaceMania Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS1 版的 PC 重编译</sup><br>
 <sup><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled">源码</a> · <a href="games/muppet-racemania.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="assets/thumbs/stunt-race-fx-mabec.jpg" alt="特技赛车FX · Mabec增强移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;特技赛车FX · Mabec增强移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1491,14 +1517,14 @@
 <sup>Xbox 版的浏览器重编译</sup><br>
 <sup><a href="https://github.com/LeandroDettmer/mc3-web">源码</a> · <a href="games/mc3-web.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Switch 2 赛车重编译到 PC</sup><br>
 <sup><a href="https://github.com/Mcm190/FZFr">源码</a> · <a href="games/fast-fusion-fzfr.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/thumbs/need-for-speed-most-wanted-u-zen.jpg" alt="极品飞车：最高通缉 U · Zen" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车：最高通缉 U · Zen&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1511,21 +1537,20 @@
 <sup>基于重建成果的 WASM 浏览器移植</sup><br>
 <sup><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">源码</a> · <a href="games/ctr-high-octane.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/thumbs/goldenballoon.jpg" alt="迪迪金刚赛车 · Golden Balloon" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;迪迪金刚赛车 · Golden Balloon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>基于反编译的原生与 WebGPU 移植</sup><br>
 <sup><a href="https://github.com/akratch/goldenballoon">源码</a> · <a href="games/goldenballoon.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/thumbs/skyroads-definitive.jpg" alt="SkyRoads · Definitive" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SkyRoads · Definitive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PC 原生移植，可选增强 3D 画面</sup><br>
 <sup><a href="https://github.com/missingno7/skyroads_definitive">源码</a> · <a href="games/skyroads-definitive.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1715,7 +1740,7 @@
 
 ## 街机合集与派对
 
-5 款游戏
+6 款游戏
 
 <table>
 <tr>
@@ -1746,12 +1771,17 @@
 <sup><a href="https://github.com/tmcleroy/cps2recomp">源码</a> · <a href="games/cps2-recomp.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/mario910/buzz-quizworld-recomp/blob/main/README.md#how-to-play"><img src="assets/thumbs/buzz-quiz-world-recomp.jpg" alt="Buzz! Quiz World · 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/mario910/buzz-quizworld-recomp/blob/main/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Buzz! Quiz World · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 多人益智问答重编译到 PC</sup><br>
+<sup><a href="https://github.com/mario910/buzz-quizworld-recomp">源码</a> · <a href="games/buzz-quiz-world-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/thumbs/uno-2006-xbox-360-recomp.jpg" alt="UNO（2006）· Xbox 360 重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNO（2006）· Xbox 360 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 360 版 UNO 重编译到 PC</sup><br>
 <sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">源码</a> · <a href="games/uno-2006-xbox-360-recomp.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
