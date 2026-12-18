@@ -4,9 +4,9 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>247</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>248</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 34 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 35 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 34 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 36 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
@@ -1330,7 +1330,7 @@
 
 ## 赛车与驾驶
 
-35 款游戏
+36 款游戏
 
 <table>
 <tr>
@@ -1566,7 +1566,12 @@
 <sup>PC 原生移植，可选增强 3D 画面</sup><br>
 <sup><a href="https://github.com/missingno7/skyroads_definitive">源码</a> · <a href="games/skyroads-definitive.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/latest"><img src="assets/screenshots/dirt3-aspen-macos.png" alt="在 macOS 窗口中运行的《尘埃3 完整版》Aspen 赛事" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/latest"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;尘埃3 完整版 · Apple 芯片兼容启动器&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>在 Apple 芯片上运行原版 Mac 游戏</sup><br>
+<sup><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher">源码</a> · <a href="games/dirt3-mac32.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
