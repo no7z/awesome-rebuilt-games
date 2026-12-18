@@ -1,29 +1,17 @@
-# Suggest a game / 贡献游戏
+# Suggest a game
 
-Suggestions for decompilations, recompilations, engine reimplementations and ports are welcome, along with corrections to links, platforms and launch instructions. REA or AI use is not required.
+[Open an issue](https://github.com/no7z/awesome-rebuilt-games/issues/new) with the game, the project’s official link (source repository, browser edition or release page), the platforms it runs on, and the original files players must supply, if any. A real screenshot of the rebuilt game and where it came from helps too.
 
-Please include:
+Decompilations, static recompilations, engine reimplementations and ports of existing games are listed; how they were made, with or without AI, doesn’t matter. Tools, mods and plans without a playable result are not. The README and the pages in games/ are generated, so please use an issue rather than a pull request.
 
-- The game name, original project URL and a browser, download or build link.
-- Supported platforms, brief launch steps and any ROM or original files players must supply.
-- A real game screenshot, title screen or launcher image with its source.
-- The available scope if it is a demo, a single-level reconstruction or another limited release.
-
-Chinese and English submissions are welcome. Do not submit original ROMs, disc images, game assets or secrets.
-
-Original descriptions or translations submitted here are contributed under this repository's [MIT](LICENSE) license. Credit third-party images and ensure you have the right to submit them; see [content and attribution](NOTICE.md) for the scope of third-party rights.
+To have a game removed or an entry corrected, [open an issue](https://github.com/no7z/awesome-rebuilt-games/issues/new) as well. Issues are public; keep ROMs, disc images, game files, private material and credentials out of them.
 
 ---
 
-欢迎推荐游戏反编译、重编译、引擎重实现和移植项目，也欢迎修正失效链接、平台或运行说明。不要求使用REA或AI。
+# 推荐作品
 
-推荐时请提供：
+[开 issue](https://github.com/no7z/awesome-rebuilt-games/issues/new) 推荐游戏，附上游戏名称、项目的官方链接（源码仓库、网页版或发布页）、运行平台，以及玩家需要自备的原版文件（如有）。能附一张重建版的真实截图并注明来源更好。
 
-- 游戏名称、原项目地址，以及在线体验或下载/构建说明链接。
-- 运行平台、简短启动步骤，以及需要自行准备的ROM或原版文件。
-- 一张真实游戏截图或标题/启动页面图片，并注明来源。
-- 演示版、单关重建或其他有限内容，请写清可体验范围。
+收录已有游戏的反编译、静态重编译、引擎重写和移植，用不用 AI 都可以；工具、模组和还没有可玩成果的计划不收。首页和 games/ 下的页面是自动生成的，请用 issue，不要提交 PR。
 
-中文或英文均可。请勿提交原版ROM、光盘镜像、游戏资源或密钥。
-
-提交原创介绍或翻译，即同意将这些文字按本仓库的 [MIT](LICENSE) 授权。提供第三方图片时请注明来源，并确认有权提交；第三方内容的权利说明见[版权与来源](NOTICE.md)。
+希望移除游戏或更正条目，也请[开 issue](https://github.com/no7z/awesome-rebuilt-games/issues/new)。issue 是公开的，请不要附上 ROM、光盘镜像、游戏文件、私人材料或账号信息。

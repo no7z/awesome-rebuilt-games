@@ -1,4233 +1,1844 @@
-# Awesome Rebuilt Games [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
-**English** · [简体中文](README.zh-CN.md)
-
-Discover decompiled, recompiled, reimplemented and ported games. See images, supported platforms and how to run them.
-
-[Game data sources](RESOURCES.en.md) · [Contribute](CONTRIBUTING.md)
-
-225 showcase projects · 92 browser links.
-
-Ready-to-run projects and source builds are listed separately. Build entries state the platforms, instructions and original files required; compiling may still require a ROM or game data.
-
-<a name="game-index"></a>
-
-## Game directory
-
-Today's additions are listed first; the remaining games follow the detail sections. Select a game to jump to its details.
-
-### Today's additions (2026-12-08)
-
-| Game | Access | Genre |
-| --- | --- | --- |
-| [Dark Souls II: Scholar of the First Sin · Android](#game-dark-souls-ii-sotfs-android) | Source build | Role-playing |
-| [Crusader: No Regret](#game-crusader-no-regret-reimplementation) | Source build | Shooters &amp; bullet hell |
-| [Bakugan: Battle Brawlers · PS3 Recompilation](#game-bakugan-battle-brawlers-ps3-recomp) | Source build | Role-playing |
-| [Need for Speed: Most Wanted U · Zen](#game-need-for-speed-most-wanted-u-zen) | Source build | Racing &amp; driving |
-| [New Super Mario Bros. 2 · Xbox 360](#game-new-super-mario-bros-2-xbox-360) | Source build | Platformers |
-
-### Run in browser
-
-| Game | Access | Genre |
-| --- | --- | --- |
-| [Wipeout Rewrite](#game-wipeout-rewrite) | Browser | Racing &amp; driving |
-| [Cube 2 · BananaBread](#game-bananabread) | Browser | Shooters &amp; bullet hell |
-| [MicropolisJS](#game-micropolisjs) | Browser | Simulation, management &amp; building |
-| [Marble Blast Gold · MBHaxe](#game-marbleblast-gold) | Browser | Platformers |
-| [Panzer Marshal · Open Panzer](#game-panzer-marshal) | Browser | Strategy &amp; tower defense |
-| [The Simpsons: Hit &amp; Run · Three.js reconstruction](#game-hit-run-vheissu) | Browser | Action &amp; adventure |
-| [Cut the Rope DX](#game-cuttherope-dx) | Browser | Puzzle &amp; casual |
-| [Aerofoil · Glider PRO](#game-aerofoil) | Browser | Platformers |
-| [The Binding of Isaac: Repentance+ · The Browsing of Isaac](#game-browsing-isaac) | Browser | Shooters &amp; bullet hell |
-| [Pokémon Claude Red](#game-pokemon-claude-red) | Browser | Role-playing |
-| [SimGolf · OpenSGolf](#game-opensgolf) | Browser | Simulation, management &amp; building |
-| [Weltendämmerung](#game-weltendaemmerung) | Browser | Strategy &amp; tower defense |
-| [Battle City](#game-battlecity) | Browser | Shooters &amp; bullet hell |
-| [Snail Mail](#game-snail-mail) | Browser | Racing &amp; driving |
-| [Kingdom Rush Frontiers · ATB HTML5](#game-atb-kingdomrush) | Browser | Strategy &amp; tower defense |
-| [Untangle](#game-untangle) | Browser | Puzzle &amp; casual |
-| [Little Runner — Speed Lab](#game-little-runner) | Browser | Platformers |
-| [Counter-Strike 1.6](#game-web-counter-strike-1-6) | Browser | Shooters &amp; bullet hell |
-| [Counter-Strike: Source Bunnyhop (bunnyhop.lol)](#game-web-counter-strike-source-bunnyhop-bunnyhop-lol) | Browser | Bunny hopping &amp; surfing |
-| [Counter-Strike: Source Surf (Surfd)](#game-web-counter-strike-source-surf-surfd) | Browser | Bunny hopping &amp; surfing |
-| [Crash Bash Online](#game-web-crash-bash-online) | Browser | Arcade collections &amp; party |
-| [Doom Multiplayer (Silent Space Marine)](#game-web-doom-multiplayer-silent-space-marine) | Browser | Shooters &amp; bullet hell |
-| [Grand Theft Auto III](#game-web-grand-theft-auto-iii) | Browser | Action &amp; adventure |
-| [Minecraft 1.8.8 (EaglercraftX)](#game-web-minecraft-1-8-8-eaglercraftx) | Browser | Simulation, management &amp; building |
-| [Nacht der Untoten](#game-web-nacht-der-untoten) | Browser | Shooters &amp; bullet hell |
-| [Pro Evolution Soccer 6](#game-web-pro-evolution-soccer-6) | Browser | Sports |
-| [Quake II (q2.pieter.com)](#game-web-quake-ii) | Browser | Shooters &amp; bullet hell |
-| [QuakeWorld (q1.pieter.com)](#game-web-quakeworld) | Browser | Shooters &amp; bullet hell |
-| [Return to Castle Wolfenstein (rtcw.pieter.com)](#game-web-return-to-castle-wolfenstein) | Browser | Shooters &amp; bullet hell |
-| [RuneScape Classic](#game-web-runescape-classic) | Browser | Role-playing |
-| [Super Mario Zombies](#game-web-super-mario-zombies) | Browser | Shooters &amp; bullet hell |
-| [The Simpsons: Hit &amp; Run](#game-web-the-simpsons-hit-run) | Browser | Action &amp; adventure |
-| [Urban Terror (ut.pieter.com)](#game-web-urban-terror-listed-as-unreal-tournament) | Browser | Shooters &amp; bullet hell |
-| [Claude of Duty: Vibe Slops II (froydinger mirror)](#game-web-claude-of-duty-vibe-slops-ii-froydinger-mirror) | Browser | Shooters &amp; bullet hell |
-| [Kino der Toten (GoofyAhhBro69420 mirror)](#game-web-kino-der-toten-goofyahhbro69420-mirror) | Browser | Shooters &amp; bullet hell |
-| [Zuma · ATB HTML5](#game-atb-zuma) | Browser | Puzzle &amp; casual |
-| [Cut the Rope · ATB HTML5](#game-atb-cutrope) | Browser | Puzzle &amp; casual |
-| [Virtueel Zoetermeer](#game-virtueel-zoetermeer) | Browser | Simulation, management &amp; building |
-| [Formula One 06 · Browser edition](#game-web-f1-06) | Browser | Racing &amp; driving |
-| [SSX 3 · Browser edition](#game-web-ssx3) | Browser | Sports |
-| [Tekken 5 · Browser edition](#game-web-tekken5) | Browser | Fighting |
-| [WWE SmackDown! vs. RAW · Browser edition](#game-web-smackdown-vs-raw) | Browser | Fighting |
-| [Black Ops Zombies · Vel.gg](#game-web-black-ops-zombies-vel) | Browser | Shooters &amp; bullet hell |
-| [Diablo Web · Shareware demo](#game-d07riv-diabloweb) | Browser demo | Role-playing |
-| [Star Wars Jedi Knight: Dark Forces II · OpenJKDF2 demo](#game-openjkdf2) | Browser demo | Action &amp; adventure |
-| [Little Big Adventure 1/2 · Exploration demo](#game-lba2remake) | Browser demo | Action &amp; adventure |
-| [Total Annihilation · Nanolathe](#game-nanolathe) | Browser demo | Strategy &amp; tower defense |
-| [Quake II · Qwasm2](#game-qwasm2) | Browser demo | Shooters &amp; bullet hell |
-| [Quake · Qwasm](#game-qwasm) | Browser demo | Shooters &amp; bullet hell |
-| [Doom · Dwasm](#game-dwasm) | Browser demo | Shooters &amp; bullet hell |
-| [Arx Fatalis · Arxwasm demo](#game-arxwasm) | Browser demo | Role-playing |
-| [Motocross Madness 2 · OpenMCM2](#game-openmcm2) | Browser demo | Racing &amp; driving |
-| [Return to Castle Wolfenstein · Wwasm](#game-wwasm) | Browser demo | Shooters &amp; bullet hell |
-| [Diablo (diablo_web)](#game-web-diablo) | Browser demo | Role-playing |
-| [Half-Life and Counter-Strike 1.6 (WebXash)](#game-web-half-life-and-counter-strike-1-6-webxash) | Browser demo | Shooters &amp; bullet hell |
-| [NetQuake.io](#game-web-netquake-io) | Browser demo | Shooters &amp; bullet hell |
-| [Quake III Arena (q3js)](#game-web-quake-iii-arena) | Browser demo | Shooters &amp; bullet hell |
-| [Battlefield 1942 · Browser demo](#game-bf1942-web) | Browser demo | Shooters &amp; bullet hell |
-| [Command &amp; Conquer: Red Alert 2](#game-web-command-conquer-red-alert-2) | Browser · original files | Strategy &amp; tower defense |
-| [Grand Theft Auto: Vice City](#game-web-grand-theft-auto-vice-city) | Browser · original files | Action &amp; adventure |
-
-### Downloads and source builds
-
-| Game | Access | Genre |
-| --- | --- | --- |
-| [OpenRA: Red Alert, Tiberian Dawn and Dune 2000](#game-openra-openra) | Download | Strategy &amp; tower defense |
-| [Transport Tycoon Deluxe · OpenTTD](#game-openttd-openttd) | Download | Simulation, management &amp; building |
-| [Warzone 2100](#game-warzone2100-warzone2100) | Download | Strategy &amp; tower defense |
-| [Heroes of Might and Magic II · fheroes2](#game-fheroes2) | Download | Strategy &amp; tower defense |
-| [Daggerfall Unity](#game-daggerfall-unity) | Download | Role-playing |
-| [Cube 2: Sauerbraten · Sour](#game-sour) | Download | Shooters &amp; bullet hell |
-| [Crystal Caves · OpenCrystalCaves Episode 1](#game-open-crystal-caves) | Download | Platformers |
-| [RollerCoaster Tycoon 2 · OpenRCT2](#game-openrct2-openrct2) | Source build | Simulation, management &amp; building |
-| [Diablo and Hellfire · DevilutionX](#game-diasurgical-devilutionx) | Source build | Role-playing |
-| [VVVVVV · Source release](#game-vvvvvv) | Source build | Platformers |
-| [The Legend of Zelda: Majora&#x27;s Mask · Zelda64Recomp](#game-zelda64recomp-zelda64recomp) | Source build | Action &amp; adventure |
-| [The Elder Scrolls III: Morrowind · OpenMW](#game-openmw-openmw) | Source build | Role-playing |
-| [The Legend of Zelda: Twilight Princess · Dusklight](#game-twilitrealm-dusklight) | Source build | Action &amp; adventure |
-| [Heroes of Might and Magic III · VCMI](#game-vcmi-vcmi) | Source build | Strategy &amp; tower defense |
-| [The Legend of Zelda: Ocarina of Time · Ship of Harkinian](#game-harbourmasters-shipwright) | Source build | Action &amp; adventure |
-| [Sonic Unleashed · Unleashed Recompiled](#game-hedge-dev-unleashedrecomp) | Source build | Platformers |
-| [The Legend of Zelda: A Link to the Past · zelda3](#game-snesrev-zelda3) | Source build | Action &amp; adventure |
-| [3D Pinball: Space Cadet](#game-k4zmu2a-spacecadetpinball) | Source build | Puzzle &amp; casual |
-| [Theme Hospital · CorsixTH](#game-corsixth-corsixth) | Source build | Simulation, management &amp; building |
-| [Jak and Daxter · OpenGOAL](#game-opengoal) | Source build | Platformers |
-| [Caesar III · Julius](#game-julius) | Source build | Simulation, management &amp; building |
-| [Mario Kart 64 · SpaghettiKart](#game-harbourmasters-spaghettikart) | Source build | Racing &amp; driving |
-| [Caesar III · Augustus](#game-augustus) | Source build | Simulation, management &amp; building |
-| [Star Fox 64 · Starship](#game-harbourmasters-starship) | Source build | Shooters &amp; bullet hell |
-| [Banjo-Kazooie · Banjo Recompiled](#game-banjorecomp-banjorecomp) | Source build | Platformers |
-| [Sword and Fairy · SDLPal](#game-sdlpal) | Source build / browser | Role-playing |
-| [Chris Sawyer’s Locomotion · OpenLoco](#game-openloco) | Source build | Simulation, management &amp; building |
-| [Breath of the Wild · Savage Wind](#game-savagewind) | Source build | Action &amp; adventure |
-| [Super Mario 64 · sm64coopdx](#game-coop-deluxe-sm64coopdx) | Source build | Platformers |
-| [Cave Story · doukutsu-rs](#game-doukutsu-rs) | Source build | Platformers |
-| [Carmageddon · Dethrace](#game-dethrace-labs-dethrace) | Source build | Racing &amp; driving |
-| [Minecraft Java Edition · Horizon](#game-horizon) | Source build | Simulation, management &amp; building |
-| [Arx Fatalis · Arx Libertatis](#game-arx-libertatis) | Source build | Role-playing |
-| [LEGO Island · isle-portable](#game-isledecomp-isle-portable) | Source build / browser | Action &amp; adventure |
-| [Lost Odyssey · Recomp](#game-lost-odyssey-recomp) | Source build | Role-playing |
-| [Sonic Mania Decompilation](#game-rsdkmodding-sonic-mania-decompilation) | Source build | Platformers |
-| [The Legend of Zelda: Tears of the Kingdom · UltraTears](#game-ultratears) | Source build | Action &amp; adventure |
-| [Silent Hill · PsyCross port](#game-silent-hill-pc) | Source build / browser | Action &amp; adventure |
-| [Bloodborne · bbhost](#game-bbhost) | Source build | Action &amp; adventure |
-| [Mario Kart Wii · KartPad](#game-kartpad) | Source build | Racing &amp; driving |
-| [Nox · OpenNox](#game-opennox) | Source build | Role-playing |
-| [The Legend of Zelda: Tears of the Kingdom · TotK Recomp](#game-totk-recomp) | Source build | Action &amp; adventure |
-| [Super Smash Bros. Ultimate · OpenSmash](#game-opensmash-ultimate) | Source build | Fighting |
-| [Doom 3 · D3Wasm](#game-d3wasm) | Source build / browser | Shooters &amp; bullet hell |
-| [God of War: Chains of Olympus · PSP Web Recomp](#game-god-of-war-chains-of-olympus-psp-web) | Source build | Action &amp; adventure |
-| [Grand Theft Auto: Vice City Stories · PS2 recompilation](#game-gta-vcs) | Source build | Action &amp; adventure |
-| [Splinter Cell: Double Agent · Xbox recompilation](#game-scda-xbe) | Source build | Action &amp; adventure |
-| [Super Mario Bros. Wonder · SuperWonders](#game-super-mario-bros-wonder-superwonders) | Source build | Platformers |
-| [GoldenEye 007 · Project Midas](#game-project-midas) | Source build | Shooters &amp; bullet hell |
-| [Forza Horizon 1 · ReImagined](#game-fh1-reimagined) | Source build | Racing &amp; driving |
-| [Xenoblade Chronicles 2 · Switch 2 Edition Recomp](#game-xenoblade-chronicles-2-switch-2-recomp) | Source build | Role-playing |
-| [GoldenEye 007 · jkdansereau port](#game-goldeneye-jkdansereau) | Source build | Shooters &amp; bullet hell |
-| [Metroid Dread · PC recompilation preview](#game-metroid-dread-recomp) | Source build | Platformers |
-| [Monster Hunter Generations Ultimate · MHGU Recomp](#game-mhgu-recomp) | Source build | Role-playing |
-| [Mortal Kombat: Shaolin Monks · OpenShao](#game-openshao) | Source build | Action &amp; adventure |
-| [Namco 2x Systems · arcade reconstructions](#game-namco-2x-systems) | Source build | Arcade collections &amp; party |
-| [Crash Team Racing · High Octane](#game-ctr-high-octane) | Source build / browser | Racing &amp; driving |
-| [Gran Turismo 2 · PC / Browser](#game-gt2-pc) | Source build / browser | Racing &amp; driving |
-| [Dead or Alive Xtreme Beach Volleyball · native port](#game-doaxvb-native) | Source build | Sports |
-| [Halo 3 · Native Port](#game-halo-3-summers-port) | Source build | Shooters &amp; bullet hell |
-| [Diddy Kong Racing · Golden Balloon](#game-goldenballoon) | Source build / browser | Racing &amp; driving |
-| [Midtown Madness · Open1560](#game-open1560) | Source build | Racing &amp; driving |
-| [Zelda II: The Adventure of Link · z2rs](#game-troyedwardsjr-z2rs) | Source build / browser | Role-playing |
-| [Dune II · Dune Dynasty](#game-dune-dynasty) | Source build | Strategy &amp; tower defense |
-| [Tekken Tag Tournament 2 · Shihab PC port](#game-tekken-tag2-shihab) | Source build | Fighting |
-| [Gravity Rush 2 · native PC port](#game-gravity-rush2-pc) | Source build | Action &amp; adventure |
-| [Bayonetta 3 · Witch Time](#game-witch-time) | Source build | Action &amp; adventure |
-| [God of War · Native PC](#game-gow-native-pc) | Source build | Action &amp; adventure |
-| [WipEout Omega Collection · PC port](#game-wipeout-pc) | Source build | Racing &amp; driving |
-| [Age of Empires / Rise of Rome · basic reimplementation](#game-aoe-free-remake) | Source build | Strategy &amp; tower defense |
-| [The Legend of Zelda: Tears of the Kingdom · Weeping of the Empire](#game-weeping-empire) | Source build | Action &amp; adventure |
-| [Gears of War 2 · gow2-recomp](#game-gow2-santi) | Source build | Shooters &amp; bullet hell |
-| [Soulcalibur II · Soulcalibur II Recomp](#game-soulcalibur2-recomp) | Source build | Fighting |
-| [Midnight Club: Los Angeles Complete Edition · Renan fork](#game-mcla-renan) | Source build | Racing &amp; driving |
-| [The Legend of Zelda: Phantom Hourglass · Recomp](#game-phantom-hourglass-recomp) | Source build | Action &amp; adventure |
-| [Touhou 8: Imperishable Night](#game-th08) | Source build / browser | Shooters &amp; bullet hell |
-| [Magic Carpet 2 · Magic Carpet 2 HD](#game-magic-carpet2-hd) | Source build | Action &amp; adventure |
-| [Metroid Prime Remastered · PrimeRecomp](#game-prime-remastered) | Source build | Action &amp; adventure |
-| [007: From Russia with Love · Xbox recompilation](#game-007-frwl-xbe) | Source build | Shooters &amp; bullet hell |
-| [TimeSplitters: Future Perfect · Recomp](#game-timesplitters-fp) | Source build | Shooters &amp; bullet hell |
-| [Super Smash Bros. Brawl · Brawl Recompiled](#game-brawl-recompiled) | Source build | Fighting |
-| [Soul Sacrifice Delta · ss-delta](#game-soul-sacrifice-delta-recomp) | Source build | Role-playing |
-| [MediEvil · Dan’s Revival](#game-medievil-dans-revival) | Source build | Action &amp; adventure |
-| [Halo: Combat Evolved · Chupathingy](#game-chupathingy) | Source build | Shooters &amp; bullet hell |
-| [Killzone 2 · Project Pyrrhus](#game-pyrrhus) | Source build | Shooters &amp; bullet hell |
-| [Soldier of Fortune · openMERC](#game-openmerc) | Source build | Shooters &amp; bullet hell |
-| [Fallout 2 · F2 Touch](#game-fallout-2-touch) | Source build / browser | Role-playing |
-| [Xenogears · Weltall](#game-weltall) | Source build | Role-playing |
-| [Need for Speed: Underground 2 · Revived Android](#game-need-for-speed-underground-2-revived-android) | Source build | Racing &amp; driving |
-| [Metroid Prime 2: Echoes · Echoes Unbound](#game-echoes-unbound) | Source build | Action &amp; adventure |
-| [Sensible World of Soccer · OpenSWOS](#game-openswos) | Source build | Sports |
-| [Kingdom Hearts: Chain of Memories · ReKHCoM](#game-rekhcom) | Source build / browser | Role-playing |
-| [Resident Evil Code: Veronica X · PS3 recompilation](#game-code-veronica-ps3-recomp) | Source build | Action &amp; adventure |
-| [Capcom arcade recompilations · CPS-2 Recomp](#game-cps2-recomp) | Source build | Arcade collections &amp; party |
-| [Super Smash Bros. for Wii U · Smash 4 PC](#game-smash4pc) | Source build | Fighting |
-| [Need for Speed: Underground 2 · Apple Silicon port](#game-nfsu2-mac) | Source build | Racing &amp; driving |
-| [F-Zero · F-Zero Forever](#game-fzero-forever) | Source build | Racing &amp; driving |
-| [DX-Ball 1.07](#game-dx-ball) | Source build | Puzzle &amp; casual |
-| [007: Everything or Nothing · PC Recompilation](#game-007-eon) | Source build | Action &amp; adventure |
-| [The Legend of Zelda: Skyward Sword HD · SkywardRecomp](#game-skyward-sword-hd-recomp) | Source build | Action &amp; adventure |
-| [Odin Sphere Leifthrasir · PC port](#game-odin-sphere-pc) | Source build | Role-playing |
-| [The Need for Speed Special Edition · Spirited Drive](#game-spirited-drive) | Source build | Racing &amp; driving |
-| [Teenage Mutant Ninja Turtles (1989) · Native Port](#game-tmnt-port) | Source build | Action &amp; adventure |
-| [Torchlight · Rekindled](#game-torchlight-rekindled) | Source build | Role-playing |
-| [Killzone 3 · Project Helghast early port](#game-killzone3-helghast) | Source build | Shooters &amp; bullet hell |
-| [Stunts HD](#game-stunts-hd) | Source build / browser | Racing &amp; driving |
-| [Formula One Championship Edition · F1 CE Recomp](#game-f1-ce-recomp) | Source build | Racing &amp; driving |
-| [Baroque · Native PC Port](#game-baroque-native) | Source build | Role-playing |
-| [Need for Speed: Carbon · SpeedBreaker Carbon](#game-speedbreaker-carbon) | Source build | Racing &amp; driving |
-| [Legend of Legaia](#game-legaia) | Source build / browser | Role-playing |
-| [Command &amp; Conquer: Zero Hour · NewShoes](#game-newshoes) | Source build / browser | Strategy &amp; tower defense |
-| [Touhou 9.5: Shoot the Bullet](#game-th095) | Source build | Shooters &amp; bullet hell |
-| [Twisted Metal: Black · The Bozos](#game-tmb-bozos) | Source build | Racing &amp; driving |
-| [TimeSplitters 2 · Native PC Port](#game-timesplitters2-native) | Source build | Shooters &amp; bullet hell |
-| [DOOM Eternal · Apple Silicon Recomp](#game-doom-eternal-recomp) | Source build | Shooters &amp; bullet hell |
-| [Xenogears · Project Exodus](#game-xenogears-project-exodus) | Source build | Role-playing |
-| [Gran Turismo 4 · ReGPU](#game-gran-turismo-4-regpu) | Source build | Racing &amp; driving |
-| [SegaSonic The Hedgehog · native port](#game-segasonic-native) | Source build | Platformers |
-| [X-Men 2: Clone Wars · XMen2 PC](#game-xmen2-pc) | Source build | Action &amp; adventure |
-| [Mirror’s Edge for iPad · Glassline](#game-glassline) | Source build | Platformers |
-| [Jak and Daxter trilogy · Precursor](#game-precursor) | Source build | Platformers |
-| [Grandia III · PC recompilation](#game-grandia3-pc) | Source build | Role-playing |
-| [Total Annihilation: Kingdoms · OpenKingdoms](#game-openkingdoms) | Source build / browser | Strategy &amp; tower defense |
-| [Condemned 2: Bloodshot · Bloodier Edition](#game-condemned2-bloodier) | Source build | Action &amp; adventure |
-| [NHL 2K8 · Windows recompilation](#game-nhl2k8) | Source build | Sports |
-| [Ace Combat 04 · ProjectStonehenge](#game-project-stonehenge) | Source build | Shooters &amp; bullet hell |
-| [Tony Hawk’s American Wasteland · Wasteland Recomp](#game-wasteland-recomp) | Source build | Sports |
-| [Civilization II Multiplayer Gold · OpenCiv2](#game-openciv2) | Source build | Strategy &amp; tower defense |
-| [Project I.G.I. · IGI-RE](#game-igi-re) | Source build | Shooters &amp; bullet hell |
-| [Dreams to Reality · Recompiled](#game-dreams-recomp) | Source build | Action &amp; adventure |
-| [Demon’s Souls · DSouls NX Public Preview](#game-dsouls-nx) | Source build | Role-playing |
-| [San Francisco Rush 2049 · Recompiled](#game-rush2049) | Source build / browser | Racing &amp; driving |
-| [Kirby Air Ride · Recompiled](#game-kirby-air-ride) | Source build | Racing &amp; driving |
-| [Muppet RaceMania · Recompiled](#game-muppet-racemania) | Source build | Racing &amp; driving |
-| [Crash Bandicoot 2 · CB2-Online](#game-crash-bandicoot-2-online) | Source build | Platformers |
-| [Mario Strikers Charged · PS Vita](#game-strikers-charged-vita) | Source build | Sports |
-| [Stunt Race FX · Mabec enhanced port](#game-stunt-race-fx-mabec) | Source build | Racing &amp; driving |
-| [Midnight Club 3: DUB Edition Remix · mc3-web](#game-mc3-web) | Source build / browser | Racing &amp; driving |
-| [Deus Ex · Aerugo](#game-deus-ex-aerugo) | Source build | Role-playing |
-| [Silent Hill 4: The Room · Xbox Recomp](#game-silent-hill-4-xbox-recomp) | Source build | Action &amp; adventure |
-| [Virtua Cop 2 · Web and Linux Port](#game-virtua-cop-2-web) | Source build / browser | Shooters &amp; bullet hell |
-| [The Chronicles of Riddick: Escape from Butcher Bay · XBE Recomp](#game-riddick-escape-from-butcher-bay-recompiled) | Source build | Shooters &amp; bullet hell |
-| [Ultima VI — Amiga port](#game-ultima6) | Source build / browser | Role-playing |
-| [GunZ: The Duel · GunZRs](#game-gunzrs) | Source build | Shooters &amp; bullet hell |
-| [American McGee’s Alice · Alice Web](#game-alice-web) | Source build / browser | Action &amp; adventure |
-| [Tropico · Tropico1Recomp](#game-tropico1-recomp) | Source build | Simulation, management &amp; building |
-| [The Beatles: Rock Band · Recomp](#game-the-beatles-rock-band-recomp) | Source build | Rhythm |
-| [Conker&#x27;s Bad Fur Day · n64hub web fork](#game-conker-web) | Source build / browser | Platformers |
-| [Diablo II · Rust/WASM prototype](#game-diablo2-rust-wasm) | Source build | Role-playing |
-| [Open Dark Colony](#game-dark-colony) | Source build / browser | Strategy &amp; tower defense |
-| [GeneralsX Web · Zero Hour](#game-web-generalsx) | Source build / browser | Strategy &amp; tower defense |
-| [WoW: Shadowfang Keep · Standalone slice](#game-wow-shadowfang-slice) | Source build | Role-playing |
-| [Banjo-Kazooie · n64hub web fork](#game-banjo-web) | Source build / browser | Platformers |
-| [The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork](#game-zelda-web) | Source build / browser | Action &amp; adventure |
-| [Donkey Kong 64 · n64hub web fork](#game-dk64-web) | Source build / browser | Platformers |
-| [Chessmaster 9000 · Chessmaster-Web](#game-chessmaster-web) | Source build / browser | Strategy &amp; tower defense |
-| [Dicing Knight. · Native recompilation](#game-dicing-knight) | Source build | Role-playing |
-| [Holiday Island · Source Port](#game-holiday-island-port) | Source build | Simulation, management &amp; building |
-| [Max Payne · WebAssembly Recompilation](#game-max-payne-re) | Source build | Shooters &amp; bullet hell |
-| [SkyRoads · Definitive](#game-skyroads-definitive) | Source build | Racing &amp; driving |
-| [DiRT 3 Complete Edition · Apple Silicon compatibility launcher](#game-dirt3-mac32) | Download / source build | Racing &amp; driving |
-
-
-## Run in browser
-
-1. <a name="game-wipeout-rewrite"></a>**Wipeout Rewrite**
-
-   <a href="https://phoboslab.org/wipegame/"><img src="assets/screenshots/wipeout-entry.jpg" width="760" alt="Browser edition selection page"></a>
-
-   <sub>Browser edition selection page <a href="https://phoboslab.org/wipegame/">Image source</a></sub>
-
-   A C rewrite and browser port of Wipeout, racing anti-gravity craft on futuristic tracks.
-
-   **Platforms:** Desktop browser
-
-   **Run:** Open the page and choose FULL VERSION or MINIMAL VERSION; the latter omits the intro and music and is about 11 MB.
-
-   [**Open browser edition**](https://phoboslab.org/wipegame/) · [Project information](https://github.com/phoboslab/wipeout-rewrite)
-
-   [↑ Back to directory](#game-index)
-
-2. <a name="game-bananabread"></a>**Cube 2 · BananaBread**
-
-   <a href="https://kripken.github.io/BananaBread/cube2/bb.html"><img src="assets/screenshots/bananabread-entry.jpg" width="760" alt="3D scene automatically loaded by the page"></a>
-
-   <sub>3D scene automatically loaded by the page <a href="https://kripken.github.io/BananaBread/cube2/bb.html">Image source</a></sub>
-
-   A Sauerbraten-based browser FPS demonstration with bot matches, 3D environments and map-editing capabilities.
-
-   **Platforms:** Desktop browser
-
-   **Run:** Open the page and wait for loading; the map and bot-match scene appear automatically.
-
-   [**Open browser edition**](https://kripken.github.io/BananaBread/cube2/bb.html) · [Project information](https://github.com/kripken/BananaBread)
-
-   [↑ Back to directory](#game-index)
-
-3. <a name="game-micropolisjs"></a>**MicropolisJS**
-
-   <a href="https://www.graememcc.co.uk/micropolisJS"><img src="assets/screenshots/micropolisjs-entry.jpg" width="760" alt="Welcome screen and map preview"></a>
-
-   <sub>Welcome screen and map preview <a href="https://www.graememcc.co.uk/micropolisJS">Image source</a></sub>
-
-   Zone homes, shops and factories, connect roads and power, and balance the budget and city needs in this JavaScript port of the open-source Micropolis simulator.
-
-   **Platforms:** Desktop browser
-
-   **Run:** Open the site and choose Play this map, or generate a different map first.
-
-   [**Open browser edition**](https://www.graememcc.co.uk/micropolisJS) · [Project source](https://github.com/graememcc/micropolisJS)
-
-   [↑ Back to directory](#game-index)
-
-4. <a name="game-marbleblast-gold"></a>**Marble Blast Gold · MBHaxe**
-
-   <a href="https://marbleblastgold.randomityguy.me"><img src="assets/screenshots/marbleblast-gold-entry.jpg" width="760" alt="Gold main menu"></a>
-
-   <sub>Gold main menu <a href="https://marbleblastgold.randomityguy.me">Image source</a></sub>
-
-   Roll a marble around 3D courses, collect gems and reach the finish. This Haxe project also offers separate browser editions of Platinum, Ultra and PlatinumQuest.
-
-   **Platforms:** Desktop and mobile browsers
-
-   **Run:** Open the Gold link, wait for the main menu and choose Play. Links to the other editions are listed below.
-
-   [**Open browser edition**](https://marbleblastgold.randomityguy.me) · [Project source](https://github.com/RandomityGuy/MBHaxe) · [Original-series entry](https://marbleblast.randomityguy.me) · [Ultra edition](https://marbleblastultra.randomityguy.me) · [PlatinumQuest edition](https://platinumquest.randomityguy.me)
-
-   [↑ Back to directory](#game-index)
-
-5. <a name="game-panzer-marshal"></a>**Panzer Marshal · Open Panzer**
-
-   <a href="https://panzermarshal.com/"><img src="assets/screenshots/panzer-marshal-entry.jpg" width="760" alt="Game main menu"></a>
-
-   <sub>Game main menu <a href="https://panzermarshal.com/">Image source</a></sub>
-
-   Command infantry, tanks and aircraft across hex-grid battlefields, capture objectives and manage supply in an HTML5 strategy game inspired by Panzer General II.
-
-   **Platforms:** Desktop and mobile browsers
-
-   **Run:** Open the site, wait for the Panzer Marshal menu and choose New Game.
-
-   [**Open browser edition**](https://panzermarshal.com/) · [Project source](https://github.com/nicupavel/openpanzer)
-
-   [↑ Back to directory](#game-index)
-
-6. <a name="game-hit-run-vheissu"></a>**The Simpsons: Hit &amp; Run · Three.js reconstruction**
-
-   <a href="https://vheissu.github.io/hit-and-run-web/"><img src="https://raw.githubusercontent.com/Vheissu/hit-and-run-web/main/docs/media/homer-and-marge.jpg" width="760" alt="Project image supplied by the author"></a>
-
-   <sub>Project image supplied by the author <a href="https://github.com/Vheissu/hit-and-run-web/blob/main/README.md">Image source</a></sub>
-
-   A Three.js reconstruction using original map and mission data for driving and exploration in Springfield; physics and some interactions remain reconstructed systems.
-
-   **Platforms:** Desktop browser
-
-   **Run:** Open the page, wait for loading and select Start followed by New Game.
-
-   [**Open browser edition**](https://vheissu.github.io/hit-and-run-web/) · [Project information](https://github.com/Vheissu/hit-and-run-web)
-
-   [↑ Back to directory](#game-index)
-
-7. <a name="game-cuttherope-dx"></a>**Cut the Rope DX**
-
-   <a href="https://ctrh-org.github.io/cuttherope-dx/"><img src="assets/screenshots/cuttherope-dx-entry.jpg" width="760" alt="Web edition start menu from the project author"></a>
-
-   <sub>Web edition start menu from the project author <a href="https://github.com/ctrh-org/cuttherope-dx/blob/8591981762a014f4cefee8e75efb0f22b5b969bb/src/CutTheRopeDX.Browser/wwwroot/screenshots/landscape_ss_01.webp">Image source</a></sub>
-
-   Cut ropes to guide candy through obstacles, collect stars and feed Om Nom. An enhanced edition based on the decompiled PC game, with additional boxes and a browser build.
-
-   **Platforms:** Browser (WebAssembly) / Windows / macOS (Apple Silicon) / Linux
-
-   **Run:** Open the browser link, wait for resources to load, then select Play. Desktop builds are available from the project Releases page.
-
-   [**Open browser edition**](https://ctrh-org.github.io/cuttherope-dx/) · [Project information](https://github.com/ctrh-org/cuttherope-dx)
-
-   [↑ Back to directory](#game-index)
-
-8. <a name="game-aerofoil"></a>**Aerofoil · Glider PRO**
-
-   <a href="https://galeforcegames.itch.io/aerofoil"><img src="assets/screenshots/aerofoil-entry.jpg" width="760" alt="Introduction inside the browser game window"></a>
-
-   <sub>Introduction inside the browser game window <a href="https://galeforcegames.itch.io/aerofoil">Image source</a></sub>
-
-   A port of Glider PRO based on its author-released code and assets; guide a paper plane through rooms, air currents and obstacles.
-
-   **Platforms:** Desktop browser
-
-   **Run:** Click Run game on itch.io, then proceed through the introduction to the game window.
-
-   [**Open browser edition**](https://galeforcegames.itch.io/aerofoil) · [Project information](https://github.com/elasota/Aerofoil)
-
-   [↑ Back to directory](#game-index)
-
-9. <a name="game-browsing-isaac"></a>**The Binding of Isaac: Repentance+ · The Browsing of Isaac**
-
-   <a href="https://tboi.online"><img src="assets/screenshots/browsing-isaac-entry.jpg" width="760" alt="Opening sequence displayed by the current page"></a>
-
-   <sub>Opening sequence displayed by the current page <a href="https://tboi.online">Image source</a></sub>
-
-   A browser edition statically recompiled from the Windows executable to WASM, with randomized dungeons, shooting and item combinations.
-
-   **Platforms:** Desktop or mobile browser
-
-   **Run:** Open tboi.online, wait for the initial load and introduction, then start from the game menu.
-
-   [**Open browser edition**](https://tboi.online) · [Project information](https://github.com/chiikabu/the-browsing-of-isaac)
-
-   [↑ Back to directory](#game-index)
-
-10. <a name="game-pokemon-claude-red"></a>**Pokémon Claude Red**
-
-    <a href="https://claudered.dev"><img src="https://raw.githubusercontent.com/levy-street/pokemon-claude-red/media/screens/title.png" width="760" alt="Upstream title screen"></a>
-
-    <sub>Upstream title screen <a href="https://raw.githubusercontent.com/levy-street/pokemon-claude-red/media/screens/title.png">Image source</a></sub>
-
-    Travel from Pallet Town across Kanto, catch Pokémon and challenge Gym Leaders in an author-reported Claude-built JavaScript reconstruction with desktop and mobile browser support.
-
-    **Platforms:** Desktop and mobile browsers
-
-    **Run:** Open the link and follow the on-screen prompt to enable sound and start; registration is optional.
-
-    [**Open browser edition**](https://claudered.dev) · [Project source](https://github.com/levy-street/pokemon-claude-red)
-
-    [↑ Back to directory](#game-index)
-
-11. <a name="game-opensgolf"></a>**SimGolf · OpenSGolf**
-
-    <a href="https://crspytopgn.github.io/opensgolf/"><img src="https://raw.githubusercontent.com/crspytopgn/opensgolf/main/docs/images/golfers.jpg" width="760" alt="Upstream gameplay screenshot using original SimGolf assets"></a>
-
-    <sub>Upstream gameplay screenshot using original SimGolf assets <a href="https://github.com/crspytopgn/opensgolf/blob/main/README.md">Image source</a></sub>
-
-    Design golf holes, manage a resort and play rounds, with free replacement graphics or optional files from your own SimGolf copy.
-
-    **Platforms:** Desktop and mobile browsers; Windows / macOS / Linux / Android apps also available
-
-    **Run:** Open the page and choose Play with free graphics. Alternatively select your own SimGolf folder, ZIP or CD image; original files are read locally.
-
-    [**Open browser edition**](https://crspytopgn.github.io/opensgolf/) · [Project source](https://github.com/crspytopgn/opensgolf)
-
-    [↑ Back to directory](#game-index)
-
-12. <a name="game-weltendaemmerung"></a>**Weltendämmerung**
-
-    <a href="https://s-macke.github.io/weltendaemmerung/"><img src="assets/screenshots/weltendaemmerung-entry.jpg" width="760" alt="Current title screen"></a>
-
-    <sub>Current title screen <a href="https://s-macke.github.io/weltendaemmerung/">Image source</a></sub>
-
-    A browser reimplementation of a two-player C64 strategy game, with asymmetric armies, movement, attacks and fortification.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the page and click START GAME to enter the turn-based game.
-
-    [**Open browser edition**](https://s-macke.github.io/weltendaemmerung/) · [Project information](https://github.com/s-macke/weltendaemmerung)
-
-    [↑ Back to directory](#game-index)
-
-13. <a name="game-battlecity"></a>**Battle City**
-
-    <a href="https://battle-city.berrry.app"><img src="assets/screenshots/battlecity-entry.jpg" width="760" alt="Title menu"></a>
-
-    <sub>Title menu <a href="https://battle-city.berrry.app">Image source</a></sub>
-
-    Defend the eagle base and destroy enemy tanks while using the terrain for cover. Rebuilt from Famicom reverse-engineering notes, with one-player, two-player and construction menu options.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the site, select a mode on the title screen and press Enter.
-
-    [**Open browser edition**](https://battle-city.berrry.app) · [Project source](https://github.com/vgrichina/battlecity)
-
-    [↑ Back to directory](#game-index)
-
-14. <a name="game-snail-mail"></a>**Snail Mail**
-
-    <a href="https://snail.banteg.xyz"><img src="assets/screenshots/snail-mail-entry.jpg" width="760" alt="Click-to-play screen"></a>
-
-    <sub>Click-to-play screen <a href="https://snail.banteg.xyz">Image source</a></sub>
-
-    Deliver mail as Turbo the snail along highways in space, collect packages, avoid salt and blast slugs in a WebAssembly port built from recovered Windows game logic.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the page, wait for CLICK TO PLAY and click the screen to start.
-
-    [**Open browser edition**](https://snail.banteg.xyz) · [Project source](https://github.com/banteg/snail)
-
-    [↑ Back to directory](#game-index)
-
-15. <a name="game-atb-kingdomrush"></a>**Kingdom Rush Frontiers · ATB HTML5**
-
-    <a href="https://atbfun.github.io/kingdomrush/"><img src="assets/screenshots/atb-kingdomrush-menu.jpg" width="760" alt="Start screen of the current browser edition"></a>
-
-    <sub>Start screen of the current browser edition <a href="https://atbfun.github.io/kingdomrush/">Image source</a></sub>
-
-    Build archer towers, barracks, mage towers and artillery, and use heroes and abilities to defend the road. An HTML5 reconstruction of the original maps, campaign and tower-defense mechanics.
-
-    **Platforms:** Desktop or mobile browser, with mouse and touch support
-
-    **Run:** Open the page and click Start Defending, build towers on empty sites, then summon the first wave. Use Campaign Map to select a level.
-
-    [**Open browser edition**](https://atbfun.github.io/kingdomrush/) · [Project source](https://github.com/atbfun/kingdomrush)
-
-    [↑ Back to directory](#game-index)
-
-16. <a name="game-untangle"></a>**Untangle**
-
-    <a href="https://az9713.github.io/untangle-rebuild/rebuild/index.html"><img src="assets/screenshots/untangle-entry.jpg" width="760" alt="Puzzle board"></a>
-
-    <sub>Puzzle board <a href="https://az9713.github.io/untangle-rebuild/rebuild/index.html">Image source</a></sub>
-
-    Untangle a network by moving its dots until the connecting lines no longer cross. A small puzzle you can open directly in your browser.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the browser link.
-
-    [**Open browser edition**](https://az9713.github.io/untangle-rebuild/rebuild/index.html) · [Project source](https://github.com/az9713/untangle-rebuild)
-
-    [↑ Back to directory](#game-index)
-
-17. <a name="game-little-runner"></a>**Little Runner — Speed Lab**
-
-    <a href="https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html"><img src="assets/screenshots/dino-entry.jpg" width="760" alt="Demo start screen"></a>
-
-    <sub>Demo start screen <a href="https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html">Image source</a></sub>
-
-    Jump over desert plants and watch the speed increase. This independent demo reconstructs a speed rule investigated with REA, with simplified art and gameplay.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the link and start the demo.
-
-    [**Open browser edition**](https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html) · [Project source](https://github.com/zhxunzh84/rea-dino-reverse-engineering)
-
-    [↑ Back to directory](#game-index)
-
-18. <a name="game-web-counter-strike-1-6"></a>**Counter-Strike 1.6**
-
-    <a href="https://csjs.live"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-counter-strike-1-6.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-counter-strike-1-6.jpg">Image source</a></sub>
-
-    A Xash3D-based browser port offering classic Counter-Strike team matches and online servers.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the site, dismiss any optional poll and choose a server under SERVERS; wait for its assets to load.
-
-    [**Open browser edition**](https://csjs.live) · [Project information](https://csjs.live/)
-
-    [↑ Back to directory](#game-index)
-
-19. <a name="game-web-counter-strike-source-bunnyhop-bunnyhop-lol"></a>**Counter-Strike: Source Bunnyhop (bunnyhop.lol)**
-
-    <a href="https://bunnyhop.lol"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-counter-strike-source-bunnyhop-bunnyhop-lol.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-counter-strike-source-bunnyhop-bunnyhop-lol.jpg">Image source</a></sub>
-
-    A browser project recreating Counter-Strike: Source bunnyhop movement and timed courses.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page, choose a display name if prompted, then select PLAY or PLAY ONLINE.
-
-    [**Open browser edition**](https://bunnyhop.lol) · [Project information](https://bunnyhop.lol/)
-
-    [↑ Back to directory](#game-index)
-
-20. <a name="game-web-counter-strike-source-surf-surfd"></a>**Counter-Strike: Source Surf (Surfd)**
-
-    <a href="https://surfd.net"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-counter-strike-source-surf-surfd.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-counter-strike-source-surf-surfd.jpg">Image source</a></sub>
-
-    A browser surf game about preserving momentum along ramps and finishing timed courses.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page and choose Play now for a server, or Solo &amp; practice.
-
-    [**Open browser edition**](https://surfd.net) · [Project information](https://surfd.net/)
-
-    [↑ Back to directory](#game-index)
-
-21. <a name="game-web-crash-bash-online"></a>**Crash Bash Online**
-
-    <a href="https://crashbash.app/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-crash-bash-online.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-crash-bash-online.jpg">Image source</a></sub>
-
-    An unofficial browser port of the Crash Bash party minigames, including crates, polar pushing and tank battles.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page, wait for the menu and select SOLO VS CPU or a multiplayer battle; private rooms use shareable codes.
-
-    [**Open browser edition**](https://crashbash.app/) · [Project information](https://crashbash.app/)
-
-    [↑ Back to directory](#game-index)
-
-22. <a name="game-web-doom-multiplayer-silent-space-marine"></a>**Doom Multiplayer (Silent Space Marine)**
-
-    <a href="https://silentspacemarine.com/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-doom-multiplayer-silent-space-marine.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-doom-multiplayer-silent-space-marine.jpg">Image source</a></sub>
-
-    A WebAssembly Doom port with solo and multiplayer entry points over Cloudflare’s network.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page and select PLAY SOLO or START MULTIPLAYER; wait for the hosted data.
-
-    [**Open browser edition**](https://silentspacemarine.com/) · [Project information](https://silentspacemarine.com/)
-
-    [↑ Back to directory](#game-index)
-
-23. <a name="game-web-grand-theft-auto-iii"></a>**Grand Theft Auto III**
-
-    <a href="https://wasmarcade.com/gta3"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-grand-theft-auto-iii.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-grand-theft-auto-iii.jpg">Image source</a></sub>
-
-    A re3-based browser port for driving, exploring Liberty City and completing missions.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page and click PLAY GTA III; it streams and caches data and requires a WebGL 2.0 browser.
-
-    [**Open browser edition**](https://wasmarcade.com/gta3) · [Project information](https://wasmarcade.com/gta3)
-
-    [↑ Back to directory](#game-index)
-
-24. <a name="game-web-minecraft-1-8-8-eaglercraftx"></a>**Minecraft 1.8.8 (EaglercraftX)**
-
-    <a href="https://wasmarcade.com/minecraft"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-minecraft-1-8-8-eaglercraftx.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-minecraft-1-8-8-eaglercraftx.jpg">Image source</a></sub>
-
-    A browser sandbox port through EaglercraftX, for mining, building and survival.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Click PLAY MINECRAFT and wait for WebAssembly to load; worlds are saved in this browser.
-
-    [**Open browser edition**](https://wasmarcade.com/minecraft) · [Project information](https://wasmarcade.com/minecraft)
-
-    [↑ Back to directory](#game-index)
-
-25. <a name="game-web-nacht-der-untoten"></a>**Nacht der Untoten**
-
-    <a href="https://zombies.concentric.live/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-nacht-der-untoten.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-nacht-der-untoten.jpg">Image source</a></sub>
-
-    An unofficial browser zombie-survival project based on Nacht der Untoten.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** The original link redirects to zombies.concentric.live; skip the intro and follow the game menu.
-
-    [**Open browser edition**](https://zombies.concentric.live/) · [Project information](https://zombies.bitcoinsapi.com)
-
-    [↑ Back to directory](#game-index)
-
-26. <a name="game-web-pro-evolution-soccer-6"></a>**Pro Evolution Soccer 6**
-
-    <a href="https://pes6.optijuegos.net"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-pro-evolution-soccer-6.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-pro-evolution-soccer-6.jpg">Image source</a></sub>
-
-    The project describes this as a browser recompilation of the PSP edition of PES 6, with football matches and online options.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page and wait for its data, then select a match in-game; touch and desktop interfaces are available.
-
-    [**Open browser edition**](https://pes6.optijuegos.net) · [Project information](https://pes6.optijuegos.net)
-
-    [↑ Back to directory](#game-index)
-
-27. <a name="game-web-quake-ii"></a>**Quake II (q2.pieter.com)**
-
-    <a href="https://q2.pieter.com"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-quake-ii.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-quake-ii.jpg">Image source</a></sub>
-
-    An unofficial FTE-based browser edition for Quake II multiplayer matches.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Enter a nickname and click PLAY; wait for its assets to load before joining multiplayer.
-
-    [**Open browser edition**](https://q2.pieter.com) · [Project information](https://q2.pieter.com)
-
-    [↑ Back to directory](#game-index)
-
-28. <a name="game-web-quakeworld"></a>**QuakeWorld (q1.pieter.com)**
-
-    <a href="https://q1.pieter.com"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-quakeworld.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-quakeworld.jpg">Image source</a></sub>
-
-    An FTE QuakeWorld browser port for low-latency multiplayer arena combat.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Enter a nickname and click PLAY, then wait for the browser to load the game data.
-
-    [**Open browser edition**](https://q1.pieter.com) · [Project information](https://q1.pieter.com)
-
-    [↑ Back to directory](#game-index)
-
-29. <a name="game-web-return-to-castle-wolfenstein"></a>**Return to Castle Wolfenstein (rtcw.pieter.com)**
-
-    <a href="https://rtcw.pieter.com"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-return-to-castle-wolfenstein.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-return-to-castle-wolfenstein.jpg">Image source</a></sub>
-
-    A multiplayer browser port built on iortcw and Wwasm for team-based combat.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Enter a nickname and click PLAY; the site recommends desktop Chrome and caches about 380 MB on first load.
-
-    [**Open browser edition**](https://rtcw.pieter.com) · [Project information](https://rtcw.pieter.com)
-
-    [↑ Back to directory](#game-index)
-
-30. <a name="game-web-runescape-classic"></a>**RuneScape Classic**
-
-    <a href="https://runescapeclassic.gold/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-runescape-classic.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-runescape-classic.jpg">Image source</a></sub>
-
-    An unofficial community browser edition featuring the classic map, quests and skills.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Wait for the page, choose a world and use Pick a username to set up an account; third-party and wallet sign-in are optional.
-
-    [**Open browser edition**](https://runescapeclassic.gold/) · [Project information](https://runescapeclassic.gold)
-
-    [↑ Back to directory](#game-index)
-
-31. <a name="game-web-super-mario-zombies"></a>**Super Mario Zombies**
-
-    <a href="https://smz.fun/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-super-mario-zombies.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-super-mario-zombies.jpg">Image source</a></sub>
-
-    A fan browser project combining Mario themes with Black Ops-style zombie survival.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** The page first asks you to confirm ownership of Call of Duty: Black Ops; eligible players can then continue to map selection.
-
-    [**Open browser edition**](https://smz.fun/) · [Project information](https://smz.fun)
-
-    [↑ Back to directory](#game-index)
-
-32. <a name="game-web-the-simpsons-hit-run"></a>**The Simpsons: Hit &amp; Run**
-
-    <a href="https://shar-wasm.cjoseph.workers.dev/?skipmovie"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-the-simpsons-hit-run.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-the-simpsons-hit-run.jpg">Image source</a></sub>
-
-    A WebAssembly browser entry for The Simpsons: Hit &amp; Run, focused on driving and mission-based exploration.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the page and press Play to begin loading, using a WebAssembly-capable desktop browser.
-
-    [**Open browser edition**](https://shar-wasm.cjoseph.workers.dev/?skipmovie) · [Project information](https://shar-wasm.cjoseph.workers.dev/?skipmovie)
-
-    [↑ Back to directory](#game-index)
-
-33. <a name="game-web-urban-terror-listed-as-unreal-tournament"></a>**Urban Terror (ut.pieter.com)**
-
-    <a href="https://ut.pieter.com"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-urban-terror-listed-as-unreal-tournament.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-urban-terror-listed-as-unreal-tournament.jpg">Image source</a></sub>
-
-    A WebAssembly port of ioUrbanTerror for team-based shooting.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Enter a nickname and click PLAY; the site recommends desktop Chrome and caches game data on first load.
-
-    [**Open browser edition**](https://ut.pieter.com) · [Project information](https://ut.pieter.com)
-
-    [↑ Back to directory](#game-index)
-
-34. <a name="game-web-claude-of-duty-vibe-slops-ii-froydinger-mirror"></a>**Claude of Duty: Vibe Slops II (froydinger mirror)**
-
-    <a href="https://froydinger.github.io/claude-of-duty/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-claude-of-duty-vibe-slops-ii-froydinger-mirror.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-claude-of-duty-vibe-slops-ii-froydinger-mirror.jpg">Image source</a></sub>
-
-    A Three.js reconstruction of shooting on Black Ops II’s Hijacked map, originally by Luckey Faraday.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the mirror and click TAP OR CLICK TO LOAD, then wait for its map; an alternative mirror is linked.
-
-    [**Open browser edition**](https://froydinger.github.io/claude-of-duty/) · [Project information](https://github.com/Froydinger/claude-of-duty) · [Alternative mirror](https://goofyahhbro69420.github.io/Black-Ops-2)
-
-    [↑ Back to directory](#game-index)
-
-35. <a name="game-web-kino-der-toten-goofyahhbro69420-mirror"></a>**Kino der Toten (GoofyAhhBro69420 mirror)**
-
-    <a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-kino-der-toten-goofyahhbro69420-mirror.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-kino-der-toten-goofyahhbro69420-mirror.jpg">Image source</a></sub>
-
-    A solo Black Ops theater zombie-survival reconstruction by Luckey Faraday, available through a browser mirror.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Wait for the map and loadout to load, then choose ENTER THE THEATER.
-
-    [**Open browser edition**](https://goofyahhbro69420.github.io/COD-ZOMBIES/) · [Project information](https://github.com/GoofyAhhBro69420/COD-ZOMBIES)
-
-    [↑ Back to directory](#game-index)
-
-36. <a name="game-atb-zuma"></a>**Zuma · ATB HTML5**
-
-    <a href="https://atbfun.github.io/zuma/"><img src="assets/screenshots/atb-zuma-menu.jpg" width="760" alt="Start screen of the current browser edition"></a>
-
-    <sub>Start screen of the current browser edition <a href="https://atbfun.github.io/zuma/">Image source</a></sub>
-
-    Shoot colored balls to match and clear the chain before it reaches the end. The page describes this as a fan-made HTML5 port of Zuma Deluxe.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the page and click Start Game, or choose a level from the menu.
-
-    [**Open browser edition**](https://atbfun.github.io/zuma/) · [Project source](https://github.com/atbfun/zuma)
-
-    [↑ Back to directory](#game-index)
-
-37. <a name="game-atb-cutrope"></a>**Cut the Rope · ATB HTML5**
-
-    <a href="https://atbfun.github.io/cutrope/"><img src="assets/screenshots/atb-cutrope-menu.jpg" width="760" alt="Start screen of the current browser edition"></a>
-
-    <sub>Start screen of the current browser edition <a href="https://atbfun.github.io/cutrope/">Image source</a></sub>
-
-    Cut ropes so the candy collects stars and reaches Om Nom. This HTML5 port brings over 50 levels from the Flash version, with two chapters and locally saved progress.
-
-    **Platforms:** Desktop or mobile browser, with mouse and touch support
-
-    **Run:** Open the page and click Start Feeding, or use Select Level to choose a chapter and level.
-
-    [**Open browser edition**](https://atbfun.github.io/cutrope/) · [Project source](https://github.com/atbfun/cutrope)
-
-    [↑ Back to directory](#game-index)
-
-38. <a name="game-virtueel-zoetermeer"></a>**Virtueel Zoetermeer**
-
-    <a href="https://virtueelzoetermeer.bou.ke/"><img src="https://pbs.twimg.com/media/HVUFoFNXYAACIZG?format=jpg&amp;name=small" width="760" alt="Project preview from the author’s post"></a>
-
-    <sub>Project preview from the author’s post <a href="https://x.com/BvdBijl/status/2113601796438737023">Image source</a></sub>
-
-    Rebuild the Dutch city of Zoetermeer in a city-building game reconstructed from an early-2000s title and ported to browser WebAssembly.
-
-    **Platforms:** Desktop browser / WebAssembly
-
-    **Run:** Open the author’s online edition; the page loads its game data.
-
-    [**Open browser edition**](https://virtueelzoetermeer.bou.ke/) · [Project information](https://github.com/bouk/virtueel-zoetermeer)
-
-    [↑ Back to directory](#game-index)
-
-39. <a name="game-web-f1-06"></a>**Formula One 06 · Browser edition**
-
-    <a href="https://f12006.online/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/browser-formula-one-06.jpg" width="760" alt="Game preview supplied by the upstream catalogue"></a>
-
-    <sub>Game preview supplied by the upstream catalogue <a href="https://recompiledgames.com/img/games/f1-06-recompiled.jpg">Image source</a></sub>
-
-    Race through the 2006 Formula One season in a browser edition of the PS2 game using WebAssembly and WebGPU.
-
-    **Platforms:** Desktop Chrome / Edge with WebGPU
-
-    **Run:** Open the page, wait for Ready to play and choose Play; game data loads on demand.
-
-    [**Open browser edition**](https://f12006.online/) · [Project information](https://f12006.online/)
-
-    [↑ Back to directory](#game-index)
-
-40. <a name="game-web-ssx3"></a>**SSX 3 · Browser edition**
-
-    <a href="https://ssx3.online/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/browser-ssx-3.jpg" width="760" alt="Game preview supplied by the upstream catalogue"></a>
-
-    <sub>Game preview supplied by the upstream catalogue <a href="https://recompiledgames.com/img/games/ssx-3-recompiled.jpg">Image source</a></sub>
-
-    Race down snowy mountains and perform tricks on courses and jumps in a browser port of the PS2 game.
-
-    **Platforms:** Desktop Chrome / Edge with WebGPU
-
-    **Run:** Open the page, wait for Ready to play and choose Play; game data loads on demand.
-
-    [**Open browser edition**](https://ssx3.online/) · [Project information](https://ssx3.online/)
-
-    [↑ Back to directory](#game-index)
-
-41. <a name="game-web-tekken5"></a>**Tekken 5 · Browser edition**
-
-    <a href="https://tekken5.online/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/browser-tekken-5.jpg" width="760" alt="Title preview supplied by the upstream catalogue"></a>
-
-    <sub>Title preview supplied by the upstream catalogue <a href="https://recompiledgames.com/img/games/tekken-5-recompiled.jpg">Image source</a></sub>
-
-    Choose a fighter for the King of Iron Fist Tournament in a browser edition of the PS2 3D fighting game.
-
-    **Platforms:** Desktop Chrome / Edge with WebGPU
-
-    **Run:** Open the page, wait for Ready to play and choose Play; game data loads on demand.
-
-    [**Open browser edition**](https://tekken5.online/) · [Project information](https://tekken5.online/)
-
-    [↑ Back to directory](#game-index)
-
-42. <a name="game-web-smackdown-vs-raw"></a>**WWE SmackDown! vs. RAW · Browser edition**
-
-    <a href="https://smackdownvsraw.online/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/browser-wwe-smackdown-vs-raw.jpg" width="760" alt="Game preview supplied by the upstream catalogue"></a>
-
-    <sub>Game preview supplied by the upstream catalogue <a href="https://recompiledgames.com/img/games/wwe-smackdown-vs-raw-recompiled.jpg">Image source</a></sub>
-
-    Choose a WWE wrestler and compete in the ring in a browser port of the PS2 game.
-
-    **Platforms:** Desktop Chrome / Edge with WebGPU
-
-    **Run:** Open the page, wait for Ready to play and choose Play; game data loads on demand.
-
-    [**Open browser edition**](https://smackdownvsraw.online/) · [Project information](https://smackdownvsraw.online/)
-
-    [↑ Back to directory](#game-index)
-
-43. <a name="game-web-black-ops-zombies-vel"></a>**Black Ops Zombies · Vel.gg**
-
-    <a href="https://vel.gg/bsz"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/browser-call-of-duty-black-ops-zombies.jpg" width="760" alt="Game preview supplied by the upstream catalogue"></a>
-
-    <sub>Game preview supplied by the upstream catalogue <a href="https://recompiledgames.com/img/games/black-ops-zombies-recompiled.jpg">Image source</a></sub>
-
-    Choose a map for round-based zombie survival, with solo and multiplayer setup.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Set a nickname, solo or multiplayer mode and graphics quality, then choose a map; the page loads its resources.
-
-    [**Open browser edition**](https://vel.gg/bsz) · [Project information](https://vel.gg/bsz)
-
-    [↑ Back to directory](#game-index)
-
-## Browser demos
-
-44. <a name="game-d07riv-diabloweb"></a>**Diablo Web · Shareware demo**
-
-    <a href="https://d07riv.github.io/diabloweb/"><img src="assets/screenshots/diabloweb-entry.jpg" width="760" alt="File selection and demo entry"></a>
-
-    <sub>File selection and demo entry <a href="https://d07riv.github.io/diabloweb/">Image source</a></sub>
-
-    Try the original Diablo shareware content in your browser. The page downloads demo data; full play requires original game files.
-
-    **Platforms:** Web browser
-
-    **Run:** Open the page, choose Play shareware and wait for about 50 MB of demo data to load.
-
-    **Required files:** The full game requires your own DIABDAT.MPQ.
-
-    [**Open browser edition**](https://d07riv.github.io/diabloweb/) · [Project source](https://github.com/d07RiV/diabloweb) · [Get demo data](https://d07riv.github.io/diabloweb/)
-
-    [↑ Back to directory](#game-index)
-
-45. <a name="game-openjkdf2"></a>**Star Wars Jedi Knight: Dark Forces II · OpenJKDF2 demo**
-
-    <a href="https://maxthomas.dev/openjkdf2/"><img src="https://raw.githubusercontent.com/shinyquagsire23/OpenJKDF2/master/docs/images/screenshot.png" width="760" alt="Upstream macOS gameplay screenshot; the browser entry is a demo"></a>
-
-    <sub>Upstream macOS gameplay screenshot; the browser entry is a demo <a href="https://github.com/shinyquagsire23/OpenJKDF2/blob/master/README.md">Image source</a></sub>
-
-    Explore levels with a lightsaber, Force powers and blasters in a function-by-function reimplementation of the classic. The browser entry is a WebAssembly demo.
-
-    **Platforms:** Desktop browser with WebAssembly and WebGL 2
-
-    **Run:** Open the browser demo and wait for it to load. Desktop full-game launch and source-build instructions are in the project repository.
-
-    [**Open browser edition**](https://maxthomas.dev/openjkdf2/) · [Project source](https://github.com/shinyquagsire23/OpenJKDF2)
-
-    [↑ Back to directory](#game-index)
-
-46. <a name="game-lba2remake"></a>**Little Big Adventure 1/2 · Exploration demo**
-
-    <a href="https://lba2remake.net/"><img src="https://raw.githubusercontent.com/LBALab/lba2remake/master/doc/images/screenshot_game.jpeg" width="760" alt="Project image supplied by the author"></a>
-
-    <sub>Project image supplied by the author <a href="https://github.com/LBALab/lba2remake/blob/master/README.md">Image source</a></sub>
-
-    A TypeScript/Three.js reimplementation for exploring islands and buildings; this demonstration cannot yet be completed end to end.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the demo page and read its notice before continuing; local runs can import your original game folder as described in the README.
-
-    [**Open browser edition**](https://lba2remake.net/) · [Project information](https://github.com/LBALab/lba2remake)
-
-    [↑ Back to directory](#game-index)
-
-47. <a name="game-nanolathe"></a>**Total Annihilation · Nanolathe**
-
-    <a href="https://nanolathe.gg/play/"><img src="https://nanolathe.gg/images/reel/poster.jpg" width="760" alt="Upstream engine footage preview"></a>
-
-    <sub>Upstream engine footage preview <a href="https://github.com/nanolathe-gg/nanolathe">Image source</a></sub>
-
-    Command robot armies, build a base and fight for resources. The browser demo contains three original demo missions; the full engine loads your own game data.
-
-    **Platforms:** Desktop Chrome / Edge / Safari; native Windows / macOS / Linux
-
-    **Run:** Open the three-mission demo; it downloads demo data on first launch. For native play, follow the installer guide and select your game folder.
-
-    **Required files:** For the full game, supply your own installed Total Annihilation folder and HPI archives.
-
-    [**Open browser edition**](https://nanolathe.gg/play/) · [Project source](https://github.com/nanolathe-gg/nanolathe)
-
-    [↑ Back to directory](#game-index)
-
-48. <a name="game-qwasm2"></a>**Quake II · Qwasm2**
-
-    <a href="https://qwasm2.m-h.org.uk/"><img src="assets/screenshots/qwasm2-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
-
-    <sub>Current demo launcher/loading page <a href="https://qwasm2.m-h.org.uk/">Image source</a></sub>
-
-    A Yamagi Quake II browser port with a demo covering the first three levels.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Eligible players can click Start Qwasm2 after the age confirmation and wait for demo assets.
-
-    **Required files:** The full game requires your own PAK0.PAK; additional PAK files and expansions follow the project instructions.
-
-    [**Open browser edition**](https://qwasm2.m-h.org.uk/) · [Project information](https://github.com/GMH-Code/Qwasm2)
-
-    [↑ Back to directory](#game-index)
-
-49. <a name="game-qwasm"></a>**Quake · Qwasm**
-
-    <a href="https://qwasm.m-h.org.uk/"><img src="assets/screenshots/qwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
-
-    <sub>Current demo launcher/loading page <a href="https://qwasm.m-h.org.uk/">Image source</a></sub>
-
-    A Quake browser port offering episode-one shareware and a LibreQuake entry.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Eligible players can press Start Qwasm after the age confirmation; the page obtains shareware data.
-
-    **Required files:** The full game requires your own PAK1.PAK; mission packs need their matching PAK files.
-
-    [**Open browser edition**](https://qwasm.m-h.org.uk/) · [Project information](https://github.com/GMH-Code/Qwasm)
-
-    [↑ Back to directory](#game-index)
-
-50. <a name="game-dwasm"></a>**Doom · Dwasm**
-
-    <a href="https://dwasm.m-h.org.uk/"><img src="assets/screenshots/dwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
-
-    <sub>Current demo launcher/loading page <a href="https://dwasm.m-h.org.uk/">Image source</a></sub>
-
-    A PrBoom+/PrBoomX browser port offering Doom shareware, Freedoom and other supported games.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Select Shareware DOOM or Freedoom; eligible players can confirm the age requirement and press Start Dwasm.
-
-    **Required files:** Running your own retail game or mods requires the corresponding IWAD and patch files.
-
-    [**Open browser edition**](https://dwasm.m-h.org.uk/) · [Project information](https://github.com/GMH-Code/Dwasm)
-
-    [↑ Back to directory](#game-index)
-
-51. <a name="game-arxwasm"></a>**Arx Fatalis · Arxwasm demo**
-
-    <a href="https://wasm.continuation-labs.com/arxdemo/"><img src="assets/screenshots/arxwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
-
-    <sub>Current demo launcher/loading page <a href="https://wasm.continuation-labs.com/arxdemo/">Image source</a></sub>
-
-    An experimental WASM port of Arx Libertatis using the Arx Fatalis demo for dungeon exploration, combat and spellcasting.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Open the demo page and wait for loading; the author states about 150 MB on first load and recommends desktop browsers.
-
-    [**Open browser edition**](https://wasm.continuation-labs.com/arxdemo/) · [Project information](https://github.com/gabrielcuvillier/arxwasm)
-
-    [↑ Back to directory](#game-index)
-
-52. <a name="game-openmcm2"></a>**Motocross Madness 2 · OpenMCM2**
-
-    <a href="https://crspytopgn.github.io/openmcm2/play/"><img src="assets/screenshots/openmcm2.jpg" width="760" alt="Copper Ridge race from the Free Pack, shown by the project author"></a>
-
-    <sub>Copper Ridge race from the Free Pack, shown by the project author <a href="https://github.com/crspytopgn/openmcm2/blob/4e48427fce1b1a5f48dd9e116ebf6326f052424d/assets/readme/free-national.jpg">Image source</a></sub>
-
-    Race across dirt tracks or design your own courses. OpenMCM2 reimplements the engine of the 2000 PC game in Rust.
-
-    **Platforms:** WebGPU browsers such as recent Chrome, Edge or Safari 26, plus Windows x86-64, macOS (Intel or Apple Silicon), Linux x86-64 and Steam Deck.
-
-    **Run:** Open the browser or desktop launcher. Choose Microsoft’s two-track demo or use the separately made tracks and bikes in the Free Pack. The launcher downloads the selected data.
-
-    **Required files:** To access all original tracks, bikes and riders, supply your own Motocross Madness 2 PC installation, CD or supported disc image.
-
-    [**Open browser edition**](https://crspytopgn.github.io/openmcm2/play/) · [Project source](https://github.com/crspytopgn/openmcm2) · [Desktop releases](https://github.com/crspytopgn/openmcm2/releases/tag/v0.9.5) · [Get demo data](https://crspytopgn.github.io/openmcm2/play/)
-
-    [↑ Back to directory](#game-index)
-
-53. <a name="game-wwasm"></a>**Return to Castle Wolfenstein · Wwasm**
-
-    <a href="https://wwasm.m-h.org.uk/"><img src="assets/screenshots/wwasm-entry.jpg" width="760" alt="Current demo launcher/loading page"></a>
-
-    <sub>Current demo launcher/loading page <a href="https://wwasm.m-h.org.uk/">Image source</a></sub>
-
-    An iortcw browser port providing a single-player demo launcher.
-
-    **Platforms:** Desktop browser
-
-    **Run:** Eligible players can press Start Wwasm after the age confirmation; the page obtains demo data.
-
-    **Required files:** The full game needs your own pak0.pk3, sp_pak1.pk3, sp_pak2.pk3 and required updates.
-
-    [**Open browser edition**](https://wwasm.m-h.org.uk/) · [Project information](https://github.com/GMH-Code/Wwasm)
-
-    [↑ Back to directory](#game-index)
-
-54. <a name="game-web-diablo"></a>**Diablo (diablo_web)**
-
-    <a href="https://johnimril.github.io/diablo_web/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-diablo.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-diablo.jpg">Image source</a></sub>
-
-    A modern browser client around an existing WASM Diablo engine, with dungeon combat, loot and a limited shareware demo.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Choose Play Free Demo and wait for its data; use Load Your MPQ for the retail game.
-
-    **Required files:** The retail game requires your own DIABDAT.MPQ.
-
-    [**Open browser edition**](https://johnimril.github.io/diablo_web/) · [Project information](https://github.com/JohnImril/diablo_web)
-
-    [↑ Back to directory](#game-index)
-
-55. <a name="game-web-half-life-and-counter-strike-1-6-webxash"></a>**Half-Life and Counter-Strike 1.6 (WebXash)**
-
-    <a href="https://x8bitrain.github.io/webXash/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-half-life-and-counter-strike-1-6-webxash.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-half-life-and-counter-strike-1-6-webxash.jpg">Image source</a></sub>
-
-    Runs Half-Life through Xash3D, with Uplink and Day One demo entries and support for your own Half-Life or Counter-Strike files.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Choose a demo under HALF-LIFE DEMOS and press Start Demo; use Open game Folder or Open ZIP for your retail data.
-
-    **Required files:** Retail games require your own valve / cstrike game folders.
-
-    [**Open browser edition**](https://x8bitrain.github.io/webXash/) · [Project information](https://github.com/x8BitRain/webXash)
-
-    [↑ Back to directory](#game-index)
-
-56. <a name="game-web-netquake-io"></a>**NetQuake.io**
-
-    <a href="https://www.netquake.io/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-netquake-io.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-netquake-io.jpg">Image source</a></sub>
-
-    Explore levels and fight enemies in browser Quake; episode one is free and the remaining episodes require retail data.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Choose PLAY NOW or SINGLEPLAYER for episode one, or MULTIPLAYER for online play.
-
-    **Required files:** Unlocking all four episodes requires your own pak1.pak.
-
-    [**Open browser edition**](https://www.netquake.io/) · [Project information](https://www.netquake.io/)
-
-    [↑ Back to directory](#game-index)
-
-57. <a name="game-web-quake-iii-arena"></a>**Quake III Arena (q3js)**
-
-    <a href="https://q3js.com/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/quake-iii-arena.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/quake-iii-arena.jpg">Image source</a></sub>
-
-    An ioquake3 browser port for arena matches using the official demo data described by the hosted site; a Pieter deployment is also linked.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Select a server under SERVERS and wait for loading; at the Pieter deployment enter a nickname and click PLAY.
-
-    [**Open browser edition**](https://q3js.com/) · [Project information](https://q3js.com/) · [Pieter deployment](https://q3.pieter.com)
-
-    [↑ Back to directory](#game-index)
-
-58. <a name="game-bf1942-web"></a>**Battlefield 1942 · Browser demo**
-
-    <a href="https://bf1942.pieter.com/"><img src="https://bf1942.pieter.com/assets/og.jpg?v=2" width="760" alt="Project site title preview; not a gameplay capture by this directory"></a>
-
-    <sub>Project site title preview; not a gameplay capture by this directory <a href="https://bf1942.pieter.com/">Image source</a></sub>
-
-    Fight on foot and in vehicles on Tobruk in an author-hosted browser port of the 2002 demo, with a multiplayer entry.
-
-    **Platforms:** Chrome or Edge 137+ on desktop or Android, WebAssembly / WebGL 2
-
-    **Run:** Open the entry and click Play. The site loads demo data and connects to the author’s server.
-
-    [**Open browser edition**](https://bf1942.pieter.com/) · [Project information](https://x.com/levelsio/status/2117374984192512391)
-
-    [↑ Back to directory](#game-index)
-
-## Browser editions · game-data link provided
-
-59. <a name="game-web-command-conquer-red-alert-2"></a>**Command &amp; Conquer: Red Alert 2**
-
-    <a href="https://game.chronodivide.com/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-red-alert-2.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-red-alert-2.jpg">Image source</a></sub>
-
-    A browser engine reimplementation of Red Alert 2, focused on base-building multiplayer RTS battles.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Open the client and use Download with its prefilled data URL, or import your own .mix files, then enter the game.
-
-    **Required files:** Red Alert 2 assets are required; the client supplies a specific download URL and accepts your own installation or archive.
-
-    [**Open browser edition**](https://game.chronodivide.com/) · [Project information](https://chronodivide.com/) · [Get game data](https://archive.org/download/red-alert-2-multiplayer/Red-Alert-2-Multiplayer.exe)
-
-    [↑ Back to directory](#game-index)
-
-60. <a name="game-web-grand-theft-auto-vice-city"></a>**Grand Theft Auto: Vice City**
-
-    <a href="https://joncodeofficial.github.io/gta-vice-city-wasm/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-grand-theft-auto-vice-city.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-    <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-grand-theft-auto-vice-city.jpg">Image source</a></sub>
-
-    A reVC-based browser port of Vice City’s open-world driving and action gameplay.
-
-    **Platforms:** Desktop browser on Windows / macOS / Linux
-
-    **Run:** Obtain game.tar.gz using the page’s link, import the archive and press Start; data stays in this browser.
-
-    **Required files:** Requires game.tar.gz (about 668 MB) and extraction space; the page links the archive and the project requires ownership of the game.
-
-    [**Open browser edition**](https://joncodeofficial.github.io/gta-vice-city-wasm/) · [Project information](https://github.com/joncodeofficial/gta-vice-city-wasm) · [Get game data](https://joncodeofficial.github.io/gta-vice-city-wasm/)
-
-    [↑ Back to directory](#game-index)
-
-## Install and run
-
-61. <a name="game-openra-openra"></a>**OpenRA: Red Alert, Tiberian Dawn and Dune 2000**
-
-    <a href="https://www.openra.net/download/"><img src="assets/screenshots/openra-official-preview.jpg" width="760" alt="Official-site game preview"></a>
-
-    <sub>Official-site game preview <a href="https://www.openra.net/">Image source</a></sub>
-
-    An engine rebuilding classic real-time strategy games with modern controls, campaigns and multiplayer.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Install the package from the official site, choose a game and let the first-run setup download its basic assets.
-
-    [**Download and launch guide**](https://www.openra.net/download/) · [Project source](https://github.com/OpenRA/OpenRA) · [Get game data](https://www.openra.net/about/)
-
-    [↑ Back to directory](#game-index)
-
-62. <a name="game-openttd-openttd"></a>**Transport Tycoon Deluxe · OpenTTD**
-
-    <a href="https://www.openttd.org/downloads/openttd-releases/latest"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/openttd-openttd.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/ZBzRh6lD9J8/maxresdefault.jpg">Image source</a></sub>
-
-    Build railways and roads and manage a transport network using free replacement graphics and audio.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Install the official build and download OpenGFX on first run; OpenSFX and OpenMSX are available through the in-game content manager.
-
-    [**Download and launch guide**](https://www.openttd.org/downloads/openttd-releases/latest) · [Project source](https://github.com/OpenTTD/OpenTTD) · [Get game data](https://www.openttd.org/downloads/opengfx-releases/latest)
-
-    [↑ Back to directory](#game-index)
-
-63. <a name="game-warzone2100-warzone2100"></a>**Warzone 2100**
-
-    <a href="https://wz2100.net/"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/warzone2100-warzone2100.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://repository-images.githubusercontent.com/1084181/ad379400-913f-11eb-8e30-85f3134ab00e">Image source</a></sub>
-
-    Research technology, design vehicles and build bases in campaign, skirmish and multiplayer modes.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Download and install the official build for your system, then launch it.
-
-    [**Download and launch guide**](https://wz2100.net/) · [Project source](https://github.com/Warzone2100/warzone2100)
-
-    [↑ Back to directory](#game-index)
-
-64. <a name="game-fheroes2"></a>**Heroes of Might and Magic II · fheroes2**
-
-    <a href="https://github.com/ihhub/fheroes2/blob/master/README.md"><img src="https://raw.githubusercontent.com/ihhub/fheroes2/master/docs/images/screenshots/screenshot_world_map.webp" width="760" alt="Project image supplied by the author"></a>
-
-    <sub>Project image supplied by the author <a href="https://github.com/ihhub/fheroes2/blob/master/README.md">Image source</a></sub>
-
-    A Heroes II engine reimplementation for turn-based exploration, castle management and tactical combat; setup can obtain the English demo.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Follow the installation guide for your system; choose the demo-data download or import your retail assets.
-
-    **Required files:** The full game requires your own Heroes II Data, Maps and related folders.
-
-    [**Download and launch guide**](https://github.com/ihhub/fheroes2/blob/master/README.md) · [Project information](https://github.com/ihhub/fheroes2) · [Get game data](https://github.com/ihhub/fheroes2/blob/master/docs/INSTALL.md)
-
-    [↑ Back to directory](#game-index)
-
-65. <a name="game-daggerfall-unity"></a>**Daggerfall Unity**
-
-    <a href="https://github.com/Interkarma/daggerfall-unity/blob/master/README.md"><img src="https://github.com/Interkarma/daggerfall-unity/assets/10426244/4f176f9d-6332-47b3-a4d7-317ed8d6b38b" width="760" alt="Game preview supplied in the author README"></a>
-
-    <sub>Game preview supplied in the author README <a href="https://github.com/Interkarma/daggerfall-unity/blob/master/README.md">Image source</a></sub>
-
-    A Unity recreation of Daggerfall for exploring towns and dungeons, completing quests and developing your character.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Download and extract the build for your system, then point it at the free DOS Daggerfall installation.
-
-    **Required files:** DOS Daggerfall data is required; the author links the free Steam edition.
-
-    [**Download and launch guide**](https://github.com/Interkarma/daggerfall-unity/blob/master/README.md) · [Project information](https://github.com/Interkarma/daggerfall-unity) · [Get game data](https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/)
-
-    [↑ Back to directory](#game-index)
-
-66. <a name="game-sour"></a>**Cube 2: Sauerbraten · Sour**
-
-    <a href="https://github.com/cfoust/sour/blob/main/README.md#installation"><img src="https://raw.githubusercontent.com/cfoust/sour/main/gh-assets/header.png" width="760" alt="Project cover supplied by the author"></a>
-
-    <sub>Project cover supplied by the author <a href="https://github.com/cfoust/sour/blob/main/README.md">Image source</a></sub>
-
-    A Sauerbraten web client and server port for FPS matches through desktop and mobile browsers on a local network.
-
-    **Platforms:** Server archives for Linux x86_64 / macOS Apple Silicon; desktop and mobile browser clients
-
-    **Run:** Extract a release archive, run ./sour and open http://localhost:1337; Homebrew installation is also documented. Three maps are included.
-
-    [**Download and launch guide**](https://github.com/cfoust/sour/blob/main/README.md#installation) · [Project source](https://github.com/cfoust/sour)
-
-    [↑ Back to directory](#game-index)
-
-67. <a name="game-open-crystal-caves"></a>**Crystal Caves · OpenCrystalCaves Episode 1**
-
-    <a href="https://github.com/OpenCrystalCaves/OpenCrystalCaves/releases/latest"><img src="https://raw.githubusercontent.com/OpenCrystalCaves/OpenCrystalCaves/master/screenshots/screenshot2.png" width="760" alt="Gameplay image supplied by the upstream project"></a>
-
-    <sub>Gameplay image supplied by the upstream project <a href="https://github.com/OpenCrystalCaves/OpenCrystalCaves/blob/master/screenshots/screenshot2.png">Image source</a></sub>
-
-    Jump through mines, avoid traps and collect crystals in an engine reimplementation bundled with shareware Episode 1. Episodes 2 and 3 are not implemented.
-
-    **Platforms:** Windows / Linux; macOS via source build
-
-    **Run:** Download a platform package and start occ. Source builds use C++20, CMake, SDL2 and SDL_mixer; follow the README to configure and compile.
-
-    [**Download and launch guide**](https://github.com/OpenCrystalCaves/OpenCrystalCaves/releases/latest) · [Project source](https://github.com/OpenCrystalCaves/OpenCrystalCaves)
-
-    [↑ Back to directory](#game-index)
-
-## Build from source
-
-68. <a name="game-openrct2-openrct2"></a>**RollerCoaster Tycoon 2 · OpenRCT2**
-
-    <a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/readme.md#3-building-the-game"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/openrct2-openrct2.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://github.com/user-attachments/assets/fa893cc8-1484-4751-94be-4ead00a6c8f9">Image source</a></sub>
-
-    Build rides and manage a theme park with a modern reimplementation and cooperative multiplayer.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Follow the platform build guide linked in the README, compile the project and point first-run setup to your RCT2 data.
-
-    **Required files:** Your own RollerCoaster Tycoon 2 game files.
-
-    [**Build instructions**](https://github.com/OpenRCT2/OpenRCT2/blob/develop/readme.md#3-building-the-game) · [Project source](https://github.com/OpenRCT2/OpenRCT2)
-
-    [↑ Back to directory](#game-index)
-
-69. <a name="game-diasurgical-devilutionx"></a>**Diablo and Hellfire · DevilutionX**
-
-    <a href="https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/diasurgical-devilutionx.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://github.com/user-attachments/assets/ee902926-6382-4ee5-b1c2-7947e8b434e9">Image source</a></sub>
-
-    Explore dungeons and collect loot in a modern port of Diablo and Hellfire.
-
-    **Platforms:** Windows / macOS / Linux / Android / iOS
-
-    **Run:** Install the documented dependencies and build with CMake, then add the required MPQ files or supported shareware data.
-
-    **Required files:** DIABDAT.MPQ for the full game; additional Hellfire data for the expansion. Shareware data is also supported.
-
-    [**Build instructions**](https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md) · [Project source](https://github.com/diasurgical/DevilutionX)
-
-    [↑ Back to directory](#game-index)
-
-70. <a name="game-vvvvvv"></a>**VVVVVV · Source release**
-
-    <a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="https://raw.githubusercontent.com/TerryCavanagh/VVVVVV/master/logo.gif" width="760" alt="Original project title image"></a>
-
-    <sub>Original project title image <a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/README.md">Image source</a></sub>
-
-    The author-released source of the gravity-flipping platform game, navigating hazards and rescuing crew.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Initialize Git submodules, prepare SDL2, configure with CMake and build following desktop_version; place data.zip beside the executable.
-
-    **Required files:** Requires data.zip; the author provides a free Make and Play acquisition page.
-
-    [**Build instructions**](https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md) · [Project information](https://github.com/TerryCavanagh/VVVVVV)
-
-    [↑ Back to directory](#game-index)
-
-71. <a name="game-zelda64recomp-zelda64recomp"></a>**The Legend of Zelda: Majora&#x27;s Mask · Zelda64Recomp**
-
-    <a href="https://github.com/Zelda64Recomp/Zelda64Recomp/blob/dev/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/zelda64recomp-zelda64recomp.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/GIp7C2ro2T8/maxresdefault.jpg">Image source</a></sub>
-
-    A static recompilation with native execution, high frame rates, widescreen and mod support.
-
-    **Platforms:** Windows / Linux (source build guide)
-
-    **Run:** Follow BUILDING.md to prepare the toolchain and US ROM, decompress the ROM, generate code and build with CMake/Ninja.
-
-    **Required files:** Your own supported North American ROM and a GPU meeting the project requirements.
-
-    [**Build instructions**](https://github.com/Zelda64Recomp/Zelda64Recomp/blob/dev/BUILDING.md) · [Project source](https://github.com/Zelda64Recomp/Zelda64Recomp)
-
-    [↑ Back to directory](#game-index)
-
-72. <a name="game-openmw-openmw"></a>**The Elder Scrolls III: Morrowind · OpenMW**
-
-    <a href="https://wiki.openmw.org/index.php?title=Development_Environment_Setup"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/openmw-openmw.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://openmw.org/wp-content/uploads/2025/11/image.png">Image source</a></sub>
-
-    Explore Morrowind with a modern open-source engine and an accompanying construction tool.
-
-    **Platforms:** Windows 10+ (64-bit) / macOS 14.8+ / Linux (64-bit)
-
-    **Run:** Follow the official development-environment guide to build the engine, then select your Morrowind data in the setup wizard.
-
-    **Required files:** Your own Morrowind installation data; expansion content needs the matching files.
-
-    [**Build instructions**](https://wiki.openmw.org/index.php?title=Development_Environment_Setup) · [Project source](https://github.com/OpenMW/openmw)
-
-    [↑ Back to directory](#game-index)
-
-73. <a name="game-twilitrealm-dusklight"></a>**The Legend of Zelda: Twilight Princess · Dusklight**
-
-    <a href="https://github.com/TwilitRealm/dusklight/blob/main/docs/building.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/twilitrealm-dusklight.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://twilitrealm.dev/_astro/shot-platform.Cp2I0l-W_1nEglP.webp">Image source</a></sub>
-
-    Explore Hyrule as Link and a wolf, solve dungeon puzzles, and use a modern port built on the original decompilation.
-
-    **Platforms:** Windows / macOS / Linux (source build)
-
-    **Run:** Prepare CMake 3.25+, Python 3 and a compiler, initialize submodules and build the platform preset, then select your supported disc image.
-
-    **Required files:** Your own supported GameCube or Wii disc image and a compatible GPU; Korean Wii release unsupported.
-
-    [**Build instructions**](https://github.com/TwilitRealm/dusklight/blob/main/docs/building.md) · [Project source](https://github.com/TwilitRealm/dusklight)
-
-    [↑ Back to directory](#game-index)
-
-74. <a name="game-vcmi-vcmi"></a>**Heroes of Might and Magic III · VCMI**
-
-    <a href="https://github.com/vcmi/vcmi/blob/develop/docs/Readme.md#documentation-and-guidelines-for-developers"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/vcmi-vcmi.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://raw.githubusercontent.com/vcmi/VCMI.eu/master/static/img/screenshots/1.4.0/Antagarich%20Burning%20Battle.jpg?raw=true">Image source</a></sub>
-
-    Explore maps, build towns and fight turn-based battles with support for extended mods.
-
-    **Platforms:** Windows / macOS / Linux / Android / iOS
-
-    **Run:** Use the platform build guide in the developer documentation; Windows supports Visual Studio, Conan and CMake. Import your Heroes III data to play.
-
-    **Required files:** Your own Heroes III game data; follow the official compatibility instructions.
-
-    [**Build instructions**](https://github.com/vcmi/vcmi/blob/develop/docs/Readme.md#documentation-and-guidelines-for-developers) · [Project source](https://github.com/vcmi/vcmi)
-
-    [↑ Back to directory](#game-index)
-
-75. <a name="game-harbourmasters-shipwright"></a>**The Legend of Zelda: Ocarina of Time · Ship of Harkinian**
-
-    <a href="https://github.com/HarbourMasters/Shipwright/blob/develop/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/harbourmasters-shipwright.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/u-EhRErOpHE/maxresdefault.jpg">Image source</a></sub>
-
-    A native port built on the existing Ocarina of Time source reconstruction.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Initialize submodules and dependencies using the official guide, extract assets from a supported ROM and build with CMake.
-
-    **Required files:** Your own supported ROM; check the project&#x27;s compatibility hashes.
-
-    [**Build instructions**](https://github.com/HarbourMasters/Shipwright/blob/develop/docs/BUILDING.md) · [Project source](https://github.com/HarbourMasters/Shipwright)
-
-    [↑ Back to directory](#game-index)
-
-76. <a name="game-hedge-dev-unleashedrecomp"></a>**Sonic Unleashed · Unleashed Recompiled**
-
-    <a href="https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/hedge-dev-unleashedrecomp.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/yDlVr1Jv-WU/maxresdefault.jpg">Image source</a></sub>
-
-    A static recompilation of the Xbox 360 game for Windows and Linux with widescreen and high frame rates.
-
-    **Platforms:** Windows / Linux / macOS (source build)
-
-    **Run:** Clone recursively, prepare supported Xbox 360 files and updates, then use the platform dependency and CMake instructions.
-
-    **Required files:** Your own US or EU Xbox 360 game files and the required update; Japanese data is unsupported.
-
-    [**Build instructions**](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/BUILDING.md) · [Project source](https://github.com/hedge-dev/UnleashedRecomp)
-
-    [↑ Back to directory](#game-index)
-
-77. <a name="game-snesrev-zelda3"></a>**The Legend of Zelda: A Link to the Past · zelda3**
-
-    <a href="https://github.com/snesrev/zelda3/blob/master/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/snesrev-zelda3.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/xctizwBntag/maxresdefault.jpg">Image source</a></sub>
-
-    A C reimplementation of the classic adventure with widescreen, snapshots and input replay.
-
-    **Platforms:** Windows 64-bit / macOS / Linux
-
-    **Run:** Prepare Python, SDL2 and a supported US ROM. Use the README build script on Windows or the BUILDING.md make instructions on macOS/Linux.
-
-    **Required files:** Your own supported US ROM for level and image extraction.
-
-    [**Build instructions**](https://github.com/snesrev/zelda3/blob/master/BUILDING.md) · [Project source](https://github.com/snesrev/zelda3)
-
-    [↑ Back to directory](#game-index)
-
-78. <a name="game-k4zmu2a-spacecadetpinball"></a>**3D Pinball: Space Cadet**
-
-    <a href="https://github.com/k4zmu2a/SpaceCadetPinball/blob/master/README.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/k4zmu2a-spacecadetpinball.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/smiCSU2sje8/maxresdefault.jpg">Image source</a></sub>
-
-    A C++ reconstruction of the classic Windows pinball game for modern desktop systems.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Prepare a C++ compiler, CMake, SDL2 and SDL2_mixer, follow the Compiling section and place the original data in the required directory.
-
-    **Required files:** Your own game resources from a supported Windows or Full Tilt version.
-
-    [**Build instructions**](https://github.com/k4zmu2a/SpaceCadetPinball/blob/master/README.md) · [Project source](https://github.com/k4zmu2a/SpaceCadetPinball)
-
-    [↑ Back to directory](#game-index)
-
-79. <a name="game-corsixth-corsixth"></a>**Theme Hospital · CorsixTH**
-
-    <a href="https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/corsixth-corsixth.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://github.com/CorsixTH/CorsixTH/assets/20030128/71a42d5f-d486-4309-ba85-77e114880bcb">Image source</a></sub>
-
-    Plan treatment rooms, hire staff and manage a hospital with a modern high-resolution reimplementation.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Follow How To Compile for CMake, C++ and Lua/SDL dependencies, then select your Theme Hospital data on first run.
-
-    **Required files:** Your own Theme Hospital graphics, audio and other game data.
-
-    [**Build instructions**](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile) · [Project source](https://github.com/CorsixTH/CorsixTH)
-
-    [↑ Back to directory](#game-index)
-
-80. <a name="game-opengoal"></a>**Jak and Daxter · OpenGOAL**
-
-    <a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="https://raw.githubusercontent.com/open-goal/jak-project/master/docs/img/promosmall1.png" width="760" alt="Project image supplied by the author"></a>
-
-    <sub>Project image supplied by the author <a href="https://github.com/open-goal/jak-project/blob/master/README.md">Image source</a></sub>
-
-    Decompiles and recompiles GOAL programs into modern native applications for platforming, exploration and adventure.
-
-    **Platforms:** Windows / Linux; macOS through Rosetta
-
-    **Run:** Build the C++ tools, extract your PS2 disc assets and run the GOAL compiler for the selected game.
-
-    **Required files:** Your own supported retail PS2 game; later console rereleases are unsupported.
-
-    [**Build instructions**](https://github.com/open-goal/jak-project/blob/master/README.md) · [Project information](https://github.com/open-goal/jak-project)
-
-    [↑ Back to directory](#game-index)
-
-81. <a name="game-julius"></a>**Caesar III · Julius**
-
-    <a href="https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md"><img src="https://raw.githubusercontent.com/bvschaik/julius/master/res/vita/bg.png" width="760" alt="Preview supplied by the project"></a>
-
-    <sub>Preview supplied by the project <a href="https://github.com/bvschaik/julius/blob/master/README.md">Image source</a></sub>
-
-    An engine reimplementation preserving the original gameplay, for building Roman cities and balancing housing, employment and supplies.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Prepare a compiler, CMake, SDL2 and SDL2_mixer, configure and make in build, then point Julius at the Caesar III data folder.
-
-    **Required files:** Your own Caesar III data, updated to 1.0.1.0 as required.
-
-    [**Build instructions**](https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md) · [Project information](https://github.com/bvschaik/julius)
-
-    [↑ Back to directory](#game-index)
-
-82. <a name="game-harbourmasters-spaghettikart"></a>**Mario Kart 64 · SpaghettiKart**
-
-    <a href="https://github.com/HarbourMasters/SpaghettiKart/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/harbourmasters-spaghettikart.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/EOWOtd8sZTQ/maxresdefault.jpg">Image source</a></sub>
-
-    Race classic tracks with controls and display options provided by a modern source port.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Configure dependencies using the build guide, generate the data packs from a supported US ROM and compile with CMake.
-
-    **Required files:** Your own supported US .z64 ROM matching the project&#x27;s hash.
-
-    [**Build instructions**](https://github.com/HarbourMasters/SpaghettiKart/blob/main/docs/BUILDING.md) · [Project source](https://github.com/HarbourMasters/SpaghettiKart)
-
-    [↑ Back to directory](#game-index)
-
-83. <a name="game-augustus"></a>**Caesar III · Augustus**
-
-    <a href="https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md"><img src="https://raw.githubusercontent.com/Keriew/augustus/master/doc/main-image.png" width="760" alt="Project image supplied by the author"></a>
-
-    <sub>Project image supplied by the author <a href="https://github.com/Keriew/augustus/blob/master/README.md">Image source</a></sub>
-
-    A Julius-based city builder adding roadblocks, a global labor pool and improved warehouse management.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Use the linked BUILDING guide with CMake, SDL2 and SDL2_mixer, then build and point the executable at your original data.
-
-    **Required files:** Your own Caesar III 1.0.1.0 data; Augustus saves are incompatible with the original/Julius.
-
-    [**Build instructions**](https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md) · [Project information](https://github.com/Keriew/augustus)
-
-    [↑ Back to directory](#game-index)
-
-84. <a name="game-harbourmasters-starship"></a>**Star Fox 64 · Starship**
-
-    <a href="https://github.com/HarbourMasters/Starship/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/harbourmasters-starship.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/FZ3o09an9_k/maxresdefault.jpg">Image source</a></sub>
-
-    Pilot a fighter through rail-shooter stages in a modern port with desktop support.
-
-    **Platforms:** Windows / macOS / Linux (source build)
-
-    **Run:** Configure the documented dependencies, generate data packs from a US ROM and use CMake for your platform.
-
-    **Required files:** Your own US 1.0 or 1.1 ROM; other-region voice replacements still require a US base ROM.
-
-    [**Build instructions**](https://github.com/HarbourMasters/Starship/blob/main/docs/BUILDING.md) · [Project source](https://github.com/HarbourMasters/Starship)
-
-    [↑ Back to directory](#game-index)
-
-85. <a name="game-banjorecomp-banjorecomp"></a>**Banjo-Kazooie · Banjo Recompiled**
-
-    <a href="https://github.com/BanjoRecomp/BanjoRecomp/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/banjorecomp-banjorecomp.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/5YIn43NP2t4/maxresdefault.jpg">Image source</a></sub>
-
-    Collect puzzle pieces and explore levels in a static recompilation with widescreen and modern display options.
-
-    **Platforms:** Windows / Linux (source build guide)
-
-    **Run:** Follow BUILDING.md with the toolchain and US v1.0 ROM, decompress the ROM, generate recompiled code and build with CMake.
-
-    **Required files:** Your own North American 1.0 ROM and hardware meeting the project requirements.
-
-    [**Build instructions**](https://github.com/BanjoRecomp/BanjoRecomp/blob/main/BUILDING.md) · [Project source](https://github.com/BanjoRecomp/BanjoRecomp)
-
-    [↑ Back to directory](#game-index)
-
-86. <a name="game-sdlpal"></a>**Sword and Fairy · SDLPal**
-
-    <a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/screenshots/sdlpal-entry.jpg" width="760" alt="Current resource import launcher"></a>
-
-    <sub>Current resource import launcher <a href="https://sdlpal.github.io/demo/sdlpal.html">Image source</a></sub>
-
-    A cross-platform reimplementation of the classic Sword and Fairy engine, with story exploration, mazes and turn-based battles.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Update submodules; build in unix with make on Linux, use the supplied Windows project or Xcode on macOS; the browser edition imports a game-data ZIP.
-
-    **Required files:** Your own supported original game data; the browser edition needs a full data ZIP with lowercase paths and names.
-
-    [**Build instructions**](https://github.com/sdlpal/sdlpal/blob/master/README.md) · [Project information](https://github.com/sdlpal/sdlpal) · [Browser entry · check file requirements](https://sdlpal.github.io/demo/sdlpal.html)
-
-    [↑ Back to directory](#game-index)
-
-87. <a name="game-openloco"></a>**Chris Sawyer’s Locomotion · OpenLoco**
-
-    <a href="https://github.com/OpenLoco/OpenLoco/blob/master/README.md"><img src="https://user-images.githubusercontent.com/604665/55420349-1a2aea00-5577-11e9-87da-78fe5cdb09e1.png" width="760" alt="Game preview supplied in the author README"></a>
-
-    <sub>Game preview supplied in the author README <a href="https://github.com/OpenLoco/OpenLoco/blob/master/README.md">Image source</a></sub>
-
-    A Locomotion engine reimplementation for building routes and managing rail, road and other transport networks.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Install the documented libraries, configure and build with the posix presets on Linux/macOS or the windows presets on Windows.
-
-    **Required files:** Your own Chris Sawyer’s Locomotion assets.
-
-    [**Build instructions**](https://github.com/OpenLoco/OpenLoco/blob/master/README.md) · [Project information](https://github.com/OpenLoco/OpenLoco)
-
-    [↑ Back to directory](#game-index)
-
-88. <a name="game-savagewind"></a>**Breath of the Wild · Savage Wind**
-
-    <a href="https://github.com/Revivedx/SavageWindRecomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/df849b27-3d7f-4043-9e53-6620d2351105" width="760" alt="Port screenshot from an upstream issue report"></a>
-
-    <sub>Port screenshot from an upstream issue report <a href="https://github.com/Revivedx/SavageWindRecomp/issues/203">Image source</a></sub>
-
-    Explore, climb and solve shrines in Hyrule through an experimental port whose reported coverage centers on the opening and Great Plateau.
-
-    **Platforms:** Windows 10+ / Linux x86-64, Vulkan 1.3
-
-    **Run:** Extract the Windows package or run the Linux AppImage, select your 1.9.0 ExeFS/RomFS folders and finish the local build. Source builds use Clang, SDL3, FFmpeg and Vulkan tools; follow the make gen and make steps.
-
-    **Required files:** Your own Switch 1.9.0 ExeFS and merged RomFS; SSE4.2 CPU and about 35 GB disk space. DLC is not supported.
-
-    [**Build instructions**](https://github.com/Revivedx/SavageWindRecomp/blob/main/README.md) · [Project source](https://github.com/Revivedx/SavageWindRecomp)
-
-    [↑ Back to directory](#game-index)
-
-89. <a name="game-coop-deluxe-sm64coopdx"></a>**Super Mario 64 · sm64coopdx**
-
-    <a href="https://github.com/coop-deluxe/sm64coopdx/blob/main/Makefile"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/coop-deluxe-sm64coopdx.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/hmqbLyszoYY/maxresdefault.jpg">Image source</a></sub>
-
-    Explore synchronized levels with friends using a multiplayer port with Lua mods.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Configure the compiler and graphics dependencies described by the Makefile, supply supported original data, build with make and run the client.
-
-    **Required files:** Prepare supported original game files according to the project&#x27;s setup instructions.
-
-    [**Build instructions**](https://github.com/coop-deluxe/sm64coopdx/blob/main/Makefile) · [Project source](https://github.com/coop-deluxe/sm64coopdx)
-
-    [↑ Back to directory](#game-index)
-
-90. <a name="game-doukutsu-rs"></a>**Cave Story · doukutsu-rs**
-
-    <a href="https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml"><img src="https://user-images.githubusercontent.com/53099651/155924461-c63afc93-a41f-4cfd-ac9f-8f021cebcb04.png" width="760" alt="Freeware-edition image supplied by the author"></a>
-
-    <sub>Freeware-edition image supplied by the author <a href="https://github.com/doukutsu-rs/doukutsu-rs/blob/master/README.md">Image source</a></sub>
-
-    A Rust reimplementation of Cave Story for platforming, shooting and exploration, supporting freeware and compatible Cave Story+ data.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Prepare Rust and the system dependencies listed by upstream CI, run cargo build --release --locked --bin doukutsu-rs and use supported original data.
-
-    **Required files:** Supported freeware or Cave Story+ data; initial extraction from freeware also needs Doukutsu.exe.
-
-    [**Build instructions**](https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml) · [Project information](https://github.com/doukutsu-rs/doukutsu-rs)
-
-    [↑ Back to directory](#game-index)
-
-91. <a name="game-dethrace-labs-dethrace"></a>**Carmageddon · Dethrace**
-
-    <a href="https://github.com/dethrace-labs/dethrace/blob/main/README.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/dethrace-labs-dethrace.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/MMI45O0RKq0/maxresdefault.jpg">Image source</a></sub>
-
-    A function-by-function reconstruction of the driving game for native execution on modern systems.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Install the Building section’s dependencies and compile with CMake, then provide the original or supported demo data.
-
-    **Required files:** Your own Carmageddon data or demo data supported by the project.
-
-    [**Build instructions**](https://github.com/dethrace-labs/dethrace/blob/main/README.md) · [Project source](https://github.com/dethrace-labs/dethrace)
-
-    [↑ Back to directory](#game-index)
-
-92. <a name="game-horizon"></a>**Minecraft Java Edition · Horizon**
-
-    <a href="https://github.com/horizon-rust/horizon/blob/main/README.md"><img src="https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/sunset.webp" width="760" alt="Upstream engine sunset screenshot"></a>
-
-    <sub>Upstream engine sunset screenshot <a href="https://github.com/horizon-rust/horizon">Image source</a></sub>
-
-    Explore, gather resources and build in a block world with a Rust engine reimplementation using your own Java Edition files.
-
-    **Platforms:** Windows / Linux / macOS (Apple Silicon)
-
-    **Run:** Use the upstream launcher to prepare resources and start the game. Source builds need Rust 1.90+, Python 3.10+ and JDK 25; run horizon-prepare, then horizon-client.
-
-    **Required files:** Your own Minecraft Java 26.3 installation, launched once, and matching server.jar; Microsoft account authentication is not yet supported.
-
-    [**Build instructions**](https://github.com/horizon-rust/horizon/blob/main/README.md) · [Project source](https://github.com/horizon-rust/horizon)
-
-    [↑ Back to directory](#game-index)
-
-93. <a name="game-arx-libertatis"></a>**Arx Fatalis · Arx Libertatis**
-
-    <a href="https://github.com/arx/ArxLibertatis/blob/master/README.md"><img src="assets/screenshots/arx-libertatis-site.jpg" width="760" alt="Project website and game preview"></a>
-
-    <sub>Project website and game preview <a href="https://arx-libertatis.org/">Image source</a></sub>
-
-    A modern engine maintained from the published source, with dungeon exploration, crafting and rune spellcasting.
-
-    **Platforms:** Windows / macOS / Linux
-
-    **Run:** Prepare CMake, SDL, OpenAL and the documented dependencies, configure and make in build, then run arx with original or demo data.
-
-    **Required files:** Your own Arx Fatalis retail or demo data.
-
-    [**Build instructions**](https://github.com/arx/ArxLibertatis/blob/master/README.md) · [Project information](https://github.com/arx/ArxLibertatis)
-
-    [↑ Back to directory](#game-index)
-
-94. <a name="game-isledecomp-isle-portable"></a>**LEGO Island · isle-portable**
-
-    <a href="https://github.com/isledecomp/isle-portable/blob/master/README.md"><img src="assets/screenshots/isle-launcher.jpg" width="760" alt="Web launcher"></a>
-
-    <sub>Web launcher <a href="https://isle.pizza/">Image source</a></sub>
-
-    A cross-platform port based on an existing decompilation, preserving LEGO Island&#x27;s exploration.
-
-    **Platforms:** Windows / macOS / Linux / browser (per build target)
-
-    **Run:** Use the README Building section and project CI configuration to choose a CMake target, then supply English LEGO Island v1.1 data.
-
-    **Required files:** Your own English v1.1 LEGO Island game data.
-
-    [**Build instructions**](https://github.com/isledecomp/isle-portable/blob/master/README.md) · [Project source](https://github.com/isledecomp/isle-portable) · [Browser entry · check file requirements](https://isle.pizza/)
-
-    [↑ Back to directory](#game-index)
-
-95. <a name="game-lost-odyssey-recomp"></a>**Lost Odyssey · Recomp**
-
-    <a href="https://github.com/freefrank/LostOdysseyRecomp/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/main/docs/images/city-exploration.png" width="760" alt="City-exploration screenshot supplied by the upstream project"></a>
-
-    <sub>City-exploration screenshot supplied by the upstream project <a href="https://github.com/freefrank/LostOdysseyRecomp/blob/main/README.md">Image source</a></sub>
-
-    Travel with the immortal Kaim and explore a thousand years of memories through turn-based battles in a native Xbox 360 recompilation.
-
-    **Platforms:** Windows x64 / Linux x64 / macOS 15+ Apple Silicon / Android 8+ arm64 (Vulkan)
-
-    **Run:** Platform releases import your game folder, ISO or GOD data. Windows source builds need VS2022 tools, LLVM, CMake 3.28, Ninja, Python 3.11 and submodules; build the tools, generate PowerPC sources and build the runtime.
-
-    **Required files:** Your own matching Xbox 360 disc set, starting with Disc 1 and importing later discs as needed. The source-preparation guide specifies the Asian multilingual edition; do not mix editions. Windows needs AVX.
-
-    [**Build instructions**](https://github.com/freefrank/LostOdysseyRecomp/blob/main/docs/BUILDING.md) · [Project source](https://github.com/freefrank/LostOdysseyRecomp)
-
-    [↑ Back to directory](#game-index)
-
-96. <a name="game-rsdkmodding-sonic-mania-decompilation"></a>**Sonic Mania Decompilation**
-
-    <a href="https://github.com/RSDKModding/Sonic-Mania-Decompilation/blob/master/README.md"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/main/screenshots/rsdkmodding-sonic-mania-decompilation.jpg" width="760" alt="Upstream project preview"></a>
-
-    <sub>Upstream project preview <a href="https://i.ytimg.com/vi/CSPhyjHt79Y/maxresdefault.jpg">Image source</a></sub>
-
-    A reconstruction of the game logic with mod loading and builds for multiple versions.
-
-    **Platforms:** Windows / Linux
-
-    **Run:** Clone recursively with submodules, install the How to Build dependencies and compile with CMake, then provide matching Sonic Mania assets.
-
-    **Required files:** Your own supported Sonic Mania or Plus assets; the Netflix edition is unsupported.
-
-    [**Build instructions**](https://github.com/RSDKModding/Sonic-Mania-Decompilation/blob/master/README.md) · [Project source](https://github.com/RSDKModding/Sonic-Mania-Decompilation)
-
-    [↑ Back to directory](#game-index)
-
-97. <a name="game-ultratears"></a>**The Legend of Zelda: Tears of the Kingdom · UltraTears**
-
-    <a href="https://github.com/kuraeow/ultratears/blob/main/BUILDING.md"><img src="assets/screenshots/ultratears.png" width="760" alt="UltraTears title artwork from the upstream README"></a>
-
-    <sub>UltraTears title artwork from the upstream README <a href="https://github.com/kuraeow/ultratears/blob/main/README.md">Image source</a></sub>
-
-    Explore Hyrule’s skies, surface and depths, and assemble contraptions and vehicles. This native port targets Switch version 1.4.3.
-
-    **Platforms:** Windows 10/11 x64, Linux and Steam Deck; Vulkan 1.3
-
-    **Run:** Open the release builder, select your dump and choose Prepare the game. To build from source, use Git and Python 3 to run tools/setup.py --dump, then launch the built game as documented.
-
-    **Required files:** Your own extracted Switch 1.4.3 exefs and romfs. Allow about 40 GB for the build in addition to your dump.
-
-    [**Build instructions**](https://github.com/kuraeow/ultratears/blob/main/BUILDING.md) · [Project source](https://github.com/kuraeow/ultratears)
-
-    [↑ Back to directory](#game-index)
-
-98. <a name="game-silent-hill-pc"></a>**Silent Hill · PsyCross port**
-
-    <a href="https://github.com/SlickAmogus/sh1pc/blob/pc-port/README.md"><img src="assets/screenshots/silent-hill-upstream.png" width="760" alt="Port screenshot from the author’s website"></a>
-
-    <sub>Port screenshot from the author’s website <a href="https://sh1pc.com/">Image source</a></sub>
-
-    Search a fogbound town for a missing daughter through a community port based on the PS1 decompilation, with a browser edition that reads your disc image.
-
-    **Platforms:** Windows / desktop browser; see upstream notes for Linux and macOS
-
-    **Run:** Use an upstream release with your BIN, or import it in the browser. Source builds use MSYS2/MinGW64, CMake/Ninja, SDL2 and OpenAL; initialize submodules and run pc_port\build.bat.
-
-    **Required files:** Your own Silent Hill PS1 BIN; the Windows build guide uses USA SLUS-00707, while the browser also accepts PAL and NTSC-J.
-
-    [**Build instructions**](https://github.com/SlickAmogus/sh1pc/blob/pc-port/README.md) · [Project source](https://github.com/SlickAmogus/sh1pc) · [Browser entry · check file requirements](https://sh1pc.com/play/)
-
-    [↑ Back to directory](#game-index)
-
-99. <a name="game-bbhost"></a>**Bloodborne · bbhost**
-
-    <a href="https://github.com/droogie/bbhost/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/droogie/bbhost/master/docs/images/cainhurst.jpg" width="760" alt="Cainhurst Castle screenshot supplied by the upstream project"></a>
-
-    <sub>Cainhurst Castle screenshot supplied by the upstream project <a href="https://github.com/droogie/bbhost/blob/master/README.md">Image source</a></sub>
-
-    Explore a Gothic city, fight and challenge bosses through a compatibility layer that runs the PS4 program on PC, with widescreen, graphics settings and private-server multiplayer.
-
-    **Platforms:** Windows 10/11 x86-64 / Linux x86-64, Vulkan 1.3; 16 GB RAM and 8 GB VRAM recommended
-
-    **Run:** Download a platform package, run bbhost and select your game folder and decrypted eboot in setup. Source builds use C++20, CMake 3.20+ and SDL3/Vulkan/FFmpeg dependencies on Linux; Windows is cross-compiled from Linux with Clang and mingw-w64 as documented.
-
-    **Required files:** Your own PS4 game and 1.09 update data, plus a decrypted 1.09 eboot ELF with SHA-256 941f887a562aae054fac35af8cc8f27cf075f3d4cc2e029fb5ae2a663aaa5ae7.
-
-    [**Build instructions**](https://github.com/droogie/bbhost/blob/master/docs/building.md) · [Project source](https://github.com/droogie/bbhost)
-
-    [↑ Back to directory](#game-index)
-
-100. <a name="game-kartpad"></a>**Mario Kart Wii · KartPad**
-
-     <a href="https://github.com/chrissotraidis/kartpad/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/chrissotraidis/kartpad/main/docs/social/kartpad-0.4.23-banner.png" width="760" alt="Upstream 0.4.23 launcher promotional graphic"></a>
-
-     <sub>Upstream 0.4.23 launcher promotional graphic <a href="https://github.com/chrissotraidis/kartpad">Image source</a></sub>
-
-     Race karts for the lead, with optional Retro Rewind content, through a WiiCompiled-based port for phones, tablets and Apple Silicon Macs.
-
-     **Platforms:** Android ARM64 / iPhone / iPad / macOS 14+ (Apple Silicon)
-
-     **Run:** On Android, install the upstream APK and import the game folder. For Apple devices, build with PadMint on your Mac. Manual Apple builds use Xcode, CMake/Ninja, Python 3, .NET 8 and Rust; follow the self-build-macos.sh guide.
-
-     **Required files:** Your own PAL RMCP01 Rev 0 extracted DATA folder; direct ISO/WBFS import also requires your Wii common-key.bin. Android also accepts RVZ.
-
-     [**Build instructions**](https://github.com/chrissotraidis/kartpad/blob/main/docs/BUILDING.md) · [Project source](https://github.com/chrissotraidis/kartpad)
-
-     [↑ Back to directory](#game-index)
-
-101. <a name="game-opennox"></a>**Nox · OpenNox**
-
-     <a href="https://github.com/opennox/opennox/blob/dev/README.md"><img src="https://github.com/user-attachments/assets/9726b925-1797-4b3f-b63f-afa19a18fa5e" width="760" alt="Gameplay screenshot from an upstream save-error report"></a>
-
-     <sub>Gameplay screenshot from an upstream save-error report <a href="https://github.com/opennox/opennox/issues/750">Image source</a></sub>
-
-     Explore, cast spells and fight as a warrior, wizard or conjurer in a community engine extension and compatibility project for the classic action RPG, with campaign, multiplayer and high-resolution editions.
-
-     **Platforms:** Windows / Linux
-
-     **Run:** Install the original Nox, then install OpenNox and run opennox or opennox-hd. If data is not found, set game.data in opennox.yml to the original installation. Source builds need Go 1.22+, GCC/MinGW and 32-bit SDL2/OpenAL development libraries: run go run ./internal/noxbuild from src. Multiplayer peers must use matching HD or legacy editions.
-
-     **Required files:** Your own Nox installation data; the upstream install guide links to GOG and also supports the original CD.
-
-     [**Build instructions**](https://github.com/opennox/opennox/blob/dev/README.md) · [Project source](https://github.com/opennox/opennox)
-
-     [↑ Back to directory](#game-index)
-
-102. <a name="game-totk-recomp"></a>**The Legend of Zelda: Tears of the Kingdom · TotK Recomp**
-
-     <a href="https://github.com/valentderah/totk-pc-recomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/d3a2461e-994f-496d-b7f9-77c3c7e3af39" width="760" alt="Game screenshot from an upstream AMD APU rendering-defect report"></a>
-
-     <sub>Game screenshot from an upstream AMD APU rendering-defect report <a href="https://github.com/valentderah/totk-pc-recomp/issues/42">Image source</a></sub>
-
-     Explore Hyrule, combine objects and solve open-world puzzles in an early Windows port with possible visual defects and crashes.
-
-     **Platforms:** Windows 10+ x64, AVX2, Vulkan 1.3 and VK_EXT_external_memory_host
-
-     **Run:** Extract a release setup package, choose your base game and update, build locally and run totk.exe. Source builds follow docs/building.md: prepare MSYS2 UCRT64, VS Build Tools, .NET 10 and uv/Python, then extract, generate C, compile and prepare shaders.
-
-     **Required files:** Your own Switch base game and update 1.2.1 or 1.4.3; source extraction needs your own console keys file. About 36 GiB during setup or 60 GB for a source work folder.
-
-     [**Build instructions**](https://github.com/valentderah/totk-pc-recomp/blob/main/README.md) · [Project source](https://github.com/valentderah/totk-pc-recomp)
-
-     [↑ Back to directory](#game-index)
-
-103. <a name="game-opensmash-ultimate"></a>**Super Smash Bros. Ultimate · OpenSmash**
-
-     <a href="https://github.com/OpenSmash-Ultimate/ssbu-recomp/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/OpenSmash-Ultimate/ssbu-recomp/main/media/og-image.png" width="760" alt="Upstream project title graphic"></a>
-
-     <sub>Upstream project title graphic <a href="https://github.com/OpenSmash-Ultimate/ssbu-recomp">Image source</a></sub>
-
-     Bring characters from different series into platform battles through a community static recompilation of your own Switch game for Windows.
-
-     **Platforms:** Windows 10 / 11, 64-bit, Vulkan graphics
-
-     **Run:** Download the source ZIP or clone the repository, run Install SSBU.bat, confirm your own files and build locally, then run Play SSBU.bat. The installer prepares the tools and runtime.
-
-     **Required files:** Your own Switch game data for 13.0.4 or 13.0.5 and matching prod.keys; follow upstream instructions for updates and DLC.
-
-     [**Build instructions**](https://github.com/OpenSmash-Ultimate/ssbu-recomp/blob/main/BUILDING.md) · [Project source](https://github.com/OpenSmash-Ultimate/ssbu-recomp)
-
-     [↑ Back to directory](#game-index)
-
-104. <a name="game-d3wasm"></a>**Doom 3 · D3Wasm**
-
-     <a href="https://github.com/gabrielcuvillier/d3wasm/blob/master/BUILD.md"><img src="https://www.continuation-labs.com/projects/d3wasm/img/SC2.jpg" width="760" alt="D3Wasm game screenshot supplied by the author"></a>
-
-     <sub>D3Wasm game screenshot supplied by the author <a href="https://www.continuation-labs.com/projects/d3wasm/">Image source</a></sub>
-
-     A WebAssembly port based on the released Doom 3 engine source, for first-person exploration and combat on Mars; the author’s online demonstration uses demo content.
-
-     **Platforms:** Build on Linux / Windows WSL; run in a desktop browser with WASM and WebGL
-
-     **Run:** Open the author’s online demo; it automatically fetches about 400 MB of demo data on first use. Source builds follow BUILD.md with Emscripten/CMake: compile neo, package demo data and serve over local HTTP.
-
-     **Required files:** A source build needs demo00.pk4 from the Doom 3 Demo; the full game needs your matching retail assets.
-
-     [**Build instructions**](https://github.com/gabrielcuvillier/d3wasm/blob/master/BUILD.md) · [Project source](https://github.com/gabrielcuvillier/d3wasm) · [Browser entry · check file requirements](https://wasm.continuation-labs.com/d3demo/) · [Get game data](https://www.fileplanet.com/archive/p-15998/DOOM-3-Demo)
-
-     [↑ Back to directory](#game-index)
-
-105. <a name="game-god-of-war-chains-of-olympus-psp-web"></a>**God of War: Chains of Olympus · PSP Web Recomp**
-
-     <a href="https://github.com/snuri00/psp-web-recomp/blob/main/README.md#port-a-game-of-your-own"><img src="assets/screenshots/god-of-war-chains-of-olympus-psp-web.jpg" width="760" alt="Combat frame from the project author’s browser demonstration"></a>
-
-     <sub>Combat frame from the project author’s browser demonstration <a href="https://github.com/snuri00/psp-web-recomp/blob/main/docs/media/demo.mp4">Image source</a></sub>
-
-     Fight through a mythological world as Kratos. The project compiles the original PSP program to WebAssembly for a local browser.
-
-     **Platforms:** Build on Linux, then open in a WebGL2-capable browser
-
-     **Run:** Follow the guide to build a local web page with CMake, Ninja, C++20, Python 3 and Emscripten, then start the local server.
-
-     **Required files:** Your own PSP disc image or extracted data. The build needs a decrypted game executable usable by the toolchain.
-
-     [**Build instructions**](https://github.com/snuri00/psp-web-recomp/blob/main/README.md#port-a-game-of-your-own) · [Project source](https://github.com/snuri00/psp-web-recomp)
-
-     [↑ Back to directory](#game-index)
-
-106. <a name="game-gta-vcs"></a>**Grand Theft Auto: Vice City Stories · PS2 recompilation**
-
-     <a href="https://github.com/gothamor/gta-vcs-recomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/e492802d-e081-4677-9d23-706db672b35d" width="760" alt="Gameplay screenshot from an upstream user mission report"></a>
-
-     <sub>Gameplay screenshot from an upstream user mission report <a href="https://github.com/gothamor/gta-vcs-recomp/issues/48">Image source</a></sub>
-
-     Drive, complete missions and build an empire in Vice City. A Windows and Linux port of the PS2 game with widescreen and adjustable frame rates; some missions and high-frame-rate behavior still need fixes.
-
-     **Platforms:** Windows (Direct3D 11) / Linux (Vulkan 1.3)
-
-     **Run:** On Windows, extract the release ZIP, run VCSLauncher.exe, choose your ISO and prepare the C++ tools for a local build. Source builds need Python 3 and Git, VS2022 C++/Clang on Windows or Clang 19+/lld and SDL3/FFmpeg dependencies on Linux. Follow build.py --recompile in the README, then run vcs.
-
-     **Required files:** Your own PS2 USA SLUS-21590 ISO, which remains required while playing.
-
-     [**Build instructions**](https://github.com/gothamor/gta-vcs-recomp/blob/main/README.md) · [Project source](https://github.com/gothamor/gta-vcs-recomp)
-
-     [↑ Back to directory](#game-index)
-
-107. <a name="game-scda-xbe"></a>**Splinter Cell: Double Agent · Xbox recompilation**
-
-     <a href="https://github.com/TGP482/SCDA-XBERecomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/52b7ed68-cb87-466e-847b-8364589a6d8b" width="760" alt="Gameplay image from the upstream README’s graphics comparison"></a>
-
-     <sub>Gameplay image from the upstream README’s graphics comparison <a href="https://github.com/TGP482/SCDA-XBERecomp/blob/main/README.md">Image source</a></sub>
-
-     Infiltrate hostile facilities as Sam Fisher while balancing two identities in a Windows recompilation of the original Xbox version.
-
-     **Platforms:** Windows 10+ x64, Direct3D 12
-
-     **Run:** Use a release with your ISO or extracted files in assets, then start SCDA.exe for a local first-run build. Source builds need VS2022 C++, Clang and CMake components; supply extracted game files and run build.bat.
-
-     **Required files:** Your own Xbox game data; source builds need default.xbe, sc4_adv.xbe and the Default, Media and adv folders. SSE4.2/POPCNT CPU, 4 GB RAM and about 6 GB storage.
-
-     [**Build instructions**](https://github.com/TGP482/SCDA-XBERecomp/blob/main/README.md) · [Project source](https://github.com/TGP482/SCDA-XBERecomp)
-
-     [↑ Back to directory](#game-index)
-
-108. <a name="game-super-mario-bros-wonder-superwonders"></a>**Super Mario Bros. Wonder · SuperWonders**
-
-     <a href="https://github.com/vfjoo888/SuperWonders/blob/v1.1.1/docs/LINUX.md"><img src="assets/screenshots/super-mario-bros-wonder-superwonders.png" width="760" alt="Portuguese user-selection screen from the project repository"></a>
-
-     <sub>Portuguese user-selection screen from the project repository <a href="https://github.com/vfjoo888/SuperWonders/blob/v1.1.1/screenshots/pt-br-in-game.png">Image source</a></sub>
-
-     Platform through the Flower Kingdom, where Wonder Flowers transform the levels. This project recompiles the Switch game for Windows and Linux.
-
-     **Platforms:** Windows and Linux x86-64 with AVX2 and Vulkan 1.3
-
-     **Run:** Follow the README for the Windows builder and select your ExeFS and RomFS. For Linux, build with Clang, CMake, Ninja, Python and SDL3.
-
-     **Required files:** Your own extracted Switch v1.0.0 or v1.2.1 ExeFS (including main and sdk) and RomFS.
-
-     [**Build instructions**](https://github.com/vfjoo888/SuperWonders/blob/v1.1.1/docs/LINUX.md) · [Project source](https://github.com/vfjoo888/SuperWonders) · [Download release](https://github.com/vfjoo888/SuperWonders/releases/tag/v1.1.1)
-
-     [↑ Back to directory](#game-index)
-
-109. <a name="game-project-midas"></a>**GoldenEye 007 · Project Midas**
-
-     <a href="https://github.com/murkantor/Project-Midas/blob/main/readme.md"><img src="https://raw.githubusercontent.com/murkantor/Project-Midas/main/port/include/presskit/PM%20thin%201%20-%20full.png" width="760" alt="Upstream project title graphic"></a>
-
-     <sub>Upstream project title graphic <a href="https://github.com/murkantor/Project-Midas">Image source</a></sub>
-
-     Revisit GoldenEye stealth and shooting missions through a Windows/Linux port built on the existing N64 decompilation.
-
-     **Platforms:** Windows / Linux
-
-     **Run:** Follow the Docker build and extraction instructions, then place the US cartridge image in Data and run ProjectMidas. Windows build steps use WSL.
-
-     **Required files:** Your own US GoldenEye N64 cartridge image; Linux also needs 32-bit SDL2 and OpenGL.
-
-     [**Build instructions**](https://github.com/murkantor/Project-Midas/blob/main/readme.md) · [Project source](https://github.com/murkantor/Project-Midas)
-
-     [↑ Back to directory](#game-index)
-
-110. <a name="game-fh1-reimagined"></a>**Forza Horizon 1 · ReImagined**
-
-     <a href="https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/main/README.md"><img src="https://raw.githubusercontent.com/FH1-ReImagined/ForzaHorizon1-ReImagined/main/docs/images/forza-race.jpg" width="760" alt="Gameplay image supplied by the upstream project"></a>
-
-     <sub>Gameplay image supplied by the upstream project <a href="https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/main/docs/images/forza-race.jpg">Image source</a></sub>
-
-     Race through Colorado’s open roads and festival events in a community recompilation of the Xbox 360 game.
-
-     **Platforms:** Windows 10 / 11 x64 / Linux x86-64 / Steam Deck
-
-     **Run:** Install the upstream launcher, using Flatpak or tar.gz on Linux. Select your disc image, Games on Demand package or extracted folder, choose Build and then Play. Follow the separate Steam Deck guide.
-
-     **Required files:** Your own Xbox 360 Forza Horizon files; optional TU4/DLC and about 15 GB disk space.
-
-     [**Build instructions**](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/main/README.md) · [Project source](https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined)
-
-     [↑ Back to directory](#game-index)
-
-111. <a name="game-xenoblade-chronicles-2-switch-2-recomp"></a>**Xenoblade Chronicles 2 · Switch 2 Edition Recomp**
-
-     <a href="https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/BUILD.md"><img src="assets/screenshots/xenoblade-chronicles-2-switch-2-recomp.jpg" width="760" alt="Gormott field in the recompilation, captured by the project author"></a>
-
-     <sub>Gormott field in the recompilation, captured by the project author <a href="https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/images/gormott-field-301.jpg">Image source</a></sub>
-
-     Explore islands carried by Titans and fight alongside Blades. The project recompiles the Switch 2 edition for Windows with Vulkan rendering.
-
-     **Platforms:** Windows 11 x64 with Vulkan 1.3; author validation focused on AMD RX 6800 XT
-
-     **Run:** Extract the release and select your game dump in the launcher to build locally. For a source build, see the guide for VS Build Tools, LLVM, CMake, Ninja and the Vulkan SDK.
-
-     **Required files:** Your own retail Nintendo Switch 2 Edition v3.0.1 as a .nup or as extracted ExeFS and RomFS.
-
-     [**Build instructions**](https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/BUILD.md) · [Project source](https://github.com/weile10000/xc2-ns2-recomp) · [Download release](https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.3.5)
-
-     [↑ Back to directory](#game-index)
-
-112. <a name="game-goldeneye-jkdansereau"></a>**GoldenEye 007 · jkdansereau port**
-
-     <a href="https://github.com/jkdansereau/goldeneye-pc-port/blob/main/docs/building.md"><img src="https://raw.githubusercontent.com/jkdansereau/goldeneye-pc-port/main/docs/img/shots/feature-splitscreen.jpg" width="760" alt="Upstream split-screen screenshot"></a>
-
-     <sub>Upstream split-screen screenshot <a href="https://github.com/jkdansereau/goldeneye-pc-port">Image source</a></sub>
-
-     Revisit GoldenEye’s stealth-shooting campaign and split-screen multiplayer through a Windows/Linux port built from the existing N64 decompilation.
-
-     **Platforms:** Windows / Linux / Steam Deck
-
-     **Run:** Extract a release, place your US ROM in the data folder as ge007.ntsc-final.z64 and launch. Source builds need CMake, SDL2, zlib, Python 3 and MIPS tools; extract assets, then run build-pc.sh ntsc-final.
-
-     **Required files:** Your own US NTSC-U GoldenEye 007 ROM; OpenGL 3.0 graphics.
-
-     [**Build instructions**](https://github.com/jkdansereau/goldeneye-pc-port/blob/main/docs/building.md) · [Project source](https://github.com/jkdansereau/goldeneye-pc-port)
-
-     [↑ Back to directory](#game-index)
-
-113. <a name="game-metroid-dread-recomp"></a>**Metroid Dread · PC recompilation preview**
-
-     <a href="https://github.com/yozander2009-stack/Metroid-Dread-Recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/yozander2009-stack/Metroid-Dread-Recomp/main/docs/images/play-screen.png" width="760" alt="PC launcher page supplied by the upstream project"></a>
-
-     <sub>PC launcher page supplied by the upstream project <a href="https://github.com/yozander2009-stack/Metroid-Dread-Recomp/blob/main/README.md">Image source</a></sub>
-
-     Guide Samus through facilities, gain abilities and evade pursuers in an early 0.x port preview.
-
-     **Platforms:** Windows x64
-
-     **Run:** Extract a release ZIP, choose your game files in setup, wait for the local build and select Play. Source builds use GCC 14.2, Python 3.12, glslang 16.6 and the specified SDL2/zlib libraries; prepare the toolchain and run build.bat.
-
-     **Required files:** Your own Metroid Dread 2.1.0 ExeFS and RomFS with the update merged; RomFS alone is insufficient.
-
-     [**Build instructions**](https://github.com/yozander2009-stack/Metroid-Dread-Recomp/blob/main/README.md) · [Project source](https://github.com/yozander2009-stack/Metroid-Dread-Recomp)
-
-     [↑ Back to directory](#game-index)
-
-114. <a name="game-mhgu-recomp"></a>**Monster Hunter Generations Ultimate · MHGU Recomp**
-
-     <a href="https://github.com/morerokk/MHGURecomp/blob/master/README.md"><img src="https://github.com/user-attachments/assets/fd759ba1-0c58-4390-96bb-ca81801492e7" width="760" alt="Village screenshot from an upstream speech-bubble rendering issue"></a>
-
-     <sub>Village screenshot from an upstream speech-bubble rendering issue <a href="https://github.com/morerokk/MHGURecomp/issues/82">Image source</a></sub>
-
-     Prepare equipment, hunt large monsters and join other hunters in a Windows/Linux recompilation of Switch version 1.4.0.
-
-     **Platforms:** Windows 10/11 x64 / Linux, AVX2 and Vulkan 1.2
-
-     **Run:** Use a platform release ZIP with your game folder. Windows source builds need MSYS2 UCRT64, Clang, SDL3, Vulkan tools and Python 3.10; follow make gen and make, then start mhgurecomp. Separate Linux steps are documented upstream.
-
-     **Required files:** Your own MHGU 1.4.0 exefs and romfs for title ID 0100770008DD8000; main must match the upstream build-ID requirement.
-
-     [**Build instructions**](https://github.com/morerokk/MHGURecomp/blob/master/README.md) · [Project source](https://github.com/morerokk/MHGURecomp)
-
-     [↑ Back to directory](#game-index)
-
-115. <a name="game-openshao"></a>**Mortal Kombat: Shaolin Monks · OpenShao**
-
-     <a href="https://github.com/OAleex/OpenShao/blob/main/README.md"><img src="https://github.com/user-attachments/assets/ef3f39eb-ba93-4d82-a6c7-e40dd2ab1db7" width="760" alt="Gameplay screenshot from an upstream issue report"></a>
-
-     <sub>Gameplay screenshot from an upstream issue report <a href="https://github.com/OAleex/OpenShao/issues/2">Image source</a></sub>
-
-     Explore and fight through the Mortal Kombat world, including local co-op, in a Windows/Linux recompilation of the Xbox game.
-
-     **Platforms:** Windows 10 1903+ / Linux x64 (glibc 2.38+)
-
-     **Run:** Extract a release, open OpenShao and choose your ISO, XISO, ZIP or extracted folder, then Play. Source builds use Python 3.11, Git and VS2022/LLVM21 or Clang18; follow the build_recomp.py guide.
-
-     **Required files:** Your own US/European Xbox game files including default.xbe; SSE4.2/POPCNT CPU and D3D12 or Vulkan 1.2 graphics.
-
-     [**Build instructions**](https://github.com/OAleex/OpenShao/blob/main/README.md) · [Project source](https://github.com/OAleex/OpenShao)
-
-     [↑ Back to directory](#game-index)
-
-116. <a name="game-namco-2x-systems"></a>**Namco 2x Systems · arcade reconstructions**
-
-     <a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="https://raw.githubusercontent.com/spacestate1/namco22-decompile/main/docs/images/raverace-widescreen.png" width="760" alt="Rave Racer racing screenshot supplied by the upstream project"></a>
-
-     <sub>Rave Racer racing screenshot supplied by the upstream project <a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md">Image source</a></sub>
-
-     Revisit twelve arcade titles, including Rave Racer racing, Time Crisis shooting and Tokyo Wars tank battles.
-
-     **Platforms:** Windows x64 / Linux x64
-
-     **Run:** On Linux, install GCC, Make, CMake, SDL2, OpenGL, zlib and Python 3/numpy, then pass your ROM ZIPs to the documented per-game build script and launch that game. Windows has release packages or a MinGW cross-build route from Linux.
-
-     **Required files:** Your own matching ROM ZIPs from MAME 0.271 or newer; Rave Racer and some others also need namcoc74, while Cyber Sled needs namcoc67/68. Consult the upstream per-game list and checksums.
-
-     [**Build instructions**](https://github.com/spacestate1/namco22-decompile/blob/main/README.md) · [Project source](https://github.com/spacestate1/namco22-decompile)
-
-     [↑ Back to directory](#game-index)
-
-117. <a name="game-ctr-high-octane"></a>**Crash Team Racing · High Octane**
-
-     <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="https://raw.githubusercontent.com/Rinnegatamante/Crash-Team-Racing-High-Octane/vita/screenshots/game1.jpg" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/README.md">Image source</a></sub>
-
-     A port based on CTR reconstruction work, with kart racing, items, time trials and a WASM entry.
-
-     **Platforms:** Build on Windows / Linux / macOS; run in browser
-
-     **Run:** Follow the deployment workflow with Emscripten 6.0.9, CMake and Ninja, configure build-web with emcmake and compile; supply your disc for browser play.
-
-     **Required files:** Your own supported US CTR PS1 BIN; online play has a separate key-file input.
-
-     [**Build instructions**](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml) · [Project information](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) · [Browser entry · check file requirements](https://rinnegatamante.github.io/Crash-Team-Racing-High-Octane)
-
-     [↑ Back to directory](#game-index)
-
-118. <a name="game-gt2-pc"></a>**Gran Turismo 2 · PC / Browser**
-
-     <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/main/docs/images/cockpit-0.5.0.png" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md">Image source</a></sub>
-
-     A desktop and browser port of Gran Turismo 2 with Arcade and Simulation modes.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Use the platform build scripts in the README; docs/WEB.md covers the browser build. Select your full BIN at launch.
-
-     **Required files:** Your own complete 2352-byte-sector BIN; browser VR and multiplayer are unavailable.
-
-     [**Build instructions**](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md) · [Project information](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) · [Browser entry · check file requirements](https://ydubr-gt2.surge.sh)
-
-     [↑ Back to directory](#game-index)
-
-119. <a name="game-doaxvb-native"></a>**Dead or Alive Xtreme Beach Volleyball · native port**
-
-     <a href="https://github.com/NoRain211/doaxvb-re/blob/main/docs/building.md"><img src="https://github.com/NoRain211/doaxvb-re/releases/download/readme-media/doaxbv-match.jpg" width="760" alt="Native-port volleyball screenshot supplied by the upstream README"></a>
-
-     <sub>Native-port volleyball screenshot supplied by the upstream README <a href="https://github.com/NoRain211/doaxvb-re/blob/main/README.md">Image source</a></sub>
-
-     Play beach volleyball, minigames and island-vacation activities through a native recompilation of the original Xbox game.
-
-     **Platforms:** Windows 10/11 x64 / macOS (Intel, Apple Silicon) / Linux / Steam Deck
-
-     **Run:** On Windows, extract a release ZIP, choose your ISO in Launcher, select Build game and then Play. Source builds need Python 3.12, Capstone 5.0.9, Git, CMake and extract-xiso; on macOS/Linux follow the SDL3/compiler prerequisites and build_game.sh guide.
-
-     **Required files:** Your own supported US Xbox game ISO; Windows setup needs internet access to obtain llvm-mingw and other build tools on first use.
-
-     [**Build instructions**](https://github.com/NoRain211/doaxvb-re/blob/main/docs/building.md) · [Project source](https://github.com/NoRain211/doaxvb-re)
-
-     [↑ Back to directory](#game-index)
-
-120. <a name="game-halo-3-summers-port"></a>**Halo 3 · Native Port**
-
-     <a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/screenshots/halo-3-summers-port.jpg" width="760" alt="PC port title menu from the project author"></a>
-
-     <sub>PC port title menu from the project author <a href="https://x.com/summers_aaron_a/status/2126282657579335952/photo/3">Image source</a></sub>
-
-     A native port of the Xbox 360 game based on its decompilation, with campaign, split-screen and multiplayer modes.
-
-     **Platforms:** Windows and Linux x86-64, Android ARM64, with Vulkan 1.3
-
-     **Run:** Get the release for your platform and select the original disc image or extracted files on first launch. Desktop builds can also be built from source with Docker or Podman.
-
-     **Required files:** Your own retail Xbox 360 Halo 3 disc image or extracted disc files. Desktop source builds need the extracted files.
-
-     [**Build instructions**](https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source) · [Project source](https://github.com/summers-aaron/halo-3) · [Download release](https://github.com/summers-aaron/halo-3/releases/tag/v0.9.5)
-
-     [↑ Back to directory](#game-index)
-
-121. <a name="game-goldenballoon"></a>**Diddy Kong Racing · Golden Balloon**
-
-     <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/screenshots/goldenballoon-entry.jpg" width="760" alt="Current ROM import page"></a>
-
-     <sub>Current ROM import page <a href="https://akratch.github.io/golden-balloon/">Image source</a></sub>
-
-     A native and WebGPU port based on the game decompilation, with kart racing and local multiplayer.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Prepare CMake, a C11 toolchain and SDL2, then configure and build; the browser target uses the pinned emsdk and tools/web/build_web.sh.
-
-     **Required files:** Your own US or European v1.1 ROM (.z64 / .v64 / .n64); the browser target needs WebGPU.
-
-     [**Build instructions**](https://github.com/akratch/goldenballoon/blob/main/README.md) · [Project information](https://github.com/akratch/goldenballoon) · [Browser entry · check file requirements](https://akratch.github.io/golden-balloon/)
-
-     [↑ Back to directory](#game-index)
-
-122. <a name="game-open1560"></a>**Midtown Madness · Open1560**
-
-     <a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="https://raw.githubusercontent.com/0x1F9F1/Open1560/master/extra/preview.png" width="760" alt="Upstream city driving preview"></a>
-
-     <sub>Upstream city driving preview <a href="https://github.com/0x1F9F1/Open1560">Image source</a></sub>
-
-     Drive and race through city streets in a partial reimplementation of Midtown Madness preview build 1560, retaining assembly for functions not yet rewritten.
-
-     **Platforms:** Windows
-
-     **Run:** Extract the upstream release into the game folder and run Open1560.exe. To build, use VS2022 C++ and premake5 with your game directory to generate the solution.
-
-     **Required files:** Your own Midtown Madness audio.ar, core.ar and ui.ar files.
-
-     [**Build instructions**](https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md) · [Project source](https://github.com/0x1F9F1/Open1560)
-
-     [↑ Back to directory](#game-index)
-
-123. <a name="game-troyedwardsjr-z2rs"></a>**Zelda II: The Adventure of Link · z2rs**
-
-     <a href="https://github.com/troyedwardsjr/z2rs/blob/main/README.md"><img src="assets/screenshots/z2rs-import.jpg" width="760" alt="ROM import screen"></a>
-
-     <sub>ROM import screen <a href="https://z2rs.com/">Image source</a></sub>
-
-     A Rust reconstruction of side-scrolling combat and exploration, with a browser build and optional co-op.
-
-     **Platforms:** Desktop / browser / Android (source build)
-
-     **Run:** Install stable Rust; use make build and make run for desktop. Web builds also need wasm-pack and make run-web. Set Z2_ROM to your ROM before playing.
-
-     **Required files:** Your own supported US Zelda II .nes ROM, checked by the page.
-
-     [**Build instructions**](https://github.com/troyedwardsjr/z2rs/blob/main/README.md) · [Project source](https://github.com/troyedwardsjr/z2rs) · [Browser entry · check file requirements](https://z2rs.com/)
-
-     [↑ Back to directory](#game-index)
-
-124. <a name="game-dune-dynasty"></a>**Dune II · Dune Dynasty**
-
-     <a href="https://github.com/gameflorist/dunedynasty/blob/master/README.md"><img src="https://raw.githubusercontent.com/gameflorist/dunedynasty/master/docs/screenshots.jpg" width="760" alt="Upstream gameplay and menu screenshot collage"></a>
-
-     <sub>Upstream gameplay and menu screenshot collage <a href="https://github.com/gameflorist/dunedynasty">Image source</a></sub>
-
-     Harvest spice, build a base and command armies on Arrakis through a modern port based on the reverse-engineered OpenDUNE engine.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Download a platform release, place the PAK files in its documented data folder and launch it. Source builds use CMake, Allegro and the platform build script.
-
-     **Required files:** Your own Dune II EU v1.07 PAK files, as listed in the upstream FILELIST.TXT.
-
-     [**Build instructions**](https://github.com/gameflorist/dunedynasty/blob/master/README.md) · [Project source](https://github.com/gameflorist/dunedynasty)
-
-     [↑ Back to directory](#game-index)
-
-125. <a name="game-tekken-tag2-shihab"></a>**Tekken Tag Tournament 2 · Shihab PC port**
-
-     <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/shihabal3amri/tekken-tag-tournament-2-pc/main/.github/assets/screens/00-hero-lei-china.jpg" width="760" alt="Upstream fight screenshot"></a>
-
-     <sub>Upstream fight screenshot <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">Image source</a></sub>
-
-     Switch fighters and chain combos in tag-team 3D combat through a community static recompilation of the Xbox 360 game for Windows.
-
-     **Platforms:** Windows 10 / 11, 64-bit, DirectX 11
-
-     **Run:** Run upstream ttt2_setup.exe and select your ISO and TU3 to build locally, then launch. Source builds require VS2022, Clang, CMake/Ninja, Python 3.10+ and XenonRecomp.
-
-     **Required files:** Your own Xbox 360 USA/Europe ISO and Title Update 3, plus about 13 GB free space; online play also needs Steam.
-
-     [**Build instructions**](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md) · [Project source](https://github.com/shihabal3amri/tekken-tag-tournament-2-pc)
-
-     [↑ Back to directory](#game-index)
-
-126. <a name="game-gravity-rush2-pc"></a>**Gravity Rush 2 · native PC port**
-
-     <a href="https://github.com/HayatoG/gr2_pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/HayatoG/gr2_pc/main/docs/screenshots/04-gameplay.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/HayatoG/gr2_pc/blob/main/README.md">Image source</a></sub>
-
-     Shift gravity to fly, explore cities and fight through an early native port of the PS4 game.
-
-     **Platforms:** Linux x64 (author-tested) / Windows x64 (automated builds; gameplay validation pending)
-
-     **Run:** Extract a package, choose your game folder and select Play. Linux source builds use SDL3, Vulkan, FFmpeg, FreeType, Boost and other listed dependencies; build port and run gr2_launcher.sh. Windows uses the MSYS2 CLANG64 guide.
-
-     **Required files:** Your own US PS4 CUSA03694 game merged with update 01.11, about 28 GB; audio additionally needs libSceNgs2.sprx from your console in system_lib.
-
-     [**Build instructions**](https://github.com/HayatoG/gr2_pc/blob/main/README.md) · [Project source](https://github.com/HayatoG/gr2_pc)
-
-     [↑ Back to directory](#game-index)
-
-127. <a name="game-witch-time"></a>**Bayonetta 3 · Witch Time**
-
-     <a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="https://github.com/user-attachments/assets/a8e4d26b-d997-4f93-b4a9-fbc1f44bf7d5" width="760" alt="Cutscene screenshot from an upstream graphics-defect report"></a>
-
-     <sub>Cutscene screenshot from an upstream graphics-defect report <a href="https://github.com/Zexyen/Witch-Time/issues/93">Image source</a></sub>
-
-     Chain attacks, summon demons and fight through stages in a Windows and Linux recompilation of the Switch game. Visual defects and scene-dependent stutters remain possible.
-
-     **Platforms:** Windows 10/11 x64 / Linux; Vulkan
-
-     **Run:** On Windows, extract the release ZIP, run witch-time.exe and select your decrypted dump folder for local generation. Linux release packages include build tools. Source builds need Rust/Cargo, Clang 19+/lld and SDL3, Vulkan, glslang, FFmpeg and OpenGL development libraries: build wtbuild, then run setup --dump as documented.
-
-     **Required files:** Your own compatible Bayonetta 3 dump with exefs and romfs folders; main build ID b47cc79b88b7091e. The project does not decrypt the game.
-
-     [**Build instructions**](https://github.com/Zexyen/Witch-Time/blob/main/README.md) · [Project source](https://github.com/Zexyen/Witch-Time)
-
-     [↑ Back to directory](#game-index)
-
-128. <a name="game-gow-native-pc"></a>**God of War · Native PC**
-
-     <a href="https://github.com/Vnnc1/gow-native-pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/cd034304-aac9-4815-8b40-e97e50624e7f" width="760" alt="Build-preparation interface from an upstream user issue; not a gameplay screenshot"></a>
-
-     <sub>Build-preparation interface from an upstream user issue; not a gameplay screenshot <a href="https://github.com/Vnnc1/gow-native-pc/issues/6">Image source</a></sub>
-
-     Fight and solve puzzles through Greek mythology in a Windows port of the PS2 game. Some scenes still fall short of a steady 60 fps.
-
-     **Platforms:** Windows 10/11 x64, SSE4.2, OpenGL 4.3+; 8 GB RAM, 16 GB recommended for building
-
-     **Run:** Install the release launcher, download its tools, choose your ISO and select Install and build. Initial setup needs internet access for the pinned runtime and compiles locally. Source builds can also use the README’s build.cmd pipeline through tools, fetch, discs, configure and recomp.
-
-     **Required files:** Your own PS2 USA God of War SCUS-97399 ISO, or an explicitly supported translation, plus space for the tools, runtime and installed build.
-
-     [**Build instructions**](https://github.com/Vnnc1/gow-native-pc/blob/main/README.md) · [Project source](https://github.com/Vnnc1/gow-native-pc)
-
-     [↑ Back to directory](#game-index)
-
-129. <a name="game-wipeout-pc"></a>**WipEout Omega Collection · PC port**
-
-     <a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/6e48d167-094c-4a1f-83ef-49d53bd3e383" width="760" alt="PS4-mode image from an upstream port issue report"></a>
-
-     <sub>PS4-mode image from an upstream port issue report <a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc/issues/55">Image source</a></sub>
-
-     Race anti-gravity craft across 2048, HD and Fury through a community runtime that executes the PS4 program on PC.
-
-     **Platforms:** Windows 10 / 11 x64, AVX, Vulkan 1.3
-
-     **Run:** Extract wipeout-windows.zip, run WipEout.exe, select your game folder containing eboot.bin and choose PLAY. Source builds use MSYS2 CLANG64, Python 3.10 and submodules; follow build.sh in the README.
-
-     **Required files:** Your own PS4 WipEout Omega Collection with a matching update merged into a folder containing eboot.bin.
-
-     [**Build instructions**](https://github.com/AbdelmoumenDeghbouche/wipeout_pc/blob/main/README.md) · [Project source](https://github.com/AbdelmoumenDeghbouche/wipeout_pc)
-
-     [↑ Back to directory](#game-index)
-
-130. <a name="game-aoe-free-remake"></a>**Age of Empires / Rise of Rome · basic reimplementation**
-
-     <a href="https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md"><img src="https://github.com/FolkertVanVerseveld/aoe/assets/5989565/4920f958-da29-44fd-a263-7ab0d5d9a5f6" width="760" alt="Basic map screenshot from the upstream README"></a>
-
-     <sub>Basic map screenshot from the upstream README <a href="https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md">Image source</a></sub>
-
-     Gather resources, build a settlement and command units in a basic multiplayer reimplementation with limited computer-opponent behavior.
-
-     **Platforms:** Windows / Linux; see upstream source notes for macOS
-
-     **Run:** Install C/C++, CMake, SDL2 and its image/mixer dependencies, configure with cmake -S . -B build and build empires. Mount your CD or prepare its installation folder; adjust Linux font paths as described in INSTALL.
-
-     **Required files:** Your own Age of Empires or Rise of Rome data, language.dll and fonts.
-
-     [**Build instructions**](https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md) · [Project source](https://github.com/FolkertVanVerseveld/aoe)
-
-     [↑ Back to directory](#game-index)
-
-131. <a name="game-weeping-empire"></a>**The Legend of Zelda: Tears of the Kingdom · Weeping of the Empire**
-
-     <a href="https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md"><img src="https://github.com/daniel-madrid-07/weeping-of-the-empire/releases/download/v0.1.1/screenshot-gliding.jpg" width="760" alt="Gliding screenshot from the author’s development build; not tested by this directory"></a>
-
-     <sub>Gliding screenshot from the author’s development build; not tested by this directory <a href="https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md">Image source</a></sub>
-
-     Explore Hyrule, combine objects and solve open-world puzzles in a Windows port targeting Switch version 1.0.0. Display and frame-rate options are available, with remaining visual differences and first-use shader stutters.
-
-     **Platforms:** Windows 10/11 x64, Vulkan 1.3; 8 GB RAM, 16 GB recommended
-
-     **Run:** Download Setup, choose your game, keys and an NTFS folder with about 75 GB free; it downloads tools and compiles locally. Source builds need Git, LLVM, VS C++ Build Tools, the Vulkan SDK and Python 3.11+: use Builder or builder.py as documented. Linux and Steam Deck are unsupported.
-
-     **Required files:** Your own Switch version 1.0.0 NSP or XCI (title 0100F2C0115B6000) and prod.keys; your own firmware is optional for the original Chinese and Korean fonts.
-
-     [**Build instructions**](https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md) · [Project source](https://github.com/daniel-madrid-07/weeping-of-the-empire)
-
-     [↑ Back to directory](#game-index)
-
-132. <a name="game-gow2-santi"></a>**Gears of War 2 · gow2-recomp**
-
-     <a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="https://raw.githubusercontent.com/santiquiroz/gears-of-war-2-pc-port/master/docs/screenshots/act1-jacintomed.jpg" width="760" alt="Upstream screenshot of combat in the Act 1 hospital"></a>
-
-     <sub>Upstream screenshot of combat in the Act 1 hospital <a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/README.md">Image source</a></sub>
-
-     Fight the Locust with cover-based combat and squad cooperation in a Windows port of the Xbox 360 game, with an experimental Android build.
-
-     **Platforms:** Windows 10/11 x64, Direct3D 12; experimental Android 10+ ARM64/Vulkan
-
-     **Run:** On Windows, extract a release ZIP, run gow2.exe and select your ISO or a folder containing default.xex and GearGame; the Android APK imports the same files. Source builds follow BUILDING.md with VS2022, clang 18+, CMake 3.25+, Ninja, Python 3.9+ and the specified ReXGlue SDK, then the upstream PowerShell build script.
-
-     **Required files:** Your own US retail Xbox 360 game, default.xex version 0.0.0.5, title ID 4D53082D, media ID 63AF211E; title-update executables are unsupported. Initial ISO extraction needs about 8 GB.
-
-     [**Build instructions**](https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md) · [Project source](https://github.com/santiquiroz/gears-of-war-2-pc-port)
-
-     [↑ Back to directory](#game-index)
-
-133. <a name="game-soulcalibur2-recomp"></a>**Soulcalibur II · Soulcalibur II Recomp**
-
-     <a href="https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md#building-macos"><img src="assets/screenshots/soulcalibur2-recomp.jpg" width="760" alt="Upstream gameplay screenshot of Heihachi versus Spawn"></a>
-
-     <sub>Upstream gameplay screenshot of Heihachi versus Spawn <a href="https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md">Image source</a></sub>
-
-     Fight with weapons in Arcade, Versus, Weapon Master and training modes, with optional guest characters.
-
-     **Platforms:** macOS, Linux, Android 10+ (64-bit, Vulkan); the Windows build is untested upstream
-
-     **Run:** Open the platform release and select the disc image or Default.xbe on the Game page. For macOS source builds, install SDL3, shaderc, SPIRV-Cross, Ninja, CMake and Python/Capstone, then run build_game.py. Other platforms have dedicated scripts.
-
-     **Required files:** Your own USA Xbox disc image or extracted files; see the guide for PAL limitations. Importing Link or Heihachi also requires your own GameCube or PS2 disc, respectively.
-
-     [**Build instructions**](https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md#building-macos) · [Project source](https://github.com/tmcleroy/soulcalibur2-recomp)
-
-     [↑ Back to directory](#game-index)
-
-134. <a name="game-mcla-renan"></a>**Midnight Club: Los Angeles Complete Edition · Renan fork**
-
-     <a href="https://github.com/RenanQueiroz/mcla-recomp/blob/main/docs/building.md"><img src="https://github.com/user-attachments/assets/4b884999-5ada-4c1d-8443-bb248e4ce0c3" width="760" alt="Launcher settings from an upstream user report; not a gameplay screenshot"></a>
-
-     <sub>Launcher settings from an upstream user report; not a gameplay screenshot <a href="https://github.com/RenanQueiroz/mcla-recomp/issues/45">Image source</a></sub>
-
-     Race through Los Angeles, tune cars and progress through a career in a Windows fork of the existing recompilation, adding a launcher, HDR and graphics options.
-
-     **Platforms:** Windows 10/11 x64, Direct3D 12; optional Vulkan
-
-     **Run:** Download MCLA-Setup.exe and choose your ISO and install folder; the launcher prepares tools and builds locally. Source builds need Git, Python 3, CMake/Ninja, VS2022 C++ and Clang 20 (or llvm-mingw), plus .NET 10. Follow build-game.ps1 -Iso and build-launcher.ps1 in the build guide.
-
-     **Required files:** Your own Xbox 360 USA/Europe Complete Edition ISO, title ID 545407F8; allow about 20 GB for a source build.
-
-     [**Build instructions**](https://github.com/RenanQueiroz/mcla-recomp/blob/main/docs/building.md) · [Project source](https://github.com/RenanQueiroz/mcla-recomp)
-
-     [↑ Back to directory](#game-index)
-
-135. <a name="game-phantom-hourglass-recomp"></a>**The Legend of Zelda: Phantom Hourglass · Recomp**
-
-     <a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building"><img src="assets/screenshots/phantom-hourglass-recomp.jpg" width="760" alt="Temple gameplay screenshot from the project author"></a>
-
-     <sub>Temple gameplay screenshot from the project author <a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/docs/images/pc-16x9-gpu.jpg">Image source</a></sub>
-
-     Sail between islands and solve puzzles in temples in this recompilation of the Nintendo DS game’s ARM9 code for PC and Android.
-
-     **Platforms:** Windows 10/11 (64-bit), Linux x86-64, Android 8 or newer (arm64)
-
-     **Run:** On Windows or Android, open the platform release and select your ROM so the launcher can build the game locally. On Linux, build with Nix or follow the guide for CMake, Ninja, GCC and SDL3 dependencies.
-
-     **Required files:** Your own USA or Europe Nintendo DS ROM that matches the project’s checksum list.
-
-     [**Build instructions**](https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building) · [Project source](https://github.com/dguillot-gh/phantom-hourglass-recomp) · [Windows and Android release](https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/tag/v0.4.4)
-
-     [↑ Back to directory](#game-index)
-
-136. <a name="game-th08"></a>**Touhou 8: Imperishable Night**
-
-     <a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th08-web/main/resources/th08-web-social-preview.jpg" width="760" alt="Upstream title preview"></a>
-
-     <sub>Upstream title preview <a href="https://github.com/N0zoM1z0/th08-web">Image source</a></sub>
-
-     Dodge dense bullet patterns in a shooting adventure. This browser edition builds on the existing source-reconstruction project.
-
-     **Platforms:** Windows 32-bit / Linux
-
-     **Run:** Prepare the TH08 data and required toolchain, then follow the original rebuild or Linux-port instructions.
-
-     **Required files:** Your TH08 v1.00d program and data, including th08.dat and thbgm.dat at runtime; toolchain requirements depend on the build target.
-
-     [**Build instructions**](https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md) · [Project source](https://github.com/N0zoM1z0/th08) · [Browser entry · check file requirements](https://th08-web.pages.dev/)
-
-     [↑ Back to directory](#game-index)
-
-137. <a name="game-magic-carpet2-hd"></a>**Magic Carpet 2 · Magic Carpet 2 HD**
-
-     <a href="https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md"><img src="https://github.com/user-attachments/assets/c6507af5-3be5-4a24-806f-9bb5338ece3b" width="760" alt="Upstream Configurator launcher interface; not a gameplay screenshot"></a>
-
-     <sub>Upstream Configurator launcher interface; not a gameplay screenshot <a href="https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md">Image source</a></sub>
-
-     Fly a magic carpet, cast spells, gather mana and expand your castle in a native Windows/Linux port with higher-resolution rendering.
-
-     **Platforms:** Windows / Linux
-
-     **Run:** On Windows, use a release MSI or package and import the original files following the installation guide. Source builds use the development branch: open remc2.sln with VS2022/vcpkg on Windows, or install CMake, GCC, SDL2 and the README dependencies on Linux, then build, configure assets and start remc2.
-
-     **Required files:** Your own GOG or CD copy of Magic Carpet 2; extract NETHERW and CD_Files as described in the README.
-
-     [**Build instructions**](https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md) · [Project source](https://github.com/thobbsinteractive/magic-carpet-2-hd) · [Get game data](https://www.gog.com/game/magic_carpet_2_the_netherworlds)
-
-     [↑ Back to directory](#game-index)
-
-138. <a name="game-prime-remastered"></a>**Metroid Prime Remastered · PrimeRecomp**
-
-     <a href="https://github.com/gminustwo/primerecomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/gminustwo/primerecomp/main/docs/landing_site.jpg" width="760" alt="Upstream gameplay screenshot of the Tallon IV landing site"></a>
-
-     <sub>Upstream gameplay screenshot of the Tallon IV landing site <a href="https://github.com/gminustwo/primerecomp/blob/main/README.md">Image source</a></sub>
-
-     Explore Tallon IV, scan the environment, solve puzzles and fight in a PC port of the Switch remaster. Lighting and rendering defects remain.
-
-     **Platforms:** Windows 10/11 x64 / experimental Linux and Steam Deck (AVX2, Vulkan 1.3); macOS 15+ Apple Silicon
-
-     **Run:** Download a platform package, select your exefs/romfs and let setup compile the game locally. Source builds follow the platform dependencies and make gen / make in the README; Linux can build an AppImage, while macOS uses make deps, make gen-helper, tools/fetch_zig.sh and make app.
-
-     **Required files:** Your own extracted Switch Metroid Prime Remastered v1.0.0 exefs and romfs, without updates; about 15 GB of space.
-
-     [**Build instructions**](https://github.com/gminustwo/primerecomp/blob/main/README.md) · [Project source](https://github.com/gminustwo/primerecomp)
-
-     [↑ Back to directory](#game-index)
-
-139. <a name="game-007-frwl-xbe"></a>**007: From Russia with Love · Xbox recompilation**
-
-     <a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="https://github.com/user-attachments/assets/363e9317-6e84-47c4-882f-de36724157ce" width="760" alt="Recompilation settings screen from the upstream README"></a>
-
-     <sub>Recompilation settings screen from the upstream README <a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md">Image source</a></sub>
-
-     Complete shooting, infiltration and action missions as James Bond through a Windows port of the US/European Xbox game.
-
-     **Platforms:** Windows x64
-
-     **Run:** Extract a release, place your ISO or extracted files in assets and start 007FRWL.exe for the first local build. For source builds, install the documented VS2022 C++, Clang and CMake components, supply extracted files and run build.bat.
-
-     **Required files:** Your own US or European Xbox copy of 007: From Russia with Love; source builds use extracted data.
-
-     [**Build instructions**](https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md) · [Project source](https://github.com/TGP482/007FRWL-XBERecomp)
-
-     [↑ Back to directory](#game-index)
-
-140. <a name="game-timesplitters-fp"></a>**TimeSplitters: Future Perfect · Recomp**
-
-     <a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="https://raw.githubusercontent.com/TheDoffman/timesplitters-future-perfect-pc/main/docs/assets/gameplay-story1.jpg" width="760" alt="Upstream v0.3.2 story-mode screenshot"></a>
-
-     <sub>Upstream v0.3.2 story-mode screenshot <a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/README.md">Image source</a></sub>
-
-     Travel through different eras in a port of the original Xbox shooter, with widescreen and graphics options. Windows has experimental multiplayer; Mac save/load, movies and multiplayer remain incomplete.
-
-     **Platforms:** Windows 10/11 x64; Apple Silicon Mac, macOS 26+ for the shared Vulkan renderer, with an experimental OpenGL fallback on older systems
-
-     **Run:** Download and extract a platform launcher, choose Stable and Install release, then import your ISO or extracted folder. Windows source builds need Git/Git LFS, VS2022 C++ and Python 3.12+: run setup.ps1 -Iso. Mac needs Python 3.12+, Xcode Command Line Tools and OpenSSL; follow build-native-mac.py --setup --generate in the Mac guide.
-
-     **Required files:** Your own supported US Xbox game, title ID 45410066, as an ISO or an extracted folder with default.xbe, pak and xmv. Initial runtime download needs internet access.
-
-     [**Build instructions**](https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md) · [Project source](https://github.com/TheDoffman/timesplitters-future-perfect-pc)
-
-     [↑ Back to directory](#game-index)
-
-141. <a name="game-brawl-recompiled"></a>**Super Smash Bros. Brawl · Brawl Recompiled**
-
-     <a href="https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/BrawlRecompiled/master/screenshots/05_castle_siege.jpg" width="760" alt="Gameplay image supplied by the upstream project"></a>
-
-     <sub>Gameplay image supplied by the upstream project <a href="https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/screenshots/05_castle_siege.jpg">Image source</a></sub>
-
-     Choose Nintendo characters for platform battles; upstream reports cover versus matches, menus and the opening of Subspace Emissary.
-
-     **Platforms:** Windows / Linux x86-64
-
-     **Run:** Download a platform package and select your Wii disc image in the launcher. Source builds need Windows, Python 3, 16 GB RAM and the documented WiiCompiled toolchain; extract your game and follow build_modules.py and build-brawl.ps1.
-
-     **Required files:** Your own US RSBE01 Wii ISO, CISO or WBFS; mods require their own files.
-
-     [**Build instructions**](https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/README.md) · [Project source](https://github.com/josiahg2502-glitch/BrawlRecompiled)
-
-     [↑ Back to directory](#game-index)
-
-142. <a name="game-soul-sacrifice-delta-recomp"></a>**Soul Sacrifice Delta · ss-delta**
-
-     <a href="https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md"><img src="assets/screenshots/soul-sacrifice-delta-recomp.jpg" width="760" alt="Moonlit quest screenshot from the project gallery"></a>
-
-     <sub>Moonlit quest screenshot from the project gallery <a href="https://vita-recomps.github.io/ss-delta/assets/screenshots/quest-moon.jpg">Image source</a></sub>
-
-     Cast spells against monsters and choose whom to save or sacrifice. ss-delta recompiles the PS Vita game ahead of time and runs its code inside a Vita3K-derived runtime.
-
-     **Platforms:** Windows 10/11 x64, Linux x64 and Steam Deck, macOS 13.3+ on Apple silicon, and Android 9+ arm64 with Vulkan
-
-     **Run:** Open the release for your platform and select your game dump in the importer. The launcher fetches PS Vita firmware and recompiles the game locally. The desktop source guide uses Python, CMake, Ninja and a platform toolchain.
-
-     **Required files:** Your own supported US PCSA00152, EU PCSF00532 or Asia PCSD00079 dump with update 1.30. See the installation guide for accepted formats.
-
-     [**Build instructions**](https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md) · [Project source](https://github.com/vita-recomps/ss-delta) · [Download release](https://github.com/vita-recomps/ss-delta/releases/tag/v0.7.2) · [Installation guide](https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/INSTALLING.md)
-
-     [↑ Back to directory](#game-index)
-
-143. <a name="game-medievil-dans-revival"></a>**MediEvil · Dan’s Revival**
-
-     <a href="https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/README.md#building-from-source"><img src="assets/screenshots/medievil-dans-revival.jpg" width="760" alt="Graveyard gameplay screenshot from the project author"></a>
-
-     <sub>Graveyard gameplay screenshot from the project author <a href="https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/docs/screenshots/graveyard-gate.jpg">Image source</a></sub>
-
-     Lead Sir Daniel through graveyards and castles as he takes on an evil sorcerer. This port runs the 2019 PS4 remake’s game code natively on PC and renders graphics through Vulkan.
-
-     **Platforms:** Windows 10/11 (64-bit), Linux x86-64 and Steam Deck with Vulkan graphics. The Linux AppImage requires glibc 2.38+ and a Vulkan 1.3 driver.
-
-     **Run:** Open the Windows launcher or Linux AppImage, select your game files and start the game. To build from source, follow the guide for MSYS2 CLANG64 and Python on Windows or Clang, CMake, Ninja and the graphics and audio dependencies on Linux.
-
-     **Required files:** Your own PS4 copy, US CUSA11227 or EU CUSA12982 (01.00 or 01.02), as an unpacked folder containing eboot.bin or a supported .pkg.
-
-     [**Build instructions**](https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/README.md#building-from-source) · [Project source](https://github.com/BevelTipDrip/medievil-dans-revival) · [Download release](https://github.com/BevelTipDrip/medievil-dans-revival/releases/tag/v2.5.1)
-
-     [↑ Back to directory](#game-index)
-
-144. <a name="game-chupathingy"></a>**Halo: Combat Evolved · Chupathingy**
-
-     <a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="https://raw.githubusercontent.com/ChupathingyCE/chupathingyce/main/docs/screenshots/lobby.jpg" width="760" alt="Upstream multiplayer lobby screenshot"></a>
-
-     <sub>Upstream multiplayer lobby screenshot <a href="https://github.com/ChupathingyCE/chupathingyce">Image source</a></sub>
-
-     Play the original Halo campaign and multiplayer through a community port based on existing decompilation work.
-
-     **Platforms:** Windows / macOS / Linux (including Steam Deck) / Android
-
-     **Run:** With Python 3, clang and ninja, run configure.py and build the platform target. Start the game and select your Halo data; upstream release packages are also available.
-
-     **Required files:** Your own Halo Xbox, PC or Custom Edition maps and matching data.
-
-     [**Build instructions**](https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md) · [Project source](https://github.com/ChupathingyCE/chupathingyce)
-
-     [↑ Back to directory](#game-index)
-
-145. <a name="game-pyrrhus"></a>**Killzone 2 · Project Pyrrhus**
-
-     <a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/screenshots/pyrrhus.png" width="760" alt="Upstream screenshot of the first level, Corinth River, under Proton"></a>
-
-     <sub>Upstream screenshot of the first level, Corinth River, under Proton <a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/SCREENSHOTS.md">Image source</a></sub>
-
-     Land at Corinth River and fight in first person. This early PS3 recompilation has first-level gameplay; a full campaign playthrough is unverified.
-
-     **Platforms:** Windows 10/11 x64 with Direct3D 12; upstream mainly tests under Proton on Linux
-
-     **Run:** Run the Windows prerelease installer, supply the disc data, update and decrypted EBOOT, and let it build locally before launching. The source guide uses Nix and a pinned ps3recomp version.
-
-     **Required files:** Your own USA PS3 disc (BCUS98116, decrypted ISO or extracted folder), the 1.29 update and decrypted EBOOT.elf.
-
-     [**Build instructions**](https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md) · [Project source](https://github.com/undecuple/project-pyrrhus)
-
-     [↑ Back to directory](#game-index)
-
-146. <a name="game-openmerc"></a>**Soldier of Fortune · openMERC**
-
-     <a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/screenshots/openmerc.jpg" width="760" alt="Tokyo scene with rain on glass, captured by the project author"></a>
-
-     <sub>Tokyo scene with rain on glass, captured by the project author <a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/docs/screenshots/tokyo-window-high.jpg">Image source</a></sub>
-
-     Revisit the first-person campaign with an engine reimplementation based on Yamagi Quake II, with widescreen and optional modern lighting. Campaign maps load, with some scripts and enemy behaviour still incomplete.
-
-     **Platforms:** Windows 10/11 x64, Linux x86-64 or arm64 (release packages require glibc 2.38+), and Apple silicon Mac
-
-     **Run:** Extract the release for your platform and point it at the original installation. macOS requires SDL3, OpenAL Soft and libomp. Follow the platform guides for source builds. Windows uses the Visual Studio 2022 x86 toolchain, CMake and Ninja.
-
-     **Required files:** Your own GOG release or retail release updated to 1.07f, including base/pak0.pak.
-
-     [**Build instructions**](https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows) · [Project source](https://github.com/sidreshot/openMERC) · [Download release](https://github.com/sidreshot/openMERC/releases/tag/v0.2.5)
-
-     [↑ Back to directory](#game-index)
-
-147. <a name="game-fallout-2-touch"></a>**Fallout 2 · F2 Touch**
-
-     <a href="https://github.com/imbaner/fallout2-ce-mobile/blob/v1.3.0-mobile.12/os/web/README.md"><img src="assets/screenshots/fallout-2-touch.jpg" width="760" alt="Two-column inventory in a screenshot from the project author"></a>
-
-     <sub>Two-column inventory in a screenshot from the project author <a href="https://github.com/imbaner/fallout2-ce-mobile/blob/v1.3.0-mobile.12/docs/images/two-column-inventory.jpg">Image source</a></sub>
-
-     Explore the wasteland, talk your way out of trouble, and fight in turns. This community-engine port adapts the interface for touch on phones and tablets.
-
-     **Platforms:** iPhone/iPad (Safari web app), Android (Chrome or native app on Android 7.0+)
-
-     **Run:** Open the web app and import a ZIP of your original installation. On iPhone/iPad, add it to the Home Screen before importing there. The Android APK accepts a folder or archive. Build the web app on macOS/Linux with Emscripten 4.0.4, Python, CMake and Ninja.
-
-     **Required files:** Your own Fallout 2 installation from GOG, Steam or Epic. For the browser, pack the installation folder into a single ZIP.
-
-     [**Build instructions**](https://github.com/imbaner/fallout2-ce-mobile/blob/v1.3.0-mobile.12/os/web/README.md) · [Project source](https://github.com/imbaner/fallout2-ce-mobile) · [Browser entry · check file requirements](https://play.f2touch.com/) · [Download release](https://github.com/imbaner/fallout2-ce-mobile/releases/tag/v1.3.0-mobile.12)
-
-     [↑ Back to directory](#game-index)
-
-148. <a name="game-weltall"></a>**Xenogears · Weltall**
-
-     <a href="https://github.com/Roman215/Weltall/blob/main/README.md"><img src="https://github.com/user-attachments/assets/e55e7862-49ae-46b5-ba14-9b5ad9727418" width="760" alt="Gear dialogue screenshot from an upstream color-defect report"></a>
-
-     <sub>Gear dialogue screenshot from an upstream color-defect report <a href="https://github.com/Roman215/Weltall/issues/22">Image source</a></sub>
-
-     Follow a long story through character and Gear battles in a PS1 port rebuilt with Unreal Engine 5, with display, text-speed and gameplay options.
-
-     **Platforms:** Windows 10/11 x64 (Direct3D 12) / Linux x64 (Vulkan) / Android 10+ 64-bit (Vulkan)
-
-     **Run:** Extract a desktop package, place the disc images in Games and run Weltall.exe or Weltall.sh; on Android, install the APK and select images or a folder. Source builds require an Unreal Engine 5.8 source build: set UE_ROOT and run package.py. Android also needs its SDK, NDK r27c, JDK 21 and signing configuration as documented.
-
-     **Required files:** Your own USA discs or a supported English undub. BIN/CUE or CHD preserves movie audio; ISO/IMG movies are silent. Japanese retail discs are unsupported.
-
-     [**Build instructions**](https://github.com/Roman215/Weltall/blob/main/README.md) · [Project source](https://github.com/Roman215/Weltall)
-
-     [↑ Back to directory](#game-index)
-
-149. <a name="game-need-for-speed-underground-2-revived-android"></a>**Need for Speed: Underground 2 · Revived Android**
-
-     <a href="https://github.com/mininxd/NFSU2-Revived-Android/blob/v1.1.beta1/README.md#building-from-source"><img src="assets/screenshots/need-for-speed-underground-2-revived-android.png" width="760" alt="Night race on Android, captured by the project author"></a>
-
-     <sub>Night race on Android, captured by the project author <a href="https://github.com/mininxd/NFSU2-Revived-Android/blob/v1.1.beta1/docs/images/android_race_gameplay.png">Image source</a></sub>
-
-     Race and tune cars in Bayview at night. This port recompiles the PC game for Android with Vulkan rendering.
-
-     **Platforms:** Android 10+ ARM64 with Vulkan 1.1 or later
-
-     **Run:** Install the release APK, then open the app and import your original installation files. Source builds use the Android SDK, NDK, JDK 17 and Gradle.
-
-     **Required files:** Your own PC installation with SPEED2.EXE and game data. The project recommends the US retail v1.2 build.
-
-     [**Build instructions**](https://github.com/mininxd/NFSU2-Revived-Android/blob/v1.1.beta1/README.md#building-from-source) · [Project source](https://github.com/mininxd/NFSU2-Revived-Android) · [Download release](https://github.com/mininxd/NFSU2-Revived-Android/releases/tag/v1.1.beta1)
-
-     [↑ Back to directory](#game-index)
-
-150. <a name="game-echoes-unbound"></a>**Metroid Prime 2: Echoes · Echoes Unbound**
-
-     <a href="https://github.com/Odrannnn/MetroidPrime2Port/blob/port/README.md"><img src="https://github.com/user-attachments/assets/efe38067-cc57-4ac1-b78c-dc155d4c3978" width="760" alt="Game screenshot from an upstream user report"></a>
-
-     <sub>Game screenshot from an upstream user report <a href="https://github.com/Odrannnn/MetroidPrime2Port/issues/17">Image source</a></sub>
-
-     Explore, solve puzzles and fight between light and dark worlds as Samus in a pre-release native port built on existing decompilation work.
-
-     **Platforms:** Windows x64/ARM64 / Linux x64/ARM64 / macOS Apple Silicon / Android ARM64; experimental iOS
-
-     **Run:** Download a platform package, start it and select your disc image; iOS needs self-signing and sideloading. Source builds need CMake 3.25+, Ninja and C++20: configure with MP_SDK_HEADERS_ONLY=OFF and build metroid_prime2_port as documented.
-
-     **Required files:** Your own GameCube USA G2ME01, PAL G2MP01, or Wii Metroid Prime Trilogy USA R3ME01 / PAL R3MP01 image; ISO/GCM/RVZ and other documented formats work. Linux AppImages also need system graphics and font libraries.
-
-     [**Build instructions**](https://github.com/Odrannnn/MetroidPrime2Port/blob/port/README.md) · [Project source](https://github.com/Odrannnn/MetroidPrime2Port)
-
-     [↑ Back to directory](#game-index)
-
-151. <a name="game-openswos"></a>**Sensible World of Soccer · OpenSWOS**
-
-     <a href="https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/BUILDING.md"><img src="assets/screenshots/openswos.png" width="760" alt="Stand-camera match screenshot from the project author"></a>
-
-     <sub>Stand-camera match screenshot from the project author <a href="https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/images/screenshots/03_match_stand.png">Image source</a></sub>
-
-     Play top-down football, enter competitions or manage a club through a career. OpenSWOS rewrites the Amiga original in C.
-
-     **Platforms:** Windows 10+, macOS on Intel or Apple silicon, Linux, Raspberry Pi, Android, iOS and AGA Amiga.
-
-     **Run:** Download the package for your platform. Run OpenSWOS Setup on a computer to prepare the data from your copy, then launch the game on the target platform. Desktop source builds use a C toolchain, GNU Make and SDL2.
-
-     **Required files:** Your own PC or Amiga copy of Sensible World of Soccer 96/97. Running on an AGA Amiga requires data from both editions.
-
-     [**Build instructions**](https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/BUILDING.md) · [Project source](https://github.com/benbaker76/OpenSWOS) · [Download release](https://baker76.itch.io/openswos) · [Installation guide](https://openswos.net/install/)
-
-     [↑ Back to directory](#game-index)
-
-152. <a name="game-rekhcom"></a>**Kingdom Hearts: Chain of Memories · ReKHCoM**
-
-     <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="https://raw.githubusercontent.com/MatyMeatBoy/ReKHCoM/main/docs/screenshots/battle.png" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md">Image source</a></sub>
-
-     A desktop and browser port of the reconstructed GBA game, combining action combat and card decks.
-
-     **Platforms:** Windows build; Linux, Android and browser editions also available
-
-     **Run:** Follow the README with Python/PyYAML, llvm-mingw, SDL3 and Ninja; generate with configure_pc.py and build with Ninja.
-
-     **Required files:** Your own unpatched US, Japanese or European GBA ROM; language depends on the ROM.
-
-     [**Build instructions**](https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md) · [Project information](https://github.com/MatyMeatBoy/ReKHCoM) · [Browser entry · check file requirements](https://matymeatboy.github.io/ReKHCoM/)
-
-     [↑ Back to directory](#game-index)
-
-153. <a name="game-code-veronica-ps3-recomp"></a>**Resident Evil Code: Veronica X · PS3 recompilation**
-
-     <a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md"><img src="https://raw.githubusercontent.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/code-veronica/docs/images/gameplay-claire-red-room.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md">Image source</a></sub>
-
-     Explore, solve puzzles and fight bioweapons as Claire and Chris through a Windows recompilation of the PS3 HD edition.
-
-     **Platforms:** Windows 10/11 x64, Direct3D 12
-
-     **Run:** Extract a release and add your game folder and required license in the launcher, then Play. Source builds use VS2022, LLVM, CMake, Ninja, Python 3.12 and FFmpeg 7.1; generate PPU/SPU code and run the regional build script, adjusting its machine-specific paths.
-
-     **Required files:** Your own PS3 PSN version 01.00: NPEB00553, NPUB30467 or NPJB00135. EU/US versions also need your own .rap license. Disc releases and game updates are unsupported.
-
-     [**Build instructions**](https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md) · [Project source](https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC)
-
-     [↑ Back to directory](#game-index)
-
-154. <a name="game-cps2-recomp"></a>**Capcom arcade recompilations · CPS-2 Recomp**
-
-     <a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/tmcleroy/cps2recomp/main/docs/screenshots/sfa2/training.png" width="760" alt="Street Fighter Alpha 2 training screenshot supplied by the upstream project"></a>
-
-     <sub>Street Fighter Alpha 2 training screenshot supplied by the upstream project <a href="https://github.com/tmcleroy/cps2recomp/blob/main/README.md">Image source</a></sub>
-
-     Revisit Street Fighter, Darkstalkers, Super Puzzle Fighter and selected beat ’em ups with a shared launcher and training features.
-
-     **Platforms:** Windows / macOS / Linux (including ARM64 and Steam Deck)
-
-     **Run:** Download a platform package and choose your ROM folder in the launcher. Source builds need CMake, Ninja, SDL3, Python 3 and your ROM sets; follow the per-game Make and code-discovery/translation steps, then build the collection launcher.
-
-     **Required files:** Your own exact supported ROM sets and CPS-2 keys; for example, Super Street Fighter II Turbo needs ssf2xjr1 and Street Fighter Alpha 2 needs sfa2u. See the build list for other sets and parent files.
-
-     [**Build instructions**](https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md) · [Project source](https://github.com/tmcleroy/cps2recomp)
-
-     [↑ Back to directory](#game-index)
-
-155. <a name="game-smash4pc"></a>**Super Smash Bros. for Wii U · Smash 4 PC**
-
-     <a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md"><img src="https://raw.githubusercontent.com/josiahg2502-glitch/Smash4PC/main/screenshots/match.jpg" width="760" alt="Upstream training scene on Luigi’s Mansion"></a>
-
-     <sub>Upstream training scene on Luigi’s Mansion <a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md">Image source</a></sub>
-
-     Choose Nintendo fighters and battle across layered stages in a Windows port of the Wii U game, with local multiplayer and interpolated high-refresh presentation.
-
-     **Platforms:** Windows 10/11 x64, Vulkan 1.3
-
-     **Run:** Extract a release ZIP, open Smash 4 PC.exe and select the game, update and optional DLC folders. Source builds need Git, Python 3, llvm-mingw, CMake/Ninja and about 16 GB RAM; follow tools/windows/build-smash.ps1 in the README.
-
-     **Required files:** Your own USA Wii U game folder 0005000010144F00; v304 update recommended, DLC optional. Source builds need the corresponding code/cross_f.rpx files; Pretendo additionally needs your own console files and account.
-
-     [**Build instructions**](https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md) · [Project source](https://github.com/josiahg2502-glitch/Smash4PC)
-
-     [↑ Back to directory](#game-index)
-
-156. <a name="game-nfsu2-mac"></a>**Need for Speed: Underground 2 · Apple Silicon port**
-
-     <a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/TalhaMudo/NFSU2Recomp/main/screenshots/selected/27_20260924_current-race.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md">Image source</a></sub>
-
-     Tune cars, race through the streets and explore the city in a native Mac recompilation of the PC game. Movies, gamepads and network play are not supported.
-
-     **Platforms:** macOS 11+, Apple Silicon M1 or newer
-
-     **Run:** Download NFSU2.zip, open the app and choose your game folder. Source builds need Xcode Command Line Tools and Python 3: install requirements.txt, generate with tools/gen_v2.sh, then run build.sh, link.sh and pack.sh.
-
-     **Required files:** Your own PC game data and European or North American v1.2 SPEED2.EXE matching the upstream hash; protected retail executables are unsupported.
-
-     [**Build instructions**](https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md) · [Project source](https://github.com/TalhaMudo/NFSU2Recomp)
-
-     [↑ Back to directory](#game-index)
-
-157. <a name="game-fzero-forever"></a>**F-Zero · F-Zero Forever**
-
-     <a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/RetroPortingToolKit/FZeroSNESRecomp/main/docs/screenshots/bs-forest-iii-race-21x9.png" width="760" alt="Upstream screenshot of a BS F-Zero expansion course"></a>
-
-     <sub>Upstream screenshot of a BS F-Zero expansion course <a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md">Image source</a></sub>
-
-     Race futuristic hovercars through high-speed circuits in a native SNES port with widescreen, two-player modes and optional community courses.
-
-     **Platforms:** Windows x64 / Linux
-
-     **Run:** On Windows, extract a release ZIP, run F-Zero Forever.exe and select your ROM; Linux offers an AppImage. Source builds need submodules, CMake/Ninja and a C/C++ toolchain: supply fzero.sfc, run tools/regen.sh, then configure and build with CMake as documented.
-
-     **Required files:** Your own unmodified F-Zero USA .sfc or .smc ROM.
-
-     [**Build instructions**](https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md) · [Project source](https://github.com/RetroPortingToolKit/FZeroSNESRecomp)
-
-     [↑ Back to directory](#game-index)
-
-158. <a name="game-dx-ball"></a>**DX-Ball 1.07**
-
-     <a href="https://github.com/N0zoM1z0/dx-ball/blob/main/docs/BUILD.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/dx-ball/main/resources/dxball-title.png" width="760" alt="Upstream title screen"></a>
-
-     <sub>Upstream title screen <a href="https://github.com/N0zoM1z0/dx-ball">Image source</a></sub>
-
-     Move the paddle, keep the ball in play and clear the bricks. This classic Windows game is being reconstructed in C/C++ through REA-assisted investigation.
-
-     **Platforms:** Windows 32-bit / Wine
-
-     **Run:** Follow the guide to prepare Python, the VC4 toolchain and v1.07 files, then build the Windows program. Linux build environments also need 32-bit Wine.
-
-     **Required files:** Your own matching executable and resources, plus the upstream build toolchain.
-
-     [**Build instructions**](https://github.com/N0zoM1z0/dx-ball/blob/main/docs/BUILD.md) · [Project source](https://github.com/N0zoM1z0/dx-ball)
-
-     [↑ Back to directory](#game-index)
-
-159. <a name="game-007-eon"></a>**007: Everything or Nothing · PC Recompilation**
-
-     <a href="https://github.com/hk21x/007eon-recomp/blob/main/README.md#building-from-source-developers"><img src="assets/screenshots/007-eon.jpg" width="760" alt="PC port title preview from the upstream README"></a>
-
-     <sub>PC port title preview from the upstream README <a href="https://github.com/hk21x/007eon-recomp/blob/main/README.md">Image source</a></sub>
-
-     Play as James Bond in third-person stealth, shootouts and driving missions. This original Xbox recompilation adds widescreen and display options.
-
-     **Platforms:** Windows 10/11 x64 with Direct3D 11 or 12
-
-     **Run:** Get EoNLauncher.exe from Releases, choose a disc image or extracted folder, and launch after it builds locally. For a source build, use Visual Studio 2022 C++, put the disc files in assets and run build.bat.
-
-     **Required files:** Your own European or USA original Xbox disc as an ISO or an extracted folder with default.xbe, driving.xbe and the data directories.
-
-     [**Build instructions**](https://github.com/hk21x/007eon-recomp/blob/main/README.md#building-from-source-developers) · [Project source](https://github.com/hk21x/007eon-recomp)
-
-     [↑ Back to directory](#game-index)
-
-160. <a name="game-dark-souls-ii-sotfs-android"></a>**Dark Souls II: Scholar of the First Sin · Android**
-
-     <a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/README.md#building-from-source"><img src="assets/screenshots/dark-souls-ii-sotfs-android.jpg" width="760" alt="Majula screenshot captured by the author on an AYN Thor"></a>
-
-     <sub>Majula screenshot captured by the author on an AYN Thor <a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/docs/media/screens/03.jpg">Image source</a></sub>
-
-     Explore Drangleic, fight enemies and develop your character. This Android port of the Xbox 360 edition supports a separate HUD on dual-screen handhelds.
-
-     **Platforms:** ARM64 Android 8+ with Vulkan. The bundled Turnip driver requires Android 9+.
-
-     **Run:** Install the project APK and import both discs. Source builds use Git Bash on Windows with ReXGlue, LLVM, CMake, Ninja and the Android SDK/NDK.
-
-     **Required files:** Your own Xbox 360 Scholar discs 1 and 2. Disc 2 contains Compatibility Pack 4, which is required to start.
-
-     [**Build instructions**](https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/README.md#building-from-source) · [Project source](https://github.com/Lazaer-YZY/ds2-sotfs-recomp) · [Download release](https://github.com/Lazaer-YZY/ds2-sotfs-recomp/releases/tag/v0.6.1)
-
-     [↑ Back to directory](#game-index)
-
-161. <a name="game-skyward-sword-hd-recomp"></a>**The Legend of Zelda: Skyward Sword HD · SkywardRecomp**
-
-     <a href="https://github.com/Ramasanjaya22/SkywardRecomp/blob/v0.8.8/docs/BUILD-windows.md"><img src="assets/screenshots/skyward-sword-hd-recomp.jpg" width="760" alt="Faron Woods combat screenshot from the project author"></a>
-
-     <sub>Faron Woods combat screenshot from the project author <a href="https://github.com/Ramasanjaya22/SkywardRecomp/blob/main/docs/media/shot-baba-fight.jpg">Image source</a></sub>
-
-     Explore the sky and the surface, solve dungeon puzzles, and fight in a native recompilation of the Switch edition.
-
-     **Platforms:** Windows x64; experimental Windows ARM64, Linux x64/ARM64 and Apple Silicon macOS releases
-
-     **Run:** Open the release for your platform and select your game files in the launcher to build locally. The Windows source guide uses MSYS2 UCRT64, Clang, Python 3.12 and Vulkan tools.
-
-     **Required files:** Your own Switch v1.0.0 ExeFS/RomFS, or an NSP/XCI and your console keys. Version 1.0.1 also needs its update package.
-
-     [**Build instructions**](https://github.com/Ramasanjaya22/SkywardRecomp/blob/v0.8.8/docs/BUILD-windows.md) · [Project source](https://github.com/Ramasanjaya22/SkywardRecomp) · [Download release](https://github.com/Ramasanjaya22/SkywardRecomp/releases/tag/v0.8.8)
-
-     [↑ Back to directory](#game-index)
-
-162. <a name="game-odin-sphere-pc"></a>**Odin Sphere Leifthrasir · PC port**
-
-     <a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="https://github.com/user-attachments/assets/5a94903d-2680-4679-9098-6cb0cb305b8b" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md">Image source</a></sub>
-
-     Chain attacks, grow food and follow intertwined character stories across hand-painted stages in an early PC port of the PS4 game.
-
-     **Platforms:** Windows 10 1903+/11 x64 / Linux and Steam Deck (experimental), Vulkan 1.3
-
-     **Run:** Extract a platform package and install your supported PKG through the TRG launcher. Windows source builds need MSYS2 CLANG64 and PowerShell; follow setup.ps1 and build.ps1, then prepare the game in the launcher.
-
-     **Required files:** Your own decrypted PS4 PKG: US CUSA05083 1.00, JP CUSA01290 1.00/1.02 or EU CUSA05262 1.00/1.01; about 4 GB storage and the listed Vulkan extensions.
-
-     [**Build instructions**](https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md) · [Project source](https://github.com/saulob/odin-sphere-leifthrasir-pc)
-
-     [↑ Back to directory](#game-index)
-
-163. <a name="game-spirited-drive"></a>**The Need for Speed Special Edition · Spirited Drive**
-
-     <a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/screenshots/spirited-drive.png" width="760" alt="Red Ferrari 512 TR racing screenshot from the project site"></a>
-
-     <sub>Red Ferrari 512 TR racing screenshot from the project site <a href="https://bytesnrust.com/assets/screens/race-1.png">Image source</a></sub>
-
-     Race classic sports cars on highways and circuits. Spirited Drive reimplements the 1996 PC Special Edition in C and adds widescreen, weather and track variants.
-
-     **Platforms:** Windows 10/11 x64, macOS 11+ on Intel or Apple silicon, and Linux x86-64. A local web build is also documented.
-
-     **Run:** Download the release for your system and select your original disc, disc image or game folder on first launch. Build the desktop edition with Nix, CMake, Ninja and SDL3, or follow the Emscripten guide for a local web build.
-
-     **Required files:** Your own 1996 PC copy of The Need for Speed Special Edition with a compatible NFS_WIN.EXE.
-
-     [**Build instructions**](https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md) · [Project source](https://github.com/BytesNRust/spirited-drive) · [Download release](https://github.com/BytesNRust/spirited-drive/releases/tag/v0.13.1)
-
-     [↑ Back to directory](#game-index)
-
-164. <a name="game-tmnt-port"></a>**Teenage Mutant Ninja Turtles (1989) · Native Port**
-
-     <a href="https://github.com/cheviman/tmnt-port/blob/main/README.md#building-it"><img src="assets/screenshots/tmnt-port.png" width="760" alt="Upstream screenshot of four turtles in the street"></a>
-
-     <sub>Upstream screenshot of four turtles in the street <a href="https://github.com/cheviman/tmnt-port/blob/main/README.md">Image source</a></sub>
-
-     Fight through streets together as the four turtles, with the original arcade edition, home-oriented modes and LAN co-op.
-
-     **Platforms:** Windows, Linux, macOS; additional Switch, Android/Android TV and Anbernic H700 packages
-
-     **Run:** Download a platform package and keep tmnt.zip beside the game for first-run extraction. To build, use Python 3.10+, CMake 3.20+, C11/C++17 and SDL2 2.30+; clone recursively, then run cmake -S . -B build/cmake and cmake --build build/cmake --config Release.
-
-     **Required files:** Your own MAME tmnt.zip ROM set (World 4 Players).
-
-     [**Build instructions**](https://github.com/cheviman/tmnt-port/blob/main/README.md#building-it) · [Project source](https://github.com/cheviman/tmnt-port)
-
-     [↑ Back to directory](#game-index)
-
-165. <a name="game-torchlight-rekindled"></a>**Torchlight · Rekindled**
-
-     <a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="https://raw.githubusercontent.com/GreenSwampDweller/torchlight-rekindled/main/android.jpg" width="760" alt="Android mine screenshot supplied by the upstream project"></a>
-
-     <sub>Android mine screenshot supplied by the upstream project <a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md">Image source</a></sub>
-
-     Fight through mines, collect equipment and develop a pet in a cross-platform engine following the Xbox 360 game’s logic.
-
-     **Platforms:** Windows / Linux / Android 12+ arm64 / homebrew Switch / iOS (self-signed)
-
-     **Run:** Use a release package with your Pak.zip and music folder. Source builds need submodules, Python 3/Pillow, CMake, Ninja and OGRE dependencies; prepare dependencies and OGRE, then build the engine for your platform. iOS requires Xcode signing.
-
-     **Required files:** Your own full PC or Xbox 360 game Pak.zip/pak.zip, plus music for background tracks. PC data uses a basic interface still under development, or your own extracted Xbox interface files.
-
-     [**Build instructions**](https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md) · [Project source](https://github.com/GreenSwampDweller/torchlight-rekindled)
-
-     [↑ Back to directory](#game-index)
-
-166. <a name="game-killzone3-helghast"></a>**Killzone 3 · Project Helghast early port**
-
-     <a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="https://raw.githubusercontent.com/undecuple/project-helghast/main/docs/screenshots/20261027-191315Z_kz3-frozen-shores-firefight.webp" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/undecuple/project-helghast/blob/main/README.md">Image source</a></sub>
-
-     Experience first-person combat on Helghan through a partly playable port, currently reported mainly across the first level and limited later scenes.
-
-     **Platforms:** Windows x64, Direct3D 12 / Linux through Proton
-
-     **Run:** Release setup prepares the game locally from your files. Source builds use Linux, Nix, MinGW and the pinned ps3recomp submodule; generate PPU/SPU code, build the Windows program, stage PS3_GAME and run kz3.exe as documented.
-
-     **Required files:** Your own decrypted PS3 EBOOT, PS3_GAME or ISO and update 1.14, preferably US BCUS98234; other accepted regions remain untested by the author. CJK text additionally needs your own PS3 fonts.
-
-     [**Build instructions**](https://github.com/undecuple/project-helghast/blob/main/README.md) · [Project source](https://github.com/undecuple/project-helghast)
-
-     [↑ Back to directory](#game-index)
-
-167. <a name="game-stunts-hd"></a>**Stunts HD**
-
-     <a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="https://raw.githubusercontent.com/mr-finster/stunts-hd/main/stunts/logo-hd.png" width="760" alt="Project title preview"></a>
-
-     <sub>Project title preview <a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md">Image source</a></sub>
-
-     A static recompilation of the DOS racer with widescreen, HD 3D and a browser entry.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Follow the README to prepare Restunts and GAME.EXE, generate exedump/map.json, then serve the local stunts page.
-
-     **Required files:** Your own Stunts 1.1 folder or ZIP and original executable for the build.
-
-     [**Build instructions**](https://github.com/mr-finster/stunts-hd/blob/main/README.md) · [Project information](https://github.com/mr-finster/stunts-hd) · [Browser entry · check file requirements](https://stunts-recomp.pages.dev)
-
-     [↑ Back to directory](#game-index)
-
-168. <a name="game-f1-ce-recomp"></a>**Formula One Championship Edition · F1 CE Recomp**
-
-     <a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/screenshots/f1-ce-recomp.png" width="760" alt="Starting-grid screenshot from the upstream 0.0.2 release"></a>
-
-     <sub>Starting-grid screenshot from the upstream 0.0.2 release <a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/releases/tag/0.0.2">Image source</a></sub>
-
-     Race the 2006 grid in Quick Race with configurable circuits and weather.
-
-     **Platforms:** Windows x64, OpenGL or Vulkan
-
-     **Run:** Prepare Python 3, CMake, Ninja, llvm-mingw and SDL3 3.4.18 sources. Put the EBOOT in input, run tools/recomp.py, then compile as documented and open the game folder with the launcher or f1ce.
-
-     **Required files:** Your own PS3_GAME folder and decrypted EBOOT.elf from the PS3 edition.
-
-     [**Build instructions**](https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build) · [Project source](https://github.com/mauricristiano95-hub/F1_CE_PS3)
-
-     [↑ Back to directory](#game-index)
-
-169. <a name="game-crusader-no-regret-reimplementation"></a>**Crusader: No Regret**
-
-     <a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/screenshots/crusader-no-regret-reimplementation.png" width="760" alt="Screenshot from the reimplementation author showing the optional 3D lighting"></a>
-
-     <sub>Screenshot from the reimplementation author showing the optional 3D lighting <a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/docs/images/screenshot.png">Image source</a></sub>
-
-     Fight through isometric facilities as an armored rebel. The reimplementation adds optional 3D lighting.
-
-     **Platforms:** Windows x64, Linux x64 and PortMaster ARM64
-
-     **Run:** Extract the release for your system and provide the disc data as described. Source builds use C++20, CMake and SDL2.
-
-     **Required files:** Your own English 1.06 or German 1.07 DOS CD data or image, including the original REGRET.EXE.
-
-     [**Build instructions**](https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source) · [Project source](https://github.com/sebsebseb1982/crusader-no-regret-decomp) · [Download release](https://github.com/sebsebseb1982/crusader-no-regret-decomp/releases/tag/v1.63.0)
-
-     [↑ Back to directory](#game-index)
-
-170. <a name="game-baroque-native"></a>**Baroque · Native PC Port**
-
-     <a href="https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source"><img src="assets/screenshots/baroque-decomp.jpg" width="760" alt="In-game dialogue screenshot from the project author"></a>
-
-     <sub>In-game dialogue screenshot from the project author <a href="https://github.com/Arch61s/Baroque-Decomp/blob/90b10e6793f5861fc8eb8cb77cb25bef894a601c/docs/media/npc-talk.jpg">Image source</a></sub>
-
-     Explore the shifting Neuro Tower, face its monsters, and piece together its mysteries. This port brings the PS2 edition to Windows with widescreen support.
-
-     **Platforms:** Windows 10/11 (64-bit)
-
-     **Run:** Unzip the Windows release, put your ISO next to Baroque.exe, and start the program to import the game data. For a source build, follow the guide using Visual Studio 2022, CMake, and FFmpeg 7.x.
-
-     **Required files:** Your own PS2 Baroque USA disc ISO (SLUS-21714). For Japanese voices, also supply a Japanese disc ISO (SLPM-66747).
-
-     [**Build instructions**](https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source) · [Project source](https://github.com/Arch61s/Baroque-Decomp) · [Windows release](https://github.com/Arch61s/Baroque-Decomp/releases/tag/v0.3.3)
-
-     [↑ Back to directory](#game-index)
-
-171. <a name="game-speedbreaker-carbon"></a>**Need for Speed: Carbon · SpeedBreaker Carbon**
-
-     <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="https://raw.githubusercontent.com/SpeedBreakerProject/speedbreaker-carbon/main/assets/screenshots/speedbreaker-carbon-20-16x10-canyon-duel.jpg" width="760" alt="Author’s Mac Canyon Duel screenshot; the upstream image has a blurred licence plate"></a>
-
-     <sub>Author’s Mac Canyon Duel screenshot; the upstream image has a blurred licence plate <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md">Image source</a></sub>
-
-     Tune cars, claim city territory and challenge Canyon Duels in a native port of the Xbox 360 game, with widescreen and graphics settings. It is a separate project from Most Wanted on the same engine.
-
-     **Platforms:** SteamOS/Linux x86-64 (AVX2, Vulkan 1.2); macOS 15+ Apple Silicon; Windows 10/11 x64 beta; experimental iOS/iPadOS
-
-     **Run:** Download a platform package, start it and import your disc image. Source builds need Clang 18+, CMake/Ninja, SDL3/Vulkan and FFmpeg dependencies: run setup_tools.sh, extract default.xex, generate with XenonRecomp and build with SB_GAME=carbon. iOS requires signed sideloading or an Xcode build; the release IPA has not yet been installed on a device by the author.
-
-     **Required files:** Your own Xbox 360 USA Collector’s Edition ISO, XISO or extracted folder, media ID 1F8BEB88; about 6 GB install space. Standard editions and other regions are unsupported.
-
-     [**Build instructions**](https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md) · [Project source](https://github.com/SpeedBreakerProject/speedbreaker-carbon)
-
-     [↑ Back to directory](#game-index)
-
-172. <a name="game-legaia"></a>**Legend of Legaia**
-
-     <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="https://raw.githubusercontent.com/AndrewAltimit/legend-of-legaia-re/main/site/assets/hero-montage.webp" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md">Image source</a></sub>
-
-     A Rust engine reimplementation from reverse-engineering records, with towns, a world map, turn-based battles and combo arts.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Use a Rust toolchain supporting edition 2024, run cargo build --release and start the engine with your disc data.
-
-     **Required files:** Your own supported US Legend of Legaia SCUS-94254 BIN.
-
-     [**Build instructions**](https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md) · [Project information](https://github.com/AndrewAltimit/legend-of-legaia-re) · [Browser entry · check file requirements](https://andrewaltimit.github.io/legend-of-legaia-re/play.html)
-
-     [↑ Back to directory](#game-index)
-
-173. <a name="game-newshoes"></a>**Command &amp; Conquer: Zero Hour · NewShoes**
-
-     <a href="https://github.com/Agusx1211/NewShoes/blob/main/README.md"><img src="assets/screenshots/newshoes-entry.jpg" width="760" alt="Current game-data import launcher"></a>
-
-     <sub>Current game-data import launcher <a href="https://newshoes.gg">Image source</a></sub>
-
-     A WASM port of the publicly released C++ engine, with base building, campaigns and skirmishes.
-
-     **Platforms:** Desktop browser
-
-     **Run:** Prepare Emscripten 3.1.6, Node.js, npm and CMake, install dependencies, run build:port:threaded:release and serve the harness.
-
-     **Required files:** Your own complete English Zero Hour installation, or Generals and Zero Hour discs.
-
-     [**Build instructions**](https://github.com/Agusx1211/NewShoes/blob/main/README.md) · [Project information](https://github.com/Agusx1211/NewShoes) · [Browser entry · check file requirements](https://newshoes.gg)
-
-     [↑ Back to directory](#game-index)
-
-174. <a name="game-th095"></a>**Touhou 9.5: Shoot the Bullet**
-
-     <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="https://raw.githubusercontent.com/N0zoM1z0/th095/main/resources/title-screen.jpg" width="760" alt="Upstream title screen"></a>
-
-     <sub>Upstream title screen <a href="https://github.com/N0zoM1z0/th095">Image source</a></sub>
-
-     Dodge bullet patterns while looking for the right moment to take a photograph. The project reconstructs the original Windows program and publishes runtime evidence.
-
-     **Platforms:** Windows 32-bit
-
-     **Run:** Prepare TH095 v1.02a files and the VC7.1 toolchain, follow the whole-program compile/link steps and run the resulting EXE.
-
-     **Required files:** Your own TH095 1.02a executable and game data, with the upstream build setup.
-
-     [**Build instructions**](https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md) · [Project source](https://github.com/N0zoM1z0/th095)
-
-     [↑ Back to directory](#game-index)
-
-175. <a name="game-tmb-bozos"></a>**Twisted Metal: Black · The Bozos**
-
-     <a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/screenshots/tmb-bozos.jpg" width="760" alt="Junkyard match screenshot from the upstream port"></a>
-
-     <sub>Junkyard match screenshot from the upstream port <a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md">Image source</a></sub>
-
-     Drive armed vehicles and fight with rockets and other weapons in arenas. This PS2 recompilation has Story and Challenge modes; later Story stages have limited testing.
-
-     **Platforms:** 64-bit Windows; Linux source builds are documented but recent changes have not been retested there
-
-     **Run:** On Windows, extract the release, open TMB Launcher, select your disc image, then choose Prepare the game and Play. Windows source builds use Python, MSYS2 UCRT64 tools and CMake/Ninja.
-
-     **Required files:** Your own USA PS2 disc (SCUS-97101), as an ISO or matching BIN/CUE.
-
-     [**Build instructions**](https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run) · [Project source](https://github.com/TheBozos/TMB_Recomp)
-
-     [↑ Back to directory](#game-index)
-
-176. <a name="game-timesplitters2-native"></a>**TimeSplitters 2 · Native PC Port**
-
-     <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/screenshots/timesplitters2-native.jpg" width="760" alt="Upstream screenshot of the Siberia level"></a>
-
-     <sub>Upstream screenshot of the Siberia level <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md">Image source</a></sub>
-
-     Travel across eras in a first-person shooter with story missions, arcade challenges and split-screen co-op. This project recompiles the PS2 edition.
-
-     **Platforms:** Linux x86-64, Steam Deck
-
-     **Run:** Download and extract the Linux tar.xz package, with python3 installed. Run ./TS2-Recomp.sh, select your ISO, let the bundled tools build locally, then press Play. On Steam Deck, set it up in Desktop Mode and add TS2-SteamDeck.sh to Steam.
-
-     **Required files:** Your own USA PS2 disc ISO, SLUS-203.14.
-
-     [**Build instructions**](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes) · [Project source](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp)
-
-     [↑ Back to directory](#game-index)
-
-177. <a name="game-doom-eternal-recomp"></a>**DOOM Eternal · Apple Silicon Recomp**
-
-     <a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/screenshots/doom-eternal-recomp.jpg" width="760" alt="In-game cutscene captured by the project author on Apple M5"></a>
-
-     <sub>In-game cutscene captured by the project author on Apple M5 <a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/docs/screenshot.jpg">Image source</a></sub>
-
-     A native Mac port with Metal rendering for fast-paced combat across Hell and Earth.
-
-     **Platforms:** Apple Silicon Mac, macOS 15 or later; author-tested on M5
-
-     **Run:** Use the release installer to build from the installed original, then open the app in Applications. Manual builds require the macOS 26 SDK, Python 3 and SPIRV-Cross.
-
-     **Required files:** Your own complete Windows installation of DOOM Eternal from Steam or GOG.
-
-     [**Build instructions**](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions) · [Project source](https://github.com/NightSightProductions/DOOM-Eternal-Recomp) · [Download release](https://github.com/NightSightProductions/DOOM-Eternal-Recomp/releases/tag/v1.0.0)
-
-     [↑ Back to directory](#game-index)
-
-178. <a name="game-xenogears-project-exodus"></a>**Xenogears · Project Exodus**
-
-     <a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/screenshots/xenogears-project-exodus.png" width="760" alt="Forest battle screenshot from the project author"></a>
-
-     <sub>Forest battle screenshot from the project author <a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/img/gameplay.png">Image source</a></sub>
-
-     A port based on the original game logic, with story exploration, turn-based battles, Gears and optional display enhancements.
-
-     **Platforms:** Windows x64, Linux x86-64, Android 13+ (ARM64 or x86-64), FreeBSD 15 amd64
-
-     **Run:** Get the release for your platform and select your two disc images on first launch. Linux source builds use Python, CMake, Ninja, SDL3 and Vulkan 1.3.
-
-     **Required files:** Your own US or Japanese PlayStation BIN/CUE images for both discs. Building requires only the matching first disc.
-
-     [**Build instructions**](https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md) · [Project source](https://github.com/EtherAura/xenogears-pc) · [Download release](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.06.0)
-
-     [↑ Back to directory](#game-index)
-
-179. <a name="game-gran-turismo-4-regpu"></a>**Gran Turismo 4 · ReGPU**
-
-     <a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/screenshots/gran-turismo-4-regpu.jpg" width="760" alt="Capri race captured by the project author with computer-controlled driving"></a>
-
-     <sub>Capri race captured by the project author with computer-controlled driving <a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/docs/screenshots/capri.jpg">Image source</a></sub>
-
-     Race the original cars on circuits, city streets and rally stages. This Windows port is based on the PS2 decompilation and renders through Direct3D 12.
-
-     **Platforms:** Windows 10/11 x64 with a Direct3D 12 GPU
-
-     **Run:** Get the installer from the beta release, select your disc image and launch. Source builds use Visual Studio 2022, CMake, Ninja and Python, plus the .NET 10 SDK for the launcher.
-
-     **Required files:** Your own USA PS2 Gran Turismo 4 v1.01 ISO (SCUS-97328) matching the upstream checksum.
-
-     [**Build instructions**](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building) · [Project source](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) · [Download release](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.2.2-beta)
-
-     [↑ Back to directory](#game-index)
-
-180. <a name="game-segasonic-native"></a>**SegaSonic The Hedgehog · native port**
-
-     <a href="https://github.com/cheviman/segasonic-port/blob/main/README.md"><img src="https://raw.githubusercontent.com/cheviman/segasonic-port/main/docs/screenshots/volcanic_vault.png" width="760" alt="Gameplay image supplied by the upstream project"></a>
-
-     <sub>Gameplay image supplied by the upstream project <a href="https://github.com/cheviman/segasonic-port/blob/main/docs/screenshots/volcanic_vault.png">Image source</a></sub>
-
-     Escape a trap-filled island with Sonic, Ray and Mighty, including three-player co-op and arcade or home-style modes.
-
-     **Platforms:** Windows / Linux / macOS; Android, Switch and Anbernic H700 require a locally generated asset pack
-
-     **Run:** Extract a platform package and place your sonic.zip beside it, or drop it on the first-run window. Source builds use CMake 3.20, C11/C++17, Python 3.10 and SDL2; follow the README.
-
-     **Required files:** Your own MAME sonic.zip for Japan rev. C, containing 18 files; first launch extracts a local asset pack.
-
-     [**Build instructions**](https://github.com/cheviman/segasonic-port/blob/main/README.md) · [Project source](https://github.com/cheviman/segasonic-port)
-
-     [↑ Back to directory](#game-index)
-
-181. <a name="game-xmen2-pc"></a>**X-Men 2: Clone Wars · XMen2 PC**
-
-     <a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md"><img src="https://raw.githubusercontent.com/crabsmack/xmen2-pc/main/docs/media/magneto.png" width="760" alt="Upstream gameplay screenshot featuring Magneto"></a>
-
-     <sub>Upstream gameplay screenshot featuring Magneto <a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md">Image source</a></sub>
-
-     Guide the X-Men through side-scrolling stages in a native Genesis port with widescreen, higher-refresh presentation and multiplayer options.
-
-     **Platforms:** Windows / Linux
-
-     **Run:** Download and extract a platform ZIP, run XMen2.exe or xmen2 and select your ROM. Source builds need uv, the ROM and submodules; use VS2022 C++ on Windows or CMake, Ninja and SDL2 on Linux, set XMEN2_ROM, then run uv sync and uv run tools/xmen2check.py native-build.
-
-     **Required files:** Your own USA/Europe ROM with SHA-1 61409e6cf6065ab67d8952b891d8edcf47777193; it remains required at runtime for level, graphics and sound data.
-
-     [**Build instructions**](https://github.com/crabsmack/xmen2-pc/blob/main/README.md) · [Project source](https://github.com/crabsmack/xmen2-pc)
-
-     [↑ Back to directory](#game-index)
-
-182. <a name="game-bakugan-battle-brawlers-ps3-recomp"></a>**Bakugan: Battle Brawlers · PS3 Recompilation**
-
-     <a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/screenshots/bakugan-battle-brawlers-ps3-recomp.png" width="760" alt="Pyrus arena gameplay screenshot from the project author"></a>
-
-     <sub>Pyrus arena gameplay screenshot from the project author <a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/images/arena-pyrus.png">Image source</a></sub>
-
-     Throw Bakugan, play cards and battle opponents in arenas in this PC port of the PS3 game.
-
-     **Platforms:** Windows 10/11 x64 and Linux x86-64 via Proton
-
-     **Run:** Get the Windows ZIP or Linux AppImage and select your original data. Windows source builds use PS3Recomp, Clang, CMake, Ninja and Python.
-
-     **Required files:** Your own PS3 US BLUS30356 or European BLES00758 ISO or PS3_GAME folder. Source builds also require your decrypted EBOOT.elf.
-
-     [**Build instructions**](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md) · [Project source](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp) · [Download release](https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/releases/tag/v1.5.2.7)
-
-     [↑ Back to directory](#game-index)
-
-183. <a name="game-glassline"></a>**Mirror’s Edge for iPad · Glassline**
-
-     <a href="https://github.com/MoonCellar-Team/Glassline/blob/main/README.md"><img src="https://raw.githubusercontent.com/MoonCellar-Team/Glassline/main/docs/screenshots/rooftop-jump.jpg" width="760" alt="Upstream rooftop jump screenshot"></a>
-
-     <sub>Upstream rooftop jump screenshot <a href="https://github.com/MoonCellar-Team/Glassline">Image source</a></sub>
-
-     Run, leap and slide across city rooftops in a desktop and Android port of the 2010 side-scrolling iPad game.
-
-     **Platforms:** Windows 10 / 11 x64 / Linux / Steam Deck / Android 9+
-
-     **Run:** Download a platform release, launch Glassline, select your IPA or unpacked APP and choose Play. Source builds use build.sh on Linux; Windows cross-builds need Clang, CMake and Python 3, while the Android script prepares SDK/NDK tools.
-
-     **Required files:** Your own iPad Mirror’s Edge 1.1.48 or newer IPA; PC also accepts an unpacked APP folder.
-
-     [**Build instructions**](https://github.com/MoonCellar-Team/Glassline/blob/main/README.md) · [Project source](https://github.com/MoonCellar-Team/Glassline)
-
-     [↑ Back to directory](#game-index)
-
-184. <a name="game-precursor"></a>**Jak and Daxter trilogy · Precursor**
-
-     <a href="https://github.com/thebardockgames/Precursor/blob/master/README.md"><img src="https://raw.githubusercontent.com/thebardockgames/Precursor/master/docs/img/precursor/estante-horizontal.jpg" width="760" alt="Upstream game launcher screenshot"></a>
-
-     <sub>Upstream game launcher screenshot <a href="https://github.com/thebardockgames/Precursor">Image source</a></sub>
-
-     Explore Jak and Daxter platforming adventures on Android through an experimental OpenGOAL-based port of the trilogy.
-
-     **Platforms:** Android 9 or later / ARM64
-
-     **Run:** Build the APK with the documented Android SDK/NDK setup, or use the beta APK. Import your PS2 disc image so the app can extract and compile it.
-
-     **Required files:** Your own matching PS2 game ISO and a device supporting OpenGL ES 3.2.
-
-     [**Build instructions**](https://github.com/thebardockgames/Precursor/blob/master/README.md) · [Project source](https://github.com/thebardockgames/Precursor)
-
-     [↑ Back to directory](#game-index)
-
-185. <a name="game-grandia3-pc"></a>**Grandia III · PC recompilation**
-
-     <a href="https://github.com/GranasSabre/Grandia3-PC/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVjyGNBWgAAYi7L?format=jpg&amp;name=small" width="760" alt="Game preview supplied by the discovery post"></a>
-
-     <sub>Game preview supplied by the discovery post <a href="https://x.com/McGroin83/status/2114706219973677067">Image source</a></sub>
-
-     Follow Yuki’s adventure and use combos and cancel attacks in turn-based battles through a Windows recompilation of the PS2 game.
-
-     **Platforms:** Windows 10 / 11, Direct3D 11.3; Linux / Steam Deck through Proton
-
-     **Run:** Extract a release, run Grandia3.exe and select your Disc 1 image, switching to Disc 2 when needed. Source builds use LLVM-MinGW, Ninja and Python; extract Disc 1, generate code and run build.py as documented.
-
-     **Required files:** Your own Grandia III USA Disc 1 and Disc 2 ISOs.
-
-     [**Build instructions**](https://github.com/GranasSabre/Grandia3-PC/blob/main/README.md) · [Project source](https://github.com/GranasSabre/Grandia3-PC)
-
-     [↑ Back to directory](#game-index)
-
-186. <a name="game-openkingdoms"></a>**Total Annihilation: Kingdoms · OpenKingdoms**
-
-     <a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenKingdoms/OpenKingdoms/main/docs/img/fortress-classic.jpg" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md">Image source</a></sub>
-
-     A C reimplementation of the fantasy RTS engine, for economy building, armies and magical battles.
-
-     **Platforms:** Windows / macOS / Linux
-
-     **Run:** Prepare CMake and SDL2, set TAK_GAME_DIR, configure, build and run tak-re; a browser import entry is also available.
-
-     **Required files:** Your own Total Annihilation: Kingdoms folder or archives; expansions need matching data.
-
-     [**Build instructions**](https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md) · [Project information](https://github.com/OpenKingdoms/OpenKingdoms) · [Browser entry · check file requirements](https://openkingdoms.net)
-
-     [↑ Back to directory](#game-index)
-
-187. <a name="game-condemned2-bloodier"></a>**Condemned 2: Bloodshot · Bloodier Edition**
-
-     <a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain"><img src="assets/screenshots/condemned2-launcher.png" width="760" alt="Early launcher screenshot from the project author"></a>
-
-     <sub>Early launcher screenshot from the project author <a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/images/launcher.png">Image source</a></sub>
-
-     Investigate crime scenes and fight enemies at close range in this PC recompilation of the Xbox 360 horror game.
-
-     **Platforms:** Windows 10/11 (64-bit), Linux x86-64 (experimental)
-
-     **Run:** Extract the package for your platform, select your disc image and title update in the launcher, then choose Prepare game and Play. For a Windows source build, follow the guide using Clang, CMake, Ninja and the Windows SDK.
-
-     **Required files:** Your own supported Xbox 360 disc ISO and matching title update (Title ID 534507EF, updated version 0x201).
-
-     [**Build instructions**](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain) · [Project source](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition) · [Download v0.3](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/tag/v0.3)
-
-     [↑ Back to directory](#game-index)
-
-188. <a name="game-nhl2k8"></a>**NHL 2K8 · Windows recompilation**
-
-     <a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md"><img src="https://raw.githubusercontent.com/anishchandra24/NHL2K8-Recompiled/main/docs/screenshots/03-in-game.png" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md">Image source</a></sub>
-
-     Lead a hockey team through quick games, tournaments and franchise play, with local multiplayer. Busy arenas may stutter; online features are unavailable.
-
-     **Platforms:** Windows 10/11 x64, Direct3D 12 (author tested Windows 10)
-
-     **Run:** A release installer builds locally from your files. Manual builds need Git and VS2022 C++, Clang and CMake components: run setup.bat with your extracted game folder, then start dist/Launch NHL 2K8.bat.
-
-     **Required files:** Your own extracted Xbox 360 NHL 2K8, title ID 54540809, version 0.0.0.3; default.xex must match the README hash. About 10 GB build space plus the game files.
-
-     [**Build instructions**](https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md) · [Project source](https://github.com/anishchandra24/NHL2K8-Recompiled)
-
-     [↑ Back to directory](#game-index)
-
-189. <a name="game-project-stonehenge"></a>**Ace Combat 04 · ProjectStonehenge**
-
-     <a href="https://github.com/Onaga00/ProjectStonehenge/blob/main/README.md"><img src="https://raw.githubusercontent.com/Onaga00/ProjectStonehenge/main/docs/images/screenshot.png" width="760" alt="Upstream air-combat screenshot"></a>
-
-     <sub>Upstream air-combat screenshot <a href="https://github.com/Onaga00/ProjectStonehenge">Image source</a></sub>
-
-     Fly fighter aircraft on air-combat and ground-attack missions through a community Windows port reconstructed function by function from the US PS2 release.
-
-     **Platforms:** Windows 10 / 11, 64-bit, Vulkan 1.2
-
-     **Run:** Extract an upstream release, run ProjectStonehenge.exe and select your ISO. Source builds need VS2026 C++ and CMake 3.24+; run cmake --preset windows and cmake --build --preset release.
-
-     **Required files:** Your own US NTSC-U SLUS-20152 ISO with 2048-byte sectors; raw BIN/CUE is not accepted.
-
-     [**Build instructions**](https://github.com/Onaga00/ProjectStonehenge/blob/main/README.md) · [Project source](https://github.com/Onaga00/ProjectStonehenge)
-
-     [↑ Back to directory](#game-index)
-
-190. <a name="game-wasteland-recomp"></a>**Tony Hawk’s American Wasteland · Wasteland Recomp**
-
-     <a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide"><img src="assets/screenshots/wasteland-recomp.png" width="760" alt="Skateboarding screenshot from the project author"></a>
-
-     <sub>Skateboarding screenshot from the project author <a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/docs/images/gameplay_4k.png">Image source</a></sub>
-
-     Skate through Los Angeles, link tricks and take on challenges in this native Linux recompilation of the Xbox 360 skateboarding game.
-
-     **Platforms:** Linux x86-64 with a Vulkan 1.2 or newer GPU
-
-     **Run:** Install Python 3, CMake, Ninja, Clang and the development dependencies for your distribution. Clone the project, run install_and_play.sh, and select your disc image to build locally.
-
-     **Required files:** Your own USA or Europe Xbox 360 ISO or XISO (Title ID 415607D4), with a default.xex that passes the project’s check.
-
-     [**Build instructions**](https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide) · [Project source](https://github.com/yishirou-01/wasteland-recomp)
-
-     [↑ Back to directory](#game-index)
-
-191. <a name="game-openciv2"></a>**Civilization II Multiplayer Gold · OpenCiv2**
-
-     <a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="https://raw.githubusercontent.com/richardpenman/civ2/main/docs/screenshots/city.png" width="760" alt="Upstream city management screenshot"></a>
-
-     <sub>Upstream city management screenshot <a href="https://github.com/richardpenman/civ2">Image source</a></sub>
-
-     Grow a city into a civilization through technology, diplomacy and armies in a cross-platform C++ reconstruction of Multiplayer Gold Edition.
-
-     **Platforms:** Windows / Linux x86-64 / macOS 11+ (Intel and Apple Silicon)
-
-     **Run:** Download the platform program and select your installation, CD or CUE/BIN on first launch. Source builds need C/C++, SDL2, Python 3 and pefile; run tools/build_port.py as documented.
-
-     **Required files:** Your own Civilization II Multiplayer Gold installation, CD or CUE/BIN image; music comes from the CD audio tracks.
-
-     [**Build instructions**](https://github.com/richardpenman/civ2/blob/main/README.md) · [Project source](https://github.com/richardpenman/civ2)
-
-     [↑ Back to directory](#game-index)
-
-192. <a name="game-igi-re"></a>**Project I.G.I. · IGI-RE**
-
-     <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="https://raw.githubusercontent.com/slickdaddyy/IGI-RE/main/docs/media/igi.jpg" width="760" alt="Game preview supplied by the upstream README"></a>
-
-     <sub>Game preview supplied by the upstream README <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/docs/media/igi.jpg">Image source</a></sub>
-
-     Infiltrate military sites for reconnaissance and combat missions through a compilable C reconstruction of the 2000 game.
-
-     **Platforms:** Windows / Linux (Wine)
-
-     **Run:** Use CMake, Ninja and i686 MinGW-w64 to build igidecomp.exe, copy it into your game folder and run it, using Wine on Linux. dinput.dll is the optional comparison-test route.
-
-     **Required files:** Your own matching EU installation plus ANYS.AFP, MPZM.AFP and YMBE.AFP; see the README for the executable hash.
-
-     [**Build instructions**](https://github.com/slickdaddyy/IGI-RE/blob/main/README.md) · [Project source](https://github.com/slickdaddyy/IGI-RE)
-
-     [↑ Back to directory](#game-index)
-
-193. <a name="game-dreams-recomp"></a>**Dreams to Reality · Recompiled**
-
-     <a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="https://raw.githubusercontent.com/jlagedo/dreams-to-reality-re/main/docs/demo.jpg" width="760" alt="First-level screenshot from the author’s recompilation"></a>
-
-     <sub>First-level screenshot from the author’s recompilation <a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/README.md">Image source</a></sub>
-
-     Run, explore and fight through a fantasy dream world in a recompilation of the 1997 Windows game, adding modern rendering, frame interpolation and a developer-editor mode.
-
-     **Platforms:** Windows 10/11 x64; Linux x86-64 builds have less testing
-
-     **Run:** On Windows, extract the release ZIP, run DreamsToReality.exe and select both disc images. Source builds need Python/uv, pcrecomp, VS Clang/CMake/Ninja and SDL3: configure your original EXE and installed folder, then run lift.py, gen_imports.py, build.py and run.py as documented. Linux can build with GCC or Clang following the same guide.
-
-     **Required files:** Your own European English Windows discs, preferably CUE and BIN; ISO lacks CD music. Source builds also need GDIDREAM.EXE and the CRYO/DREAMS installation tree; the full developer editor optionally needs the July 1997 demo.
-
-     [**Build instructions**](https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md) · [Project source](https://github.com/jlagedo/dreams-to-reality-re)
-
-     [↑ Back to directory](#game-index)
-
-194. <a name="game-dsouls-nx"></a>**Demon’s Souls · DSouls NX Public Preview**
-
-     <a href="https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/BUILDING.md"><img src="assets/screenshots/dsouls-nx.jpg" width="760" alt="Tutorial passage captured by the author on a Switch"></a>
-
-     <sub>Tutorial passage captured by the author on a Switch <a href="https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/screenshots/tutorial-passage.jpg">Image source</a></sub>
-
-     Explore the dark fantasy world of Boletaria. DSouls NX statically recompiles the PS3 game for Switch. The author’s public preview shows character creation and tutorial combat.
-
-     **Platforms:** Nintendo Switch that can launch full homebrew applications. Disc preparation requires a Windows PC.
-
-     **Run:** Download the preview, follow the Windows disc-preparation guide, and copy the files to your SD card. Start it as a full application. Source builds require devkitA64, libnx, CMake, Ninja, Python and Switch graphics dependencies.
-
-     **Required files:** Your own European PS3 BLES00932 disc data, with game code matching the version tested by the author.
-
-     [**Build instructions**](https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/BUILDING.md) · [Project source](https://github.com/plv890/dsouls-nx) · [Download public preview](https://github.com/plv890/dsouls-nx/releases/tag/preview) · [Installation guide](https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/INSTALL.md)
-
-     [↑ Back to directory](#game-index)
-
-195. <a name="game-rush2049"></a>**San Francisco Rush 2049 · Recompiled**
-
-     <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/screenshots/rush2049-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
-
-     <sub>Current browser ROM launcher; no game file loaded <a href="https://n64hub.com/rush-2049/">Image source</a></sub>
-
-     Race through a futuristic city, take shortcuts and perform stunts in native and WebGPU ports produced by N64 static recompilation.
-
-     **Platforms:** Chrome / Edge 113+ with WebGPU; documented Linux or Windows/WSL build path
-
-     **Run:** Extract your ROM and build the native version with Ninja; for the web target add Emscripten, naga and SPIRV-Tools, then build build-web via emcmake. Alternatively open the hosted launcher and select your ROM. Use WebGPU-capable Chrome or Edge 113+; reload once if cross-origin isolation is requested on the first visit.
-
-     **Required files:** Your own US N64 ROM (.z64), SHA-1 3f99351d7bb61656614bdb2aa1a90cfe55d1922c.
-
-     [**Build instructions**](https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser) · [Project source](https://github.com/n64hub/rush-2049-recomp) · [Browser entry · check file requirements](https://n64hub.com/rush-2049/)
-
-     [↑ Back to directory](#game-index)
-
-196. <a name="game-kirby-air-ride"></a>**Kirby Air Ride · Recompiled**
-
-     <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="https://raw.githubusercontent.com/sonsegajp/Kirby-Air-Ride-Recompiled/master/docs/images/16x9_city1.jpg" width="760" alt="Upstream 16:9 City Trial gameplay screenshot"></a>
-
-     <sub>Upstream 16:9 City Trial gameplay screenshot <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md">Image source</a></sub>
-
-     Race stars and other machines, collect upgrades in City Trial and compete in stadium events in a Windows port of the GameCube game, with widescreen and multiplayer options.
-
-     **Platforms:** Windows x64
-
-     **Run:** Extract the Windows release ZIP, run kirbyairride.exe and select your disc image; first launch builds the game locally. Source builds need VS2022 C++ and Clang components, CMake/Ninja and Python 3.10+: clone submodules recursively and use the README’s PowerShell build script. Eight-player City Trial uses a separate launch mode.
-
-     **Required files:** Your own USA GameCube GKYE01 disc image (ISO/GCM/CISO/RVZ/WIA); main.dol must be 5,514,016 bytes with SHA-1 977533bb96e6a16e127946396489be1b4164ac42.
-
-     [**Build instructions**](https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md) · [Project source](https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled)
-
-     [↑ Back to directory](#game-index)
-
-197. <a name="game-muppet-racemania"></a>**Muppet RaceMania · Recompiled**
-
-     <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="https://raw.githubusercontent.com/TekRantGaming/muppet-racemania-recompiled/main/docs/images/race-1.jpg" width="760" alt="Game screenshot supplied by the upstream project"></a>
-
-     <sub>Game screenshot supplied by the upstream project <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/README.md">Image source</a></sub>
-
-     Race Muppet characters through movie-themed kart tracks and use power-ups in a Windows and Linux port of the PS1 game, with widescreen and visual options.
-
-     **Platforms:** Windows 10/11 x64 / Linux x86-64 (glibc 2.38+); OpenGL 3.3, 4.3 for upscalers
-
-     **Run:** On Windows, extract the release ZIP, run MuppetRaceMania.exe and choose your CUE on first launch; Linux uses an AppImage. Source builds need recursive submodules, Python 3, CMake/Ninja and a C++ toolchain: generate regional code with psxrecomp, then follow the Windows batch files or Linux build/package steps in BUILDING.md.
-
-     **Required files:** Your own PS1 USA SLUS-01237 or Europe SCES-02008 disc image, with its CUE and matching BIN files.
-
-     [**Build instructions**](https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md) · [Project source](https://github.com/TekRantGaming/muppet-racemania-recompiled)
-
-     [↑ Back to directory](#game-index)
-
-198. <a name="game-crash-bandicoot-2-online"></a>**Crash Bandicoot 2 · CB2-Online**
-
-     <a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/screenshots/crash-bandicoot-2-online.jpg" width="760" alt="Online multiplayer in a snow level, captured by the project author"></a>
-
-     <sub>Online multiplayer in a snow level, captured by the project author <a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/img/multiplayer.jpg">Image source</a></sub>
-
-     Play the original levels on modern Windows, join an online room, and see friends as they race through the same level.
-
-     **Platforms:** Windows x64 with an OpenGL-capable GPU
-
-     **Run:** Unzip the release and import your disc image on first launch. Source builds use Visual Studio 2022, CMake and the x64 C++ toolchain.
-
-     **Required files:** Your own European PAL (SCES-00967) or US NTSC-U (SCUS-94154) PlayStation disc as CUE, BIN or ISO.
-
-     [**Build instructions**](https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md) · [Project source](https://github.com/ignzio/CB2-Online) · [Download release](https://github.com/ignzio/CB2-Online/releases/tag/v0.8.6)
-
-     [↑ Back to directory](#game-index)
-
-199. <a name="game-strikers-charged-vita"></a>**Mario Strikers Charged · PS Vita**
-
-     <a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="https://raw.githubusercontent.com/CBOC-Vita-Lab/strikers-charged-vita/main/store/screenshots/gameplay-vita.png" width="760" alt="Upstream PS Vita match screenshot"></a>
-
-     <sub>Upstream PS Vita match screenshot <a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita">Image source</a></sub>
-
-     Fast-paced football with Mario characters, ported to PS Vita using existing decompilation work.
-
-     **Platforms:** Homebrew-enabled PS Vita
-
-     **Run:** Install the upstream VPK with VitaShell, copy extracted sys and files folders to the data → mscharged → game folder under ux0: and launch. Source builds use Linux, VitaSDK, Clang 18 and pinned dependencies.
-
-     **Required files:** Your own Wii USA Rev 1 (R4QE01) game data, legitimately obtained libshacccg.suprx and about 3 GB free space.
-
-     [**Build instructions**](https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md) · [Project source](https://github.com/CBOC-Vita-Lab/strikers-charged-vita)
-
-     [↑ Back to directory](#game-index)
-
-200. <a name="game-stunt-race-fx-mabec"></a>**Stunt Race FX · Mabec enhanced port**
-
-     <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="https://raw.githubusercontent.com/Mabec-games/Stunt-Race-FX-DECOMP/main/docs/media/smooth-1.gif" width="760" alt="Racing animation supplied by the author’s README"></a>
-
-     <sub>Racing animation supplied by the author’s README <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md">Image source</a></sub>
-
-     Race cartoon vehicles in Speed Trax through an SNES decompilation-based port with smoother frames and higher-resolution rendering.
-
-     **Platforms:** Linux (source build)
-
-     **Run:** Install Clang, Python 3 and SDL3 development files. Follow the README to set your ROM path, run link.sh and start the built stuntracefx with --rom.
-
-     **Required files:** Your own Stunt Race FX USA Rev 1 SFC; SHA-1 781e376ff453a83c7bcf72339abe6b842efd9c86.
-
-     [**Build instructions**](https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md) · [Project source](https://github.com/Mabec-games/Stunt-Race-FX-DECOMP)
-
-     [↑ Back to directory](#game-index)
-
-201. <a name="game-mc3-web"></a>**Midnight Club 3: DUB Edition Remix · mc3-web**
-
-     <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/screenshots/mc3-web.jpg" width="760" alt="Game image shared in The Gaming Emporium post"></a>
-
-     <sub>Game image shared in The Gaming Emporium post <a href="https://x.com/McGroin83/status/2119957078127108304">Image source</a></sub>
-
-     Race tuned cars through city streets in a browser adaptation of the Xbox street racer.
-
-     **Platforms:** Build: Linux or Windows WSL2; play: latest Google Chrome (WebGPU, with WebGL 2 fallback)
-
-     **Run:** Install Python 3, CMake, Ninja and Emscripten. Follow make setup, make extract GAME=remix ISO=your-disc-path, make lift GAME=remix, make web GAME=remix and make web-serve GAME=remix, then open the local address in Chrome. The public page also documents file preparation.
-
-     **Required files:** Your own Europe or USA Xbox Remix ISO or extracted files, with a supported default.xbe; serve the build and disc data from your own machine.
-
-     [**Build instructions**](https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build) · [Project source](https://github.com/LeandroDettmer/mc3-web) · [Browser entry · check file requirements](https://mcdub3.xyz/)
-
-     [↑ Back to directory](#game-index)
-
-202. <a name="game-deus-ex-aerugo"></a>**Deus Ex · Aerugo**
-
-     <a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/screenshots/deus-ex-aerugo.jpg" width="760" alt="Game footage thumbnail from the demo video linked by the author"></a>
-
-     <sub>Game footage thumbnail from the demo video linked by the author <a href="https://www.youtube.com/watch?v=Bo8tDzzFeDg">Image source</a></sub>
-
-     Use stealth, dialogue or combat to tackle cyberpunk missions. Aerugo reimplements the engine of the 2000 Deus Ex in Rust, with widescreen support and the original single-player campaign.
-
-     **Platforms:** Windows 10/11 (64-bit) or Linux x86-64 with Vulkan 1.3. Linux also requires glibc 2.34+.
-
-     **Run:** Download the release for your platform and copy the Aerugo executable into the original installation folder before launching it. To build from source, install Rust and the platform dependencies, then run the script in the guide.
-
-     **Required files:** Your own installed Steam or GOG copy of Deus Ex: Game of the Year Edition, with the System and Maps folders.
-
-     [**Build instructions**](https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself) · [Project source](https://github.com/Rugaliz/Deus-Ex-Aerugo) · [Download release](https://github.com/Rugaliz/Deus-Ex-Aerugo/releases/tag/v1.0.1)
-
-     [↑ Back to directory](#game-index)
-
-203. <a name="game-silent-hill-4-xbox-recomp"></a>**Silent Hill 4: The Room · Xbox Recomp**
-
-     <a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building"><img src="assets/screenshots/silent-hill-4-xbox-recomp.png" width="760" alt="In-game hallway screenshot from the project author"></a>
-
-     <sub>In-game hallway screenshot from the project author <a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/docs/screenshots/hallway.png">Image source</a></sub>
-
-     Explore Henry’s sealed apartment and the worlds it leads to. This port brings the original Xbox version to modern Windows with Direct3D 12 rendering.
-
-     **Platforms:** 64-bit Windows with a Direct3D 12 GPU
-
-     **Run:** Extract the release, place your original files in assets, and run sh4.exe. For a source build, use Visual Studio 2022 with the C++, Clang and CMake tools, then run build.bat.
-
-     **Required files:** Your own original Xbox disc image or extracted files including default.xbe. Source builds need the extracted files.
-
-     [**Build instructions**](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building) · [Project source](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp) · [Download release](https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/releases/tag/v0.2.0)
-
-     [↑ Back to directory](#game-index)
-
-204. <a name="game-virtua-cop-2-web"></a>**Virtua Cop 2 · Web and Linux Port**
-
-     <a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/screenshots/virtua-cop-2-web.jpg" width="760" alt="Screenshot of the current browser file import page"></a>
-
-     <sub>Screenshot of the current browser file import page <a href="https://awkto.github.io/virtua-cop-2-decomp/">Image source</a></sub>
-
-     Take on enemies in on-rails shooting stages. This project decompiles the 1997 PC release into C and ports it to the browser and Linux.
-
-     **Platforms:** Desktop browser (import page observed in Chrome), Linux (32-bit x86 build)
-
-     **Run:** Open the web edition and select your original installation folder. To build locally, follow the guide for CMake, Ninja and 32-bit SDL2/OpenGL on Linux, or use Emscripten for a browser build.
-
-     **Required files:** Your own supported PC installation containing PROJECT, BIN and SE. For full music, supply your own CD audio tracks and a General MIDI soundfont.
-
-     [**Build instructions**](https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building) · [Project source](https://github.com/awkto/virtua-cop-2-decomp) · [Browser entry · check file requirements](https://awkto.github.io/virtua-cop-2-decomp/)
-
-     [↑ Back to directory](#game-index)
-
-205. <a name="game-riddick-escape-from-butcher-bay-recompiled"></a>**The Chronicles of Riddick: Escape from Butcher Bay · XBE Recomp**
-
-     <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/screenshots/riddick-escape-from-butcher-bay-recompiled.png" width="760" alt="Prison scene captured by the project author"></a>
-
-     <sub>Prison scene captured by the project author <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/fov-110.png">Image source</a></sub>
-
-     Use stealth and first-person combat to escape a prison colony. This project recompiles the original Xbox game for modern Windows.
-
-     **Platforms:** Windows 10/11 x64 with Direct3D 11/12 or Vulkan 1.3
-
-     **Run:** Unpack the release, run Riddick.exe and select your game files to build locally on first launch. Source builds use Visual Studio 2022, Clang, CMake and build.bat.
-
-     **Required files:** Your own US original Xbox ISO or extracted game files. Source builds need the extracted directory with default.xbe.
-
-     [**Build instructions**](https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building) · [Project source](https://github.com/jeremybris/Riddick-Recompiled) · [Download release](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.2.0)
-
-     [↑ Back to directory](#game-index)
-
-206. <a name="game-ultima6"></a>**Ultima VI — Amiga port**
-
-     <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/screenshots/ultima6-setup.jpg" width="760" alt="Setup screen"></a>
-
-     <sub>Setup screen <a href="https://ultima6.2lab.ai/">Image source</a></sub>
-
-     Explore a world, talk to characters and fight battles. This Rust project ports the Amiga edition of Ultima VI to native systems and the browser.
-
-     **Platforms:** Browser (WebAssembly) / native Rust window
-
-     **Run:** Install Rust and Node.js 22+, follow the Build section for native or web output and supply your Amiga files. Voice enhancements are optional.
-
-     **Required files:** Your own Amiga game files. The entry page also offers display and optional voice settings.
-
-     [**Build instructions**](https://github.com/2lab-ai/ultima6/blob/main/README.md) · [Project source](https://github.com/2lab-ai/ultima6) · [Browser entry · check file requirements](https://ultima6.2lab.ai/)
-
-     [↑ Back to directory](#game-index)
-
-207. <a name="game-gunzrs"></a>**GunZ: The Duel · GunZRs**
-
-     <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="https://raw.githubusercontent.com/OpenRsG/GunZRs/main/docs/media/menu.jpg" width="760" alt="Project image supplied by the author"></a>
-
-     <sub>Project image supplied by the author <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md">Image source</a></sub>
-
-     A Rust/Bevy reconstruction of GunZ with melee, shooting, wall movement and multiple match modes.
-
-     **Platforms:** Linux; Windows build available
-
-     **Run:** Install Rust and the documented system dependencies, then run start.sh or cargo run --release --bin gunz-play with your original game folder.
-
-     **Required files:** Your own Steam GunZ installation.
-
-     [**Build instructions**](https://github.com/OpenRsG/GunZRs/blob/main/README.md) · [Project information](https://github.com/OpenRsG/GunZRs)
-
-     [↑ Back to directory](#game-index)
-
-208. <a name="game-alice-web"></a>**American McGee’s Alice · Alice Web**
-
-     <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="https://raw.githubusercontent.com/looking-glass-project/LookingGlass/main/docs/media/gameplay/story-poster.jpg" width="760" alt="Recorded-footage poster from the upstream Looking Glass engine"></a>
-
-     <sub>Recorded-footage poster from the upstream Looking Glass engine <a href="https://github.com/looking-glass-project/LookingGlass/blob/main/docs/media/gameplay/story-poster.jpg">Image source</a></sub>
-
-     Explore a twisted Wonderland, fight and solve puzzles through a browser build of Looking Glass’s Rust engine reimplementation.
-
-     **Platforms:** Desktop Chrome / Edge / Firefox with WebGL2, OffscreenCanvas and OPFS
-
-     **Run:** Open the browser entry and select your installed Alice1, bin or base folder; first setup copies PK3 files into browser-private storage. Source builds use Node 22 and Rust/WASM with npm run build:wasm and npm run build:site.
-
-     **Required files:** Your own PK3 files from the 2011 Alice rerelease, about 660 MB; allow about 700 MB browser storage.
-
-     [**Build instructions**](https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md) · [Project source](https://github.com/yselimarslan98-dot/alice-web) · [Browser entry · check file requirements](https://yselimarslan98-dot.github.io/alice-web/)
-
-     [↑ Back to directory](#game-index)
-
-209. <a name="game-tropico1-recomp"></a>**Tropico · Tropico1Recomp**
-
-     <a href="https://github.com/twitchplayskh/Tropico1Recomp/blob/5df7a492c4e83ac870f3e9b425a27ba62d1d7095/README.md#building-from-source"><img src="assets/screenshots/tropico1-recomp.png" width="760" alt="Widescreen island screenshot from the project author"></a>
-
-     <sub>Widescreen island screenshot from the project author <a href="https://github.com/user-attachments/assets/f88a9084-e557-494c-a4de-668064226cdd">Image source</a></sub>
-
-     Build up a Caribbean island, develop industries and manage its economy. This recompilation brings the original x86 game to modern Windows with widescreen support and Vulkan rendering.
-
-     **Platforms:** 64-bit Windows with a Vulkan-capable GPU
-
-     **Run:** Extract the release, open Tropico Recomp.exe and select your game folder. The launcher builds locally. For a source build, follow the guide for Python, pypcode and llvm-mingw.
-
-     **Required files:** Your own GOG installation of Tropico 1.53 with a matching Tropico.EXE and game data.
-
-     [**Build instructions**](https://github.com/twitchplayskh/Tropico1Recomp/blob/5df7a492c4e83ac870f3e9b425a27ba62d1d7095/README.md#building-from-source) · [Project source](https://github.com/twitchplayskh/Tropico1Recomp) · [Download release](https://github.com/twitchplayskh/Tropico1Recomp/releases/tag/1.0.0)
-
-     [↑ Back to directory](#game-index)
-
-210. <a name="game-the-beatles-rock-band-recomp"></a>**The Beatles: Rock Band · Recomp**
-
-     <a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md"><img src="assets/screenshots/the-beatles-rock-band-recomp.jpg" width="760" alt="Ultrawide guitar gameplay screenshot from the project author"></a>
-
-     <sub>Ultrawide guitar gameplay screenshot from the project author <a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/images/gameplay.jpg">Image source</a></sub>
-
-     Play guitar, drum or sing along to the Beatles in a recompilation of the Xbox 360 game for modern Windows.
-
-     **Platforms:** Windows 10/11 x64 with a Vulkan-capable GPU
-
-     **Run:** Install or unpack the release, open the launcher and select your disc image. For a source build, use LLVM/Clang, the Windows SDK, CMake, Ninja and Python 3.
-
-     **Required files:** Your own USA or European Xbox 360 disc image. Source builds need the extracted files including default.xex.
-
-     [**Build instructions**](https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md) · [Project source](https://github.com/ElGuslml/TBRBRecomp) · [Download release](https://github.com/ElGuslml/TBRBRecomp/releases/tag/v0.1.1)
-
-     [↑ Back to directory](#game-index)
-
-211. <a name="game-conker-web"></a>**Conker&#x27;s Bad Fur Day · n64hub web fork**
-
-     <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/screenshots/conker-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
-
-     <sub>Current browser ROM launcher; no game file loaded <a href="https://n64hub.com/conker/">Image source</a></sub>
-
-     An independent web fork of the Conker recompilation, combining adult humor with platforming, exploration and varied scenario-based play.
-
-     **Platforms:** Chrome / Edge 113+ with WebGPU; documented Linux or Windows/WSL build path
-
-     **Run:** Run build.sh on Linux, macOS or WSL to recompile, then build host/build-web with Emscripten, naga and CMake; or open the hosted launcher and select your ROM. Use WebGPU-capable Chrome or Edge 113+; reload once if cross-origin isolation is requested on the first visit.
-
-     **Required files:** Your own US N64 ROM (.z64), SHA-1 4cbadd3c4e0729dec46af64ad018050eada4f47a.
-
-     [**Build instructions**](https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page) · [Project source](https://github.com/n64hub/CBFD-Recompiled-web) · [Browser entry · check file requirements](https://n64hub.com/conker/)
-
-     [↑ Back to directory](#game-index)
-
-212. <a name="game-diablo2-rust-wasm"></a>**Diablo II · Rust/WASM prototype**
-
-     <a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="https://raw.githubusercontent.com/shpaw415/diablo2-wasm/master/docs/game-e2e.png" width="760" alt="Upstream prototype screenshot"></a>
-
-     <sub>Upstream prototype screenshot <a href="https://github.com/shpaw415/diablo2-wasm">Image source</a></sub>
-
-     A browser prototype around the Rogue Encampment with movement, combat, loot and three classes: Barbarian, Sorceress and Paladin.
-
-     **Platforms:** Desktop browser; Rust and Python 3 for local builds
-
-     **Run:** Build d2game for WebAssembly and generate bindings with wasm-bindgen. Extract MPQ data from your installation, serve the demo directory locally and open menu.html.
-
-     **Required files:** Your own Diablo II v1.12 installation or installer MPQs; character asset paths may need adjustment for some editions.
-
-     [**Build instructions**](https://github.com/shpaw415/diablo2-wasm/blob/master/README.md) · [Project source](https://github.com/shpaw415/diablo2-wasm)
-
-     [↑ Back to directory](#game-index)
-
-213. <a name="game-need-for-speed-most-wanted-u-zen"></a>**Need for Speed: Most Wanted U · Zen**
-
-     <a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/screenshots/need-for-speed-most-wanted-u-zen.png" width="760" alt="Zen installer screen from the project author"></a>
-
-     <sub>Zen installer screen from the project author <a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/docs/images/installer.png">Image source</a></sub>
-
-     Race through Fairhaven and evade police pursuits in a Mac build of the Wii U edition.
-
-     **Platforms:** Apple Silicon Mac with macOS 13 or later
-
-     **Run:** Set up the command-line tools and Homebrew as documented, then use Zen Installer or the manual build scripts to build the app locally.
-
-     **Required files:** Your own Wii U US base game (WUP-P-ANSE) as a WUA, or an extracted folder with code, content and meta.
-
-     [**Build instructions**](https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand) · [Project source](https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen)
-
-     [↑ Back to directory](#game-index)
-
-214. <a name="game-dark-colony"></a>**Open Dark Colony**
-
-     <a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/screenshots/dark-colony-import.jpg" width="760" alt="File import screen"></a>
-
-     <sub>File import screen <a href="https://edulazaro.github.io/open-dark-colony/">Image source</a></sub>
-
-     A browser-based real-time strategy reimplementation of Dark Colony, reading maps, units and sounds from original game files.
-
-     **Platforms:** Browser (local Node.js server)
-
-     **Run:** Install the required Node.js version and dependencies, run npm run build and npm start, then import your game folder or ZIP.
-
-     **Required files:** Your own Dark Colony installation folder or ZIP, selected on the page.
-
-     [**Build instructions**](https://github.com/edulazaro/open-dark-colony/blob/main/README.md) · [Project source](https://github.com/edulazaro/open-dark-colony) · [Browser entry · check file requirements](https://edulazaro.github.io/open-dark-colony/)
-
-     [↑ Back to directory](#game-index)
-
-215. <a name="game-web-generalsx"></a>**GeneralsX Web · Zero Hour**
-
-     <a href="https://github.com/origami-ltd/wasm-generals"><img src="https://raw.githubusercontent.com/SubmitGame/awesome-decomp-games/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-generals-zero-hour.jpg" width="760" alt="Browser-entry preview supplied by the upstream collection"></a>
-
-     <sub>Browser-entry preview supplied by the upstream collection <a href="https://github.com/SubmitGame/awesome-decomp-games/blob/9dd80506a67217df01af09ac1ca739a95b2f519a/screenshots/browser-command-conquer-generals-zero-hour.jpg">Image source</a></sub>
-
-     A WebGPU port based on EA’s published source and GeneralsX, for base-building RTS battles.
-
-     **Platforms:** Build on macOS; run in WebGPU-capable Chrome / Edge
-
-     **Run:** Follow the README: prepare Emscripten, CMake, Ninja and vcpkg, build the webgpu engine preset and web directory, then start the local server.
-
-     **Required files:** Requires your own Zero Hour installation and .big archives; the hosted edition also needs these files.
-
-     [**Build instructions**](https://github.com/origami-ltd/wasm-generals) · [Project information](https://github.com/origami-ltd/wasm-generals) · [Browser entry · check file requirements](https://generals.wasm.ltd)
-
-     [↑ Back to directory](#game-index)
-
-216. <a name="game-wow-shadowfang-slice"></a>**WoW: Shadowfang Keep · Standalone slice**
-
-     <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="https://raw.githubusercontent.com/wubing733-prog/wow-mobile-ios/main/docs/screenshot.png" width="760" alt="Author-supplied screenshot of the single-scene demo"></a>
-
-     <sub>Author-supplied screenshot of the single-scene demo <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/README.md">Image source</a></sub>
-
-     A Godot single-scene reconstruction of Shadowfang Keep, with movement, attacks and abilities; character models are static meshes.
-
-     **Platforms:** Windows; iOS requires signing
-
-     **Run:** Follow the build guide to expand the compressed terrain, import and run with Godot 4.7.2; iOS requires the documented Xcode export and signing.
-
-     [**Build instructions**](https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md) · [Project information](https://github.com/wubing733-prog/wow-mobile-ios)
-
-     [↑ Back to directory](#game-index)
-
-217. <a name="game-banjo-web"></a>**Banjo-Kazooie · n64hub web fork**
-
-     <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/banjo-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
-
-     <sub>Current browser ROM launcher; no game file loaded <a href="https://n64hub.com/banjo-kazooie/">Image source</a></sub>
-
-     An independent web fork of Banjo Recompiled for exploring worlds, solving puzzles and collecting Jiggies as Banjo and Kazooie.
-
-     **Platforms:** Chrome / Edge 113+ with WebGPU; documented Linux or Windows/WSL build path
-
-     **Run:** Follow BUILDING.md to prepare the ROM and recompilers, apply the N64Recomp-browser patches, then build build-web with Emscripten, naga, CMake and Ninja; or use the hosted ROM launcher. Use WebGPU-capable Chrome or Edge 113+; reload once if cross-origin isolation is requested on the first visit.
-
-     **Required files:** Your own North American v1.0 N64 ROM.
-
-     [**Build instructions**](https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page) · [Project source](https://github.com/n64hub/BanjoRecomp-web) · [Browser entry · check file requirements](https://n64hub.com/banjo-kazooie/)
-
-     [↑ Back to directory](#game-index)
-
-218. <a name="game-zelda-web"></a>**The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork**
-
-     <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/zelda-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
-
-     <sub>Current browser ROM launcher; no game file loaded <a href="https://n64hub.com/majoras-mask/">Image source</a></sub>
-
-     An independent Zelda64Recomp web fork for exploring Clock Town, transforming, solving puzzles and visiting dungeons within a three-day cycle.
-
-     **Platforms:** Chrome / Edge 113+ with WebGPU; documented Linux or Windows/WSL build path
-
-     **Run:** Follow BUILDING.md to prepare the ROM and recompilers, apply the N64Recomp-browser patches, then build build-web with Emscripten, naga, CMake and Ninja; or use the hosted ROM launcher. Use WebGPU-capable Chrome or Edge 113+; reload once if cross-origin isolation is requested on the first visit.
-
-     **Required files:** Your own North American N64 ROM; use the original, non-decompressed image at runtime.
-
-     [**Build instructions**](https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page) · [Project source](https://github.com/n64hub/Zelda64Recomp-web) · [Browser entry · check file requirements](https://n64hub.com/majoras-mask/)
-
-     [↑ Back to directory](#game-index)
-
-219. <a name="game-dk64-web"></a>**Donkey Kong 64 · n64hub web fork**
-
-     <a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/screenshots/dk64-web-entry.jpg" width="760" alt="Current browser ROM launcher; no game file loaded"></a>
-
-     <sub>Current browser ROM launcher; no game file loaded <a href="https://n64hub.com/donkey-kong-64/">Image source</a></sub>
-
-     An independent DK64 Recompiled web fork for switching Kongs, exploring 3D worlds, collecting bananas and completing challenges.
-
-     **Platforms:** Chrome / Edge 113+ with WebGPU; documented Linux or Windows/WSL build path
-
-     **Run:** Follow BUILDING.md to prepare the ROM and recompilers, apply the N64Recomp-browser patches, then build build-web with Emscripten, naga, CMake and Ninja; or use the hosted ROM launcher. Use WebGPU-capable Chrome or Edge 113+; reload once if cross-origin isolation is requested on the first visit.
-
-     **Required files:** Your own US N64 ROM; use the original, non-decompressed image at runtime.
-
-     [**Build instructions**](https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page) · [Project source](https://github.com/n64hub/Donkey-Kong-64-Recompiled-web) · [Browser entry · check file requirements](https://n64hub.com/donkey-kong-64/)
-
-     [↑ Back to directory](#game-index)
-
-220. <a name="game-chessmaster-web"></a>**Chessmaster 9000 · Chessmaster-Web**
-
-     <a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="https://pbs.twimg.com/media/HVS6GTsbcAAzxDm?format=jpg&amp;name=small" width="760" alt="Project preview from the author’s post"></a>
-
-     <sub>Project preview from the author’s post <a href="https://x.com/senguttuvang/status/2113518853649289638">Image source</a></sub>
-
-     Revisit Chessmaster 9000 with a 3D board. The public project supplies reconstruction tools and a browser interface; lessons, audio and engine equivalence remain incomplete.
-
-     **Platforms:** Desktop browser; documented build platform: macOS ARM64
-
-     **Run:** Install Bun, uv, a C compiler, Emscripten, Ghidra/JDK and Assimp, then follow make setup, prepare-media and make dev. The author also links an online edition.
-
-     **Required files:** Your own installed Chessmaster 9000 data, with The King 3.23 matching the README hash.
-
-     [**Build instructions**](https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md) · [Project source](https://github.com/senguttuvang/Chessmaster-Web) · [Browser entry · check file requirements](https://chessmaster9000.com/)
-
-     [↑ Back to directory](#game-index)
-
-221. <a name="game-dicing-knight"></a>**Dicing Knight. · Native recompilation**
-
-     <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="https://raw.githubusercontent.com/aoxzh/dicing-knight-static-recomp/main/docs/screenshots/tower-interior.png" width="760" alt="Tower-interior screenshot from the author’s native Windows build"></a>
-
-     <sub>Tower-interior screenshot from the author’s native Windows build <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md">Image source</a></sub>
-
-     Fight, collect items and climb towers in an early C11 recompilation of the WonderSwan Color dungeon crawler. Titles, maps and tower play are present; the author has not reached the ending.
-
-     **Platforms:** Windows / Linux (X11 or headless); Android build beta has not been verified on a device
-
-     **Run:** No prebuilt package is available. First use Python 3 and recomp.py as documented to generate C from your cartridge image. On Windows, use llvm-mingw, CMake and Ninja with build_windows.ps1, then open wsnative-win.exe and choose the image. Linux uses build_x11.sh or build_linux.sh; Android requires the SDK and a source build.
-
-     **Required files:** Your own Japanese Dicing Knight. .wsc cartridge image; the resulting build contains game-derived code and is for personal use.
-
-     [**Build instructions**](https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md) · [Project source](https://github.com/aoxzh/dicing-knight-static-recomp)
-
-     [↑ Back to directory](#game-index)
-
-222. <a name="game-holiday-island-port"></a>**Holiday Island · Source Port**
-
-     <a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/README.md#building"><img src="assets/screenshots/holiday-island-port.jpg" width="760" alt="Tutorial island screenshot from the port author"></a>
-
-     <sub>Tutorial island screenshot from the port author <a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/docs/screens/game_tutorial.jpg">Image source</a></sub>
-
-     Build roads, hotels and attractions and run a holiday resort. This port rebuilds the 1996 Windows simulation in C++ and SDL3.
-
-     **Platforms:** Windows 10/11 x64
-
-     **Run:** Extract the release and open the installer, select your original game files, then launch it from the Start menu. The upstream build guide uses Visual Studio 2022, CMake, Ninja and SDL3.
-
-     **Required files:** Your own original Windows installation or CD. The installed folder should contain HOLIDAY.EXE, DATA, GRAFIK and TEXTE.
-
-     [**Build instructions**](https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/README.md#building) · [Project source](https://github.com/BockwurstWilly/HolidayIsland-SourcePort) · [Download release](https://github.com/BockwurstWilly/HolidayIsland-SourcePort/releases/tag/v1.2.0)
-
-     [↑ Back to directory](#game-index)
-
-223. <a name="game-max-payne-re"></a>**Max Payne · WebAssembly Recompilation**
-
-     <a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/screenshots/max-payne-re.jpg" width="760" alt="Parking garage screenshot from the project author"></a>
-
-     <sub>Parking garage screenshot from the project author <a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/docs/screens/garage.jpg">Image source</a></sub>
-
-     Use slow motion to fight your way through a noir crime story. This project recompiles the 2001 PC game from x86 to WebAssembly and reimplements its graphics interface in WebGPU.
-
-     **Platforms:** WebGPU-capable desktop and mobile browsers such as recent Chrome or Safari
-
-     **Run:** Follow the upstream guide to build the web version from your game installation with Python and Emscripten, then open it through the documented local server.
-
-     **Required files:** Your own PC copy of Max Payne (2001), v1.05, with its original executables and data.
-
-     [**Build instructions**](https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build) · [Project source](https://github.com/Caliko06/maxpayne-re) · [Author’s technical write-up](https://angelmiranda.dev/updates/max-payne-in-the-browser/)
-
-     [↑ Back to directory](#game-index)
-
-224. <a name="game-skyroads-definitive"></a>**SkyRoads · Definitive**
-
-     <a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/screenshots/skyroads-definitive.png" width="760" alt="Enhanced 3D view of Road 10 from the project author"></a>
-
-     <sub>Enhanced 3D view of Road 10 from the project author <a href="https://github.com/missingno7/skyroads_definitive/blob/v0.1.0/docs/media/enhanced.png">Image source</a></sub>
-
-     Jump a ship across gaps in space tracks. This native port offers the original look or an enhanced 3D view, with replays, racing ghosts and a track editor.
-
-     **Platforms:** Windows x64 (the author used Windows 11) and Linux x86-64 (glibc 2.39+ and OpenGL ES 3)
-
-     **Run:** Extract and start the release for your system, then add the game folder or ZIP. Source builds use CMake, Ninja and SDL3, with MinGW-w64 on Windows or GCC on Linux.
-
-     **Required files:** The original Bluemoon SkyRoads game folder or ZIP, available from the original developer.
-
-     [**Build instructions**](https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source) · [Project source](https://github.com/missingno7/skyroads_definitive) · [Download release](https://github.com/missingno7/skyroads_definitive/releases/tag/v0.1.0) · [Original developer’s game page](http://www.bluemoon.ee/history/skyroads/)
-
-     [↑ Back to directory](#game-index)
-
-225. <a name="game-new-super-mario-bros-2-xbox-360"></a>**New Super Mario Bros. 2 · Xbox 360**
-
-     <a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/screenshots/new-super-mario-bros-2-xbox-360.jpg" width="760" alt="World 1 tower battle captured by the author on Xbox 360 hardware"></a>
-
-     <sub>World 1 tower battle captured by the author on Xbox 360 hardware <a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/screenshots/05-tower-boss.jpg">Image source</a></sub>
-
-     Collect coins in side-scrolling stages with the two 3DS screens shown side by side on a TV.
-
-     **Platforms:** Xbox 360 capable of running homebrew, with a Windows build host
-
-     **Run:** Follow the guide to build with Python, Clockwork, Visual Studio and the Xbox 360 SDK. Copy the result to the console and launch it from Aurora or FSD.
-
-     **Required files:** Your own decrypted European revision 0 cartridge dump (CTR-P-ABEP) as a .3ds. Optional DLC needs your own CIA and console keys.
-
-     [**Build instructions**](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself) · [Project source](https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360)
-
-     [↑ Back to directory](#game-index)
-
-226. <a name="game-dirt3-mac32"></a>**DiRT 3 Complete Edition · Apple Silicon compatibility launcher**
-
-     <a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="assets/screenshots/dirt3-aspen-macos.png" width="760" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window"></a>
-
-     <sub>Captured by the launcher project during an Aspen race on an experimental mac32 build on macOS.</sub>
-
-     Run Feral Interactive’s original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon through mac32 dynamic recompilation.
-
-     **Platforms:** Apple silicon, macOS 15+ with Rosetta
-
-     **Run:** Install the launcher from Releases, then choose your Mac game app and press Play. For the Steam edition, keep Steam running.
-
-     **Required files:** Your own installed 32-bit Mac copy of DiRT 3 Complete Edition. See the supported standalone and Steam builds in the project README.
-
-     [**Download and launch guide**](https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/tag/v0.5.2) · [Build instructions](https://github.com/PipeKnight/dirt3-apple-silicon-launcher#build-from-source)
-
-     [↑ Back to directory](#game-index)
-
-This directory links to projects and browser editions; it hosts no original game executables or assets.
-
-Original editorial text is licensed under [MIT](LICENSE). See [content and attribution](NOTICE.md) for third-party material.
+<p align="center"><img src="assets/cover.jpg" alt="awesome-rebuilt-games" width="100%"></p>
+
+<p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
+
+<p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
+
+<p align="center"><b>248</b> games · <b>13</b> genres</p>
+
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 34 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 13 · <a href="#genre-racing">Racing &amp; driving</a> 36 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+
+<a id="access-icons"></a>
+
+<p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
+
+## Today’s additions (2026-12-18)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/thumbs/superman-64-unfortunately.jpg" alt="Superman 64 · Unfortunately" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Superman 64 · Unfortunately&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>N64 Superman recompiled for Windows and Linux</sup><br>
+<sup><a href="https://github.com/Mcm190/Superman64Unfortunately">Source</a> · <a href="games/superman-64-unfortunately.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/thumbs/the-typing-of-the-dead-todi18n.jpg" alt="The Typing of the Dead · TODi18n" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Typing of the Dead · TODi18n&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Multilingual native port of the typing shooter</sup><br>
+<sup><a href="https://github.com/todi18n/TODi18n">Source</a> · <a href="games/the-typing-of-the-dead-todi18n.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/thumbs/fable-2-steam-deck-darokk.jpg" alt="Fable II · Steam Deck port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fable II · Steam Deck port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 RPG ported to Steam Deck</sup><br>
+<sup><a href="https://github.com/darokk/Fable-2-Recomp">Source</a> · <a href="games/fable-2-steam-deck-darokk.md">Details</a></sup>
+</td>
+</tr>
+</table>
+
+<a id="genre-action-adventure"></a>
+
+## Action & adventure
+
+45 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wasmarcade.com/gta3"><img src="assets/thumbs/web-grand-theft-auto-iii.jpg" alt="Grand Theft Auto III" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wasmarcade.com/gta3"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Auto III&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port based on re3</sup><br>
+<sup><a href="games/web-grand-theft-auto-iii.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://shar-wasm.cjoseph.workers.dev/?skipmovie"><img src="assets/thumbs/web-the-simpsons-hit-run.jpg" alt="The Simpsons: Hit &amp; Run" title="Play in browser" width="100%"></a><br>
+<b><a href="https://shar-wasm.cjoseph.workers.dev/?skipmovie"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Simpsons: Hit &amp; Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebAssembly version for desktop browsers</sup><br>
+<sup><a href="games/web-the-simpsons-hit-run.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://vheissu.github.io/hit-and-run-web/"><img src="assets/thumbs/hit-run-vheissu.jpg" alt="The Simpsons: Hit &amp; Run · Three.js reconstruction" title="Play in browser" width="100%"></a><br>
+<b><a href="https://vheissu.github.io/hit-and-run-web/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Simpsons: Hit &amp; Run · Three.js reconstruction&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Three.js browser rebuild using original map data</sup><br>
+<sup><a href="https://github.com/Vheissu/hit-and-run-web">Source</a> · <a href="games/hit-run-vheissu.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://maxthomas.dev/openjkdf2/"><img src="assets/thumbs/openjkdf2.jpg" alt="Star Wars Jedi Knight: Dark Forces II · OpenJKDF2 demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://maxthomas.dev/openjkdf2/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Star Wars Jedi Knight: Dark Forces II · OpenJKDF2 demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Function-by-function reimplementation, web demo</sup><br>
+<sup><a href="https://github.com/shinyquagsire23/OpenJKDF2">Source</a> · <a href="games/openjkdf2.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lba2remake.net/"><img src="assets/thumbs/lba2remake.jpg" alt="Little Big Adventure 1/2 · Exploration demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lba2remake.net/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Little Big Adventure 1/2 · Exploration demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>TypeScript reimplementation demo, incomplete</sup><br>
+<sup><a href="https://github.com/LBALab/lba2remake">Source</a> · <a href="games/lba2remake.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://joncodeofficial.github.io/gta-vice-city-wasm/"><img src="assets/thumbs/web-grand-theft-auto-vice-city.jpg" alt="Grand Theft Auto: Vice City" title="Play in browser" width="100%"></a><br>
+<b><a href="https://joncodeofficial.github.io/gta-vice-city-wasm/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Auto: Vice City&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port based on reVC</sup><br>
+<sup><a href="https://github.com/joncodeofficial/gta-vice-city-wasm">Source</a> · <a href="games/web-grand-theft-auto-vice-city.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Zelda64Recomp/Zelda64Recomp/blob/dev/BUILDING.md"><img src="assets/thumbs/zelda64recomp-zelda64recomp.jpg" alt="The Legend of Zelda: Majora&#x27;s Mask · Zelda64Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Zelda64Recomp/Zelda64Recomp/blob/dev/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Majora&#x27;s Mask · Zelda64Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Static recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/Zelda64Recomp/Zelda64Recomp">Source</a> · <a href="games/zelda64recomp-zelda64recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/TwilitRealm/dusklight/blob/main/docs/building.md"><img src="assets/thumbs/twilitrealm-dusklight.jpg" alt="The Legend of Zelda: Twilight Princess · Dusklight" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TwilitRealm/dusklight/blob/main/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Twilight Princess · Dusklight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Modern desktop port built on the decompilation</sup><br>
+<sup><a href="https://github.com/TwilitRealm/dusklight">Source</a> · <a href="games/twilitrealm-dusklight.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/HarbourMasters/Shipwright/blob/develop/docs/BUILDING.md"><img src="assets/thumbs/harbourmasters-shipwright.jpg" alt="The Legend of Zelda: Ocarina of Time · Ship of Harkinian" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/HarbourMasters/Shipwright/blob/develop/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Ocarina of Time · Ship of Harkinian&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native desktop port from source reconstruction</sup><br>
+<sup><a href="https://github.com/HarbourMasters/Shipwright">Source</a> · <a href="games/harbourmasters-shipwright.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/snesrev/zelda3/blob/master/BUILDING.md"><img src="assets/thumbs/snesrev-zelda3.jpg" alt="The Legend of Zelda: A Link to the Past · zelda3" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/snesrev/zelda3/blob/master/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: A Link to the Past · zelda3&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C reimplementation for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/snesrev/zelda3">Source</a> · <a href="games/snesrev-zelda3.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Revivedx/SavageWindRecomp/blob/main/README.md"><img src="assets/thumbs/savagewind.jpg" alt="Breath of the Wild · Savage Wind" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Revivedx/SavageWindRecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Breath of the Wild · Savage Wind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Experimental recompilation of the opening areas</sup><br>
+<sup><a href="https://github.com/Revivedx/SavageWindRecomp">Source</a> · <a href="games/savagewind.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/isledecomp/isle-portable/blob/master/README.md"><img src="assets/thumbs/isledecomp-isle-portable.jpg" alt="LEGO Island · isle-portable" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/isledecomp/isle-portable/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LEGO Island · isle-portable&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform port built on the decompilation</sup><br>
+<sup><a href="https://github.com/isledecomp/isle-portable">Source</a> · <a href="games/isledecomp-isle-portable.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/kuraeow/ultratears/blob/main/BUILDING.md"><img src="assets/thumbs/ultratears.jpg" alt="The Legend of Zelda: Tears of the Kingdom · UltraTears" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/kuraeow/ultratears/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Tears of the Kingdom · UltraTears&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native Switch port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/kuraeow/ultratears">Source</a> · <a href="games/ultratears.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SlickAmogus/sh1pc/blob/pc-port/README.md"><img src="assets/thumbs/silent-hill-pc.jpg" alt="Silent Hill · PsyCross port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/SlickAmogus/sh1pc/blob/pc-port/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill · PsyCross port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 decompilation port for Windows and browser</sup><br>
+<sup><a href="https://github.com/SlickAmogus/sh1pc">Source</a> · <a href="games/silent-hill-pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/droogie/bbhost/blob/master/docs/building.md"><img src="assets/thumbs/bbhost.jpg" alt="Bloodborne · bbhost" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/droogie/bbhost/blob/master/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bloodborne · bbhost&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Compatibility layer for the PS4 program on PC</sup><br>
+<sup><a href="https://github.com/droogie/bbhost">Source</a> · <a href="games/bbhost.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/valentderah/totk-pc-recomp/blob/main/README.md"><img src="assets/thumbs/totk-recomp.jpg" alt="The Legend of Zelda: Tears of the Kingdom · TotK Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/valentderah/totk-pc-recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Tears of the Kingdom · TotK Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Early Windows recompilation, may show defects</sup><br>
+<sup><a href="https://github.com/valentderah/totk-pc-recomp">Source</a> · <a href="games/totk-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/snuri00/psp-web-recomp/blob/main/README.md#port-a-game-of-your-own"><img src="assets/thumbs/god-of-war-chains-of-olympus-psp-web.jpg" alt="God of War: Chains of Olympus · PSP Web Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/snuri00/psp-web-recomp/blob/main/README.md#port-a-game-of-your-own"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;God of War: Chains of Olympus · PSP Web Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PSP program compiled to WebAssembly for browsers</sup><br>
+<sup><a href="https://github.com/snuri00/psp-web-recomp">Source</a> · <a href="games/god-of-war-chains-of-olympus-psp-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/gothamor/gta-vcs-recomp/blob/main/README.md"><img src="assets/thumbs/gta-vcs.jpg" alt="Grand Theft Auto: Vice City Stories · PS2 recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/gothamor/gta-vcs-recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Auto: Vice City Stories · PS2 recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/gothamor/gta-vcs-recomp">Source</a> · <a href="games/gta-vcs.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/TGP482/SCDA-XBERecomp/blob/main/README.md"><img src="assets/thumbs/scda-xbe.jpg" alt="Splinter Cell: Double Agent · Xbox recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TGP482/SCDA-XBERecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Splinter Cell: Double Agent · Xbox recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the original Xbox game</sup><br>
+<sup><a href="https://github.com/TGP482/SCDA-XBERecomp">Source</a> · <a href="games/scda-xbe.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OAleex/OpenShao/blob/main/README.md"><img src="assets/thumbs/openshao.jpg" alt="Mortal Kombat: Shaolin Monks · OpenShao" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OAleex/OpenShao/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mortal Kombat: Shaolin Monks · OpenShao&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/OAleex/OpenShao">Source</a> · <a href="games/openshao.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/reG2-project/reG2/blob/v0.9.1/port/README.md"><img src="assets/thumbs/grand-theft-auto-2-reg2.jpg" alt="Grand Theft Auto 2 · reG2" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/reG2-project/reG2/blob/v0.9.1/port/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Auto 2 · reG2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Port for browser, desktop and Android</sup><br>
+<sup><a href="https://github.com/reG2-project/reG2">Source</a> · <a href="games/grand-theft-auto-2-reg2.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/HayatoG/gr2_pc/blob/main/README.md"><img src="assets/thumbs/gravity-rush2-pc.jpg" alt="Gravity Rush 2 · native PC port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/HayatoG/gr2_pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gravity Rush 2 · native PC port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Early native PS4 port, tested on Linux</sup><br>
+<sup><a href="https://github.com/HayatoG/gr2_pc">Source</a> · <a href="games/gravity-rush2-pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="assets/thumbs/witch-time.jpg" alt="Bayonetta 3 · Witch Time" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bayonetta 3 · Witch Time&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/Zexyen/Witch-Time">Source</a> · <a href="games/witch-time.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Vnnc1/gow-native-pc/blob/main/README.md"><img src="assets/thumbs/gow-native-pc.jpg" alt="God of War · Native PC" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Vnnc1/gow-native-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;God of War · Native PC&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the PS2 game</sup><br>
+<sup><a href="https://github.com/Vnnc1/gow-native-pc">Source</a> · <a href="games/gow-native-pc.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md"><img src="assets/thumbs/weeping-empire.jpg" alt="The Legend of Zelda: Tears of the Kingdom · Weeping of the Empire" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/daniel-madrid-07/weeping-of-the-empire/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Tears of the Kingdom · Weeping of the Empire&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of Switch version 1.0.0</sup><br>
+<sup><a href="https://github.com/daniel-madrid-07/weeping-of-the-empire">Source</a> · <a href="games/weeping-empire.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building"><img src="assets/thumbs/phantom-hourglass-recomp.jpg" alt="The Legend of Zelda: Phantom Hourglass · Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Phantom Hourglass · Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Nintendo DS recompilation for PC and Android</sup><br>
+<sup><a href="https://github.com/dguillot-gh/phantom-hourglass-recomp">Source</a> · <a href="games/phantom-hourglass-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md"><img src="assets/thumbs/magic-carpet2-hd.jpg" alt="Magic Carpet 2 · Magic Carpet 2 HD" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/thobbsinteractive/magic-carpet-2-hd/blob/development/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Magic Carpet 2 · Magic Carpet 2 HD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native high-res port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/thobbsinteractive/magic-carpet-2-hd">Source</a> · <a href="games/magic-carpet2-hd.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/gminustwo/primerecomp/blob/main/README.md"><img src="assets/thumbs/prime-remastered.jpg" alt="Metroid Prime Remastered · PrimeRecomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/gminustwo/primerecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Metroid Prime Remastered · PrimeRecomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC recompilation of the Switch remaster</sup><br>
+<sup><a href="https://github.com/gminustwo/primerecomp">Source</a> · <a href="games/prime-remastered.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/README.md#building-from-source"><img src="assets/thumbs/medievil-dans-revival.jpg" alt="MediEvil · Dan’s Revival" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BevelTipDrip/medievil-dans-revival/blob/4b1a9580c9cbff3535df90abb4b1a93872e108d9/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MediEvil · Dan’s Revival&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS4 remake code running natively on PC</sup><br>
+<sup><a href="https://github.com/BevelTipDrip/medievil-dans-revival">Source</a> · <a href="games/medievil-dans-revival.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md"><img src="assets/thumbs/code-veronica-ps3-recomp.jpg" alt="Resident Evil Code: Veronica X · PS3 recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/blob/code-veronica/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Resident Evil Code: Veronica X · PS3 recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the PS3 HD edition</sup><br>
+<sup><a href="https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC">Source</a> · <a href="games/code-veronica-ps3-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/hk21x/007eon-recomp/blob/main/README.md#building-from-source-developers"><img src="assets/thumbs/007-eon.jpg" alt="007: Everything or Nothing · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/hk21x/007eon-recomp/blob/main/README.md#building-from-source-developers"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;007: Everything or Nothing · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the original Xbox game</sup><br>
+<sup><a href="https://github.com/hk21x/007eon-recomp">Source</a> · <a href="games/007-eon.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Ramasanjaya22/SkywardRecomp/blob/v0.8.8/docs/BUILD-windows.md"><img src="assets/thumbs/skyward-sword-hd-recomp.jpg" alt="The Legend of Zelda: Skyward Sword HD · SkywardRecomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Ramasanjaya22/SkywardRecomp/blob/v0.8.8/docs/BUILD-windows.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Skyward Sword HD · SkywardRecomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native Switch recompilation for Windows</sup><br>
+<sup><a href="https://github.com/Ramasanjaya22/SkywardRecomp">Source</a> · <a href="games/skyward-sword-hd-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/cheviman/tmnt-port/blob/main/README.md#building-it"><img src="assets/thumbs/tmnt-port.jpg" alt="Teenage Mutant Ninja Turtles (1989) · Native Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/cheviman/tmnt-port/blob/main/README.md#building-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Teenage Mutant Ninja Turtles (1989) · Native Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native port for desktop, Switch and Android</sup><br>
+<sup><a href="https://github.com/cheviman/tmnt-port">Source</a> · <a href="games/tmnt-port.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/majbal87/silent-hill-rust-remaster/blob/v1.4/README.md#building"><img src="assets/thumbs/silent-hill-rust-remaster.jpg" alt="Silent Hill · Rust Remaster" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/majbal87/silent-hill-rust-remaster/blob/v1.4/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill · Rust Remaster&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust port for Apple Silicon Macs</sup><br>
+<sup><a href="https://github.com/majbal87/silent-hill-rust-remaster">Source</a> · <a href="games/silent-hill-rust-remaster.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md"><img src="assets/thumbs/xmen2-pc.jpg" alt="X-Men 2: Clone Wars · XMen2 PC" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/crabsmack/xmen2-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;X-Men 2: Clone Wars · XMen2 PC&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native Genesis port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/crabsmack/xmen2-pc">Source</a> · <a href="games/xmen2-pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain"><img src="assets/thumbs/condemned2-bloodier.jpg" alt="Condemned 2: Bloodshot · Bloodier Edition" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Condemned 2: Bloodshot · Bloodier Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC recompilation of the Xbox 360 game</sup><br>
+<sup><a href="https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition">Source</a> · <a href="games/condemned2-bloodier.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="assets/thumbs/dreams-recomp.jpg" alt="Dreams to Reality · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/jlagedo/dreams-to-reality-re/blob/main/recomp/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dreams to Reality · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Recompilation of the 1997 Windows game</sup><br>
+<sup><a href="https://github.com/jlagedo/dreams-to-reality-re">Source</a> · <a href="games/dreams-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building"><img src="assets/thumbs/silent-hill-4-xbox-recomp.jpg" alt="Silent Hill 4: The Room · Xbox Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp/blob/v0.2.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill 4: The Room · Xbox Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Original Xbox recompilation for modern Windows</sup><br>
+<sup><a href="https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp">Source</a> · <a href="games/silent-hill-4-xbox-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/thumbs/superman-64-unfortunately.jpg" alt="Superman 64 · Unfortunately" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Superman 64 · Unfortunately&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>N64 Superman recompiled for Windows and Linux</sup><br>
+<sup><a href="https://github.com/Mcm190/Superman64Unfortunately">Source</a> · <a href="games/superman-64-unfortunately.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="assets/thumbs/alice-web.jpg" alt="American McGee’s Alice · Alice Web" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;American McGee’s Alice · Alice Web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser build of a Rust engine reimplementation</sup><br>
+<sup><a href="https://github.com/yselimarslan98-dot/alice-web">Source</a> · <a href="games/alice-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/retrogameworld/PoPClassic-Recomp/blob/main/README.md#install"><img src="assets/thumbs/prince-of-persia-classic-recomp.jpg" alt="Prince of Persia Classic · PoPClassic-Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/retrogameworld/PoPClassic-Recomp/blob/main/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prince of Persia Classic · PoPClassic-Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>XBLA Prince of Persia recompiled for Windows</sup><br>
+<sup><a href="https://github.com/retrogameworld/PoPClassic-Recomp">Source</a> · <a href="games/prince-of-persia-classic-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/zelda-web.jpg" alt="The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser fork of the static recompilation</sup><br>
+<sup><a href="https://github.com/n64hub/Zelda64Recomp-web">Source</a> · <a href="games/zelda-web.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/thumbs/day-of-the-viper-3d.jpg" alt="Day of the Viper 3D" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Day of the Viper 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS maze rebuilt for Windows and Android</sup><br>
+<sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">Source</a> · <a href="games/day-of-the-viper-3d.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="The Punisher · Mega Drive to Xbox 360" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Punisher · Mega Drive to Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Mega Drive brawler ported to Xbox 360</sup><br>
+<sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">Source</a> · <a href="games/the-punisher-mega-drive-x360.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/thumbs/the-bouncer-recompiled.jpg" alt="The Bouncer · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Bouncer · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 brawler recompiled for Windows</sup><br>
+<sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">Source</a> · <a href="games/the-bouncer-recompiled.md">Details</a></sup>
+</td>
+</tr>
+</table>
+
+<a id="genre-platformer"></a>
+
+## Platformers
+
+23 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://marbleblastgold.randomityguy.me"><img src="assets/thumbs/marbleblast-gold.jpg" alt="Marble Blast Gold · MBHaxe" title="Play in browser" width="100%"></a><br>
+<b><a href="https://marbleblastgold.randomityguy.me"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Marble Blast Gold · MBHaxe&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Haxe remake for desktop and mobile browsers</sup><br>
+<sup><a href="https://github.com/RandomityGuy/MBHaxe">Source</a> · <a href="games/marbleblast-gold.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://galeforcegames.itch.io/aerofoil"><img src="assets/thumbs/aerofoil.jpg" alt="Aerofoil · Glider PRO" title="Play in browser" width="100%"></a><br>
+<b><a href="https://galeforcegames.itch.io/aerofoil"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aerofoil · Glider PRO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port of the author-released source</sup><br>
+<sup><a href="https://github.com/elasota/Aerofoil">Source</a> · <a href="games/aerofoil.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html"><img src="assets/thumbs/little-runner.jpg" alt="Little Runner — Speed Lab" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zhxunzh84.github.io/rea-dino-reverse-engineering/dino-demo.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Little Runner — Speed Lab&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Simplified browser demo of the speed rule</sup><br>
+<sup><a href="https://github.com/zhxunzh84/rea-dino-reverse-engineering">Source</a> · <a href="games/little-runner.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenCrystalCaves/OpenCrystalCaves/releases/latest"><img src="assets/thumbs/open-crystal-caves.jpg" alt="Crystal Caves · OpenCrystalCaves Episode 1" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/OpenCrystalCaves/OpenCrystalCaves/releases/latest"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crystal Caves · OpenCrystalCaves Episode 1&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine reimplementation, Episode 1 only</sup><br>
+<sup><a href="https://github.com/OpenCrystalCaves/OpenCrystalCaves">Source</a> · <a href="games/open-crystal-caves.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/BUILDING.md"><img src="assets/thumbs/hedge-dev-unleashedrecomp.jpg" alt="Sonic Unleashed · Unleashed Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sonic Unleashed · Unleashed Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/hedge-dev/UnleashedRecomp">Source</a> · <a href="games/hedge-dev-unleashedrecomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BanjoRecomp/BanjoRecomp/blob/main/BUILDING.md"><img src="assets/thumbs/banjorecomp-banjorecomp.jpg" alt="Banjo-Kazooie · Banjo Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BanjoRecomp/BanjoRecomp/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Banjo-Kazooie · Banjo Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Static recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/BanjoRecomp/BanjoRecomp">Source</a> · <a href="games/banjorecomp-banjorecomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/coop-deluxe/sm64coopdx/blob/main/Makefile"><img src="assets/thumbs/coop-deluxe-sm64coopdx.jpg" alt="Super Mario 64 · sm64coopdx" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/coop-deluxe/sm64coopdx/blob/main/Makefile"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario 64 · sm64coopdx&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Multiplayer port with Lua mods for desktop</sup><br>
+<sup><a href="https://github.com/coop-deluxe/sm64coopdx">Source</a> · <a href="games/coop-deluxe-sm64coopdx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/blob/main/README.md#building-from-source"><img src="assets/thumbs/super-mario-odyssey-pc-recomp.jpg" alt="Super Mario Odyssey · PC Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario Odyssey · PC Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch Odyssey recompiled for PC</sup><br>
+<sup><a href="https://github.com/Simon3Sarkis/super-odyssey-pc-recomp">Source</a> · <a href="games/super-mario-odyssey-pc-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RSDKModding/Sonic-Mania-Decompilation/blob/master/README.md"><img src="assets/thumbs/rsdkmodding-sonic-mania-decompilation.jpg" alt="Sonic Mania Decompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/RSDKModding/Sonic-Mania-Decompilation/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sonic Mania Decompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation for Windows and Linux with mods</sup><br>
+<sup><a href="https://github.com/RSDKModding/Sonic-Mania-Decompilation">Source</a> · <a href="games/rsdkmodding-sonic-mania-decompilation.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/vfjoo888/SuperWonders/blob/v1.1.1/docs/LINUX.md"><img src="assets/thumbs/super-mario-bros-wonder-superwonders.jpg" alt="Super Mario Bros. Wonder · SuperWonders" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/vfjoo888/SuperWonders/blob/v1.1.1/docs/LINUX.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario Bros. Wonder · SuperWonders&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/vfjoo888/SuperWonders">Source</a> · <a href="games/super-mario-bros-wonder-superwonders.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/yozander2009-stack/Metroid-Dread-Recomp/blob/main/README.md"><img src="assets/thumbs/metroid-dread-recomp.jpg" alt="Metroid Dread · PC recompilation preview" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/yozander2009-stack/Metroid-Dread-Recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Metroid Dread · PC recompilation preview&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Early recompilation preview for Windows</sup><br>
+<sup><a href="https://github.com/yozander2009-stack/Metroid-Dread-Recomp">Source</a> · <a href="games/metroid-dread-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/cheviman/segasonic-port/blob/main/README.md"><img src="assets/thumbs/segasonic-native.jpg" alt="SegaSonic The Hedgehog · native port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/cheviman/segasonic-port/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SegaSonic The Hedgehog · native port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native port for desktop, Android and Switch</sup><br>
+<sup><a href="https://github.com/cheviman/segasonic-port">Source</a> · <a href="games/segasonic-native.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/MoonCellar-Team/Glassline/blob/main/README.md"><img src="assets/thumbs/glassline.jpg" alt="Mirror’s Edge for iPad · Glassline" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/MoonCellar-Team/Glassline/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mirror’s Edge for iPad · Glassline&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Desktop and Android port of the iPad game</sup><br>
+<sup><a href="https://github.com/MoonCellar-Team/Glassline">Source</a> · <a href="games/glassline.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/thebardockgames/Precursor/blob/master/README.md"><img src="assets/thumbs/precursor.jpg" alt="Jak and Daxter trilogy · Precursor" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/thebardockgames/Precursor/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jak and Daxter trilogy · Precursor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Experimental OpenGOAL-based port for Android</sup><br>
+<sup><a href="https://github.com/thebardockgames/Precursor">Source</a> · <a href="games/precursor.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/thumbs/super-mario-64-ds-tangos-port.jpg" alt="Super Mario 64 DS · tangos port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/tangosdev/sm64ds-pc-port/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario 64 DS · tangos port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DS decompilation ported to Windows</sup><br>
+<sup><a href="https://github.com/tangosdev/sm64ds-pc-port">Source</a> · <a href="games/super-mario-64-ds-tangos-port.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/thumbs/crash-bandicoot-2-online.jpg" alt="Crash Bandicoot 2 · CB2-Online" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/ignzio/CB2-Online/blob/v0.8.6/docs/DEVELOPMENT.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bandicoot 2 · CB2-Online&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine remake for Windows with online rooms</sup><br>
+<sup><a href="https://github.com/ignzio/CB2-Online">Source</a> · <a href="games/crash-bandicoot-2-online.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/thumbs/conker-web.jpg" alt="Conker&#x27;s Bad Fur Day · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Conker&#x27;s Bad Fur Day · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser fork of the static recompilation</sup><br>
+<sup><a href="https://github.com/n64hub/CBFD-Recompiled-web">Source</a> · <a href="games/conker-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/thumbs/opengoal.jpg" alt="Jak and Daxter · OpenGOAL" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jak and Daxter · OpenGOAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompiled and recompiled for Windows and Linux</sup><br>
+<sup><a href="https://github.com/open-goal/jak-project">Source</a> · <a href="games/opengoal.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml"><img src="assets/thumbs/doukutsu-rs.jpg" alt="Cave Story · doukutsu-rs" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cave Story · doukutsu-rs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform Rust reimplementation</sup><br>
+<sup><a href="https://github.com/doukutsu-rs/doukutsu-rs">Source</a> · <a href="games/doukutsu-rs.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="assets/thumbs/vvvvvv.jpg" alt="VVVVVV · Source release" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TerryCavanagh/VVVVVV/blob/master/desktop_version/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VVVVVV · Source release&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Author-released source, cross-platform</sup><br>
+<sup><a href="https://github.com/TerryCavanagh/VVVVVV">Source</a> · <a href="games/vvvvvv.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/banjo-web.jpg" alt="Banjo-Kazooie · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Banjo-Kazooie · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser fork of the static recompilation</sup><br>
+<sup><a href="https://github.com/n64hub/BanjoRecomp-web">Source</a> · <a href="games/banjo-web.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/dk64-web.jpg" alt="Donkey Kong 64 · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Donkey Kong 64 · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser fork of the static recompilation</sup><br>
+<sup><a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web">Source</a> · <a href="games/dk64-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/thumbs/new-super-mario-bros-2-xbox-360.jpg" alt="New Super Mario Bros. 2 · Xbox 360" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360/blob/bd53f9b517360633215013937eead13784035176/README.md#building-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;New Super Mario Bros. 2 · Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>3DS recompilation for homebrew Xbox 360</sup><br>
+<sup><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360">Source</a> · <a href="games/new-super-mario-bros-2-xbox-360.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-shooter"></a>
+
+## Shooters & bullet hell
+
+49 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tboi.online"><img src="assets/thumbs/browsing-isaac.jpg" alt="The Binding of Isaac: Repentance+ · The Browsing of Isaac" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tboi.online"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Binding of Isaac: Repentance+ · The Browsing of Isaac&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows game statically recompiled to WASM</sup><br>
+<sup><a href="https://github.com/chiikabu/the-browsing-of-isaac">Source</a> · <a href="games/browsing-isaac.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://battle-city.berrry.app"><img src="assets/thumbs/battlecity.jpg" alt="Battle City" title="Play in browser" width="100%"></a><br>
+<b><a href="https://battle-city.berrry.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Battle City&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser rebuild from Famicom reverse engineering</sup><br>
+<sup><a href="https://github.com/vgrichina/battlecity">Source</a> · <a href="games/battlecity.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://csjs.live"><img src="assets/thumbs/web-counter-strike-1-6.jpg" alt="Counter-Strike 1.6" title="Play in browser" width="100%"></a><br>
+<b><a href="https://csjs.live"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Counter-Strike 1.6&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xash3D-based browser port with online servers</sup><br>
+<sup><a href="games/web-counter-strike-1-6.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://silentspacemarine.com/"><img src="assets/thumbs/web-doom-multiplayer-silent-space-marine.jpg" alt="Doom Multiplayer (Silent Space Marine)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://silentspacemarine.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Doom Multiplayer (Silent Space Marine)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebAssembly port with solo and online play</sup><br>
+<sup><a href="games/web-doom-multiplayer-silent-space-marine.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://zombies.concentric.live/"><img src="assets/thumbs/web-nacht-der-untoten.jpg" alt="Nacht der Untoten" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zombies.concentric.live/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nacht der Untoten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Unofficial browser zombie-survival project</sup><br>
+<sup><a href="games/web-nacht-der-untoten.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://q2.pieter.com"><img src="assets/thumbs/web-quake-ii.jpg" alt="Quake II (q2.pieter.com)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://q2.pieter.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quake II (q2.pieter.com)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Unofficial FTE-based browser multiplayer edition</sup><br>
+<sup><a href="games/web-quake-ii.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://q1.pieter.com"><img src="assets/thumbs/web-quakeworld.jpg" alt="QuakeWorld (q1.pieter.com)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://q1.pieter.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;QuakeWorld (q1.pieter.com)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>FTE-based browser port for online multiplayer</sup><br>
+<sup><a href="games/web-quakeworld.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rtcw.pieter.com"><img src="assets/thumbs/web-return-to-castle-wolfenstein.jpg" alt="Return to Castle Wolfenstein (rtcw.pieter.com)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rtcw.pieter.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Return to Castle Wolfenstein (rtcw.pieter.com)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Multiplayer browser port built on iortcw</sup><br>
+<sup><a href="games/web-return-to-castle-wolfenstein.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://smz.fun/"><img src="assets/thumbs/web-super-mario-zombies.jpg" alt="Super Mario Zombies" title="Play in browser" width="100%"></a><br>
+<b><a href="https://smz.fun/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Mario Zombies&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Fan browser project with Black Ops-style zombies</sup><br>
+<sup><a href="games/web-super-mario-zombies.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ut.pieter.com"><img src="assets/thumbs/web-urban-terror-listed-as-unreal-tournament.jpg" alt="Urban Terror (ut.pieter.com)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ut.pieter.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Urban Terror (ut.pieter.com)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebAssembly port of ioUrbanTerror</sup><br>
+<sup><a href="games/web-urban-terror-listed-as-unreal-tournament.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://froydinger.github.io/claude-of-duty/"><img src="assets/thumbs/web-claude-of-duty-vibe-slops-ii-froydinger-mirror.jpg" alt="Claude of Duty: Vibe Slops II (froydinger mirror)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://froydinger.github.io/claude-of-duty/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Claude of Duty: Vibe Slops II (froydinger mirror)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Three.js rebuild of a single Black Ops II map</sup><br>
+<sup><a href="https://github.com/Froydinger/claude-of-duty">Source</a> · <a href="games/web-claude-of-duty-vibe-slops-ii-froydinger-mirror.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><img src="assets/thumbs/web-kino-der-toten-goofyahhbro69420-mirror.jpg" alt="Kino der Toten (GoofyAhhBro69420 mirror)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://goofyahhbro69420.github.io/COD-ZOMBIES/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kino der Toten (GoofyAhhBro69420 mirror)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Solo zombie-survival rebuild via browser mirror</sup><br>
+<sup><a href="https://github.com/GoofyAhhBro69420/COD-ZOMBIES">Source</a> · <a href="games/web-kino-der-toten-goofyahhbro69420-mirror.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kripken.github.io/BananaBread/cube2/bb.html"><img src="assets/thumbs/bananabread.jpg" alt="Cube 2 · BananaBread" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kripken.github.io/BananaBread/cube2/bb.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cube 2 · BananaBread&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Sauerbraten-based browser demo with bot matches</sup><br>
+<sup><a href="https://github.com/kripken/BananaBread">Source</a> · <a href="games/bananabread.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://vel.gg/bsz"><img src="assets/thumbs/web-black-ops-zombies-vel.jpg" alt="Black Ops Zombies · Vel.gg" title="Play in browser" width="100%"></a><br>
+<b><a href="https://vel.gg/bsz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Black Ops Zombies · Vel.gg&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser version with solo and multiplayer modes</sup><br>
+<sup><a href="games/web-black-ops-zombies-vel.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://x8bitrain.github.io/webXash/"><img src="assets/thumbs/web-half-life-and-counter-strike-1-6-webxash.jpg" alt="Half-Life and Counter-Strike 1.6 (WebXash)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://x8bitrain.github.io/webXash/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Half-Life and Counter-Strike 1.6 (WebXash)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xash3D in the browser, with Half-Life demos</sup><br>
+<sup><a href="https://github.com/x8BitRain/webXash">Source</a> · <a href="games/web-half-life-and-counter-strike-1-6-webxash.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.netquake.io/"><img src="assets/thumbs/web-netquake-io.jpg" alt="NetQuake.io" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.netquake.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;NetQuake.io&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser version with a free first episode</sup><br>
+<sup><a href="games/web-netquake-io.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://q3js.com/"><img src="assets/thumbs/web-quake-iii-arena.jpg" alt="Quake III Arena (q3js)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://q3js.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quake III Arena (q3js)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>ioquake3 browser port with official demo data</sup><br>
+<sup><a href="games/web-quake-iii-arena.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://dwasm.m-h.org.uk/"><img src="assets/thumbs/dwasm.jpg" alt="Doom · Dwasm" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dwasm.m-h.org.uk/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Doom · Dwasm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PrBoom+ browser port with shareware and Freedoom</sup><br>
+<sup><a href="https://github.com/GMH-Code/Dwasm">Source</a> · <a href="games/dwasm.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://qwasm.m-h.org.uk/"><img src="assets/thumbs/qwasm.jpg" alt="Quake · Qwasm" title="Play in browser" width="100%"></a><br>
+<b><a href="https://qwasm.m-h.org.uk/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quake · Qwasm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port with episode-one shareware</sup><br>
+<sup><a href="https://github.com/GMH-Code/Qwasm">Source</a> · <a href="games/qwasm.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://qwasm2.m-h.org.uk/"><img src="assets/thumbs/qwasm2.jpg" alt="Quake II · Qwasm2" title="Play in browser" width="100%"></a><br>
+<b><a href="https://qwasm2.m-h.org.uk/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quake II · Qwasm2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Yamagi browser port, demo of first three levels</sup><br>
+<sup><a href="https://github.com/GMH-Code/Qwasm2">Source</a> · <a href="games/qwasm2.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wwasm.m-h.org.uk/"><img src="assets/thumbs/wwasm.jpg" alt="Return to Castle Wolfenstein · Wwasm" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wwasm.m-h.org.uk/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Return to Castle Wolfenstein · Wwasm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port of iortcw, single-player demo</sup><br>
+<sup><a href="https://github.com/GMH-Code/Wwasm">Source</a> · <a href="games/wwasm.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bf1942.pieter.com/"><img src="assets/thumbs/bf1942-web.jpg" alt="Battlefield 1942 · Browser demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bf1942.pieter.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Battlefield 1942 · Browser demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port of the 2002 demo with multiplayer</sup><br>
+<sup><a href="games/bf1942-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/cfoust/sour/blob/main/README.md#installation"><img src="assets/thumbs/sour.jpg" alt="Cube 2: Sauerbraten · Sour" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/cfoust/sour/blob/main/README.md#installation"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cube 2: Sauerbraten · Sour&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Web client and server port for LAN play</sup><br>
+<sup><a href="https://github.com/cfoust/sour">Source</a> · <a href="games/sour.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/HarbourMasters/Starship/blob/main/docs/BUILDING.md"><img src="assets/thumbs/harbourmasters-starship.jpg" alt="Star Fox 64 · Starship" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/HarbourMasters/Starship/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Star Fox 64 · Starship&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Modern source port for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/HarbourMasters/Starship">Source</a> · <a href="games/harbourmasters-starship.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/gabrielcuvillier/d3wasm/blob/master/BUILD.md"><img src="assets/thumbs/d3wasm.jpg" alt="Doom 3 · D3Wasm" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/gabrielcuvillier/d3wasm/blob/master/BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Doom 3 · D3Wasm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WASM port of the released source, with web demo</sup><br>
+<sup><a href="https://github.com/gabrielcuvillier/d3wasm">Source</a> · <a href="games/d3wasm.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/murkantor/Project-Midas/blob/main/readme.md"><img src="assets/thumbs/project-midas.jpg" alt="GoldenEye 007 · Project Midas" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/murkantor/Project-Midas/blob/main/readme.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GoldenEye 007 · Project Midas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/murkantor/Project-Midas">Source</a> · <a href="games/project-midas.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/jkdansereau/goldeneye-pc-port/blob/main/docs/building.md"><img src="assets/thumbs/goldeneye-jkdansereau.jpg" alt="GoldenEye 007 · jkdansereau port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/jkdansereau/goldeneye-pc-port/blob/main/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GoldenEye 007 · jkdansereau port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/jkdansereau/goldeneye-pc-port">Source</a> · <a href="games/goldeneye-jkdansereau.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/thumbs/halo-3-summers-port.jpg" alt="Halo 3 · Native Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo 3 · Native Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based native port, PC and Android</sup><br>
+<sup><a href="https://github.com/summers-aaron/halo-3">Source</a> · <a href="games/halo-3-summers-port.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Angle-Brackets/UprisingRecompiled/blob/main/README.md#technical-architecture--building-from-source"><img src="assets/thumbs/kid-icarus-uprising-recompiled.jpg" alt="Kid Icarus: Uprising · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Angle-Brackets/UprisingRecompiled/blob/main/README.md#technical-architecture--building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kid Icarus: Uprising · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>3DS action shooter recompiled for modern systems</sup><br>
+<sup><a href="https://github.com/Angle-Brackets/UprisingRecompiled">Source</a> · <a href="games/kid-icarus-uprising-recompiled.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="assets/thumbs/gow2-santi.jpg" alt="Gears of War 2 · gow2-recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gears of War 2 · gow2-recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 recompilation for Windows</sup><br>
+<sup><a href="https://github.com/santiquiroz/gears-of-war-2-pc-port">Source</a> · <a href="games/gow2-santi.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="assets/thumbs/th08.jpg" alt="Touhou 8: Imperishable Night" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/N0zoM1z0/th08/blob/main/docs/BUILD_MATCHING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Touhou 8: Imperishable Night&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Source reconstruction for Windows and Linux</sup><br>
+<sup><a href="https://github.com/N0zoM1z0/th08">Source</a> · <a href="games/th08.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="assets/thumbs/007-frwl-xbe.jpg" alt="007: From Russia with Love · Xbox recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TGP482/007FRWL-XBERecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;007: From Russia with Love · Xbox recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the original Xbox game</sup><br>
+<sup><a href="https://github.com/TGP482/007FRWL-XBERecomp">Source</a> · <a href="games/007-frwl-xbe.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="assets/thumbs/timesplitters-fp.jpg" alt="TimeSplitters: Future Perfect · Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TimeSplitters: Future Perfect · Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Original Xbox port for Windows and Mac</sup><br>
+<sup><a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc">Source</a> · <a href="games/timesplitters-fp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="assets/thumbs/chupathingy.jpg" alt="Halo: Combat Evolved · Chupathingy" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo: Combat Evolved · Chupathingy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based port for desktop and Android</sup><br>
+<sup><a href="https://github.com/ChupathingyCE/chupathingyce">Source</a> · <a href="games/chupathingy.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/thumbs/pyrrhus.jpg" alt="Killzone 2 · Project Pyrrhus" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/undecuple/project-pyrrhus/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Killzone 2 · Project Pyrrhus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Early PS3 recompilation, first level playable</sup><br>
+<sup><a href="https://github.com/undecuple/project-pyrrhus">Source</a> · <a href="games/pyrrhus.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/thumbs/openmerc.jpg" alt="Soldier of Fortune · openMERC" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Soldier of Fortune · openMERC&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Yamagi Quake II-based rebuild, still incomplete</sup><br>
+<sup><a href="https://github.com/sidreshot/openMERC">Source</a> · <a href="games/openmerc.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="assets/thumbs/killzone3-helghast.jpg" alt="Killzone 3 · Project Helghast early port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/undecuple/project-helghast/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Killzone 3 · Project Helghast early port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Partial PS3 recompilation, mostly first level</sup><br>
+<sup><a href="https://github.com/undecuple/project-helghast">Source</a> · <a href="games/killzone3-helghast.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/thumbs/crusader-no-regret-reimplementation.jpg" alt="Crusader: No Regret" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crusader: No Regret&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reimplementation with optional 3D lighting</sup><br>
+<sup><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp">Source</a> · <a href="games/crusader-no-regret-reimplementation.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/cheviman/sunset-port/blob/v1.0.3/README.md#building-it"><img src="assets/thumbs/sunset-riders-native.jpg" alt="Sunset Riders · Native port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/cheviman/sunset-port/blob/v1.0.3/README.md#building-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunset Riders · Native port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native port for desktop, Switch, Android and iOS</sup><br>
+<sup><a href="https://github.com/cheviman/sunset-port">Source</a> · <a href="games/sunset-riders-native.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/thumbs/th095.jpg" alt="Touhou 9.5: Shoot the Bullet" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Touhou 9.5: Shoot the Bullet&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reconstruction of the original Windows program</sup><br>
+<sup><a href="https://github.com/N0zoM1z0/th095">Source</a> · <a href="games/th095.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/thumbs/timesplitters2-native.jpg" alt="TimeSplitters 2 · Native PC Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TimeSplitters 2 · Native PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 recompilation for Linux and Steam Deck</sup><br>
+<sup><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp">Source</a> · <a href="games/timesplitters2-native.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/thumbs/doom-eternal-recomp.jpg" alt="DOOM Eternal · Apple Silicon Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DOOM Eternal · Apple Silicon Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Apple Silicon recompilation with Metal rendering</sup><br>
+<sup><a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp">Source</a> · <a href="games/doom-eternal-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/thumbs/igi-re.jpg" alt="Project I.G.I. · IGI-RE" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project I.G.I. · IGI-RE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Compilable C reconstruction for Windows</sup><br>
+<sup><a href="https://github.com/slickdaddyy/IGI-RE">Source</a> · <a href="games/igi-re.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/thumbs/house-of-the-dead-local-web-recomp.jpg" alt="The House of the Dead · Local web build" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The House of the Dead · Local web build&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser recompilation of the Windows version</sup><br>
+<sup><a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web">Source</a> · <a href="games/house-of-the-dead-local-web-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/thumbs/virtua-cop-2-web.jpg" alt="Virtua Cop 2 · Web and Linux Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Virtua Cop 2 · Web and Linux Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C decompilation for the browser and Linux</sup><br>
+<sup><a href="https://github.com/awkto/virtua-cop-2-decomp">Source</a> · <a href="games/virtua-cop-2-web.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/thumbs/riddick-escape-from-butcher-bay-recompiled.jpg" alt="The Chronicles of Riddick: Escape from Butcher Bay · XBE Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Chronicles of Riddick: Escape from Butcher Bay · XBE Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Original Xbox recompilation for modern Windows</sup><br>
+<sup><a href="https://github.com/jeremybris/Riddick-Recompiled">Source</a> · <a href="games/riddick-escape-from-butcher-bay-recompiled.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/thumbs/the-typing-of-the-dead-todi18n.jpg" alt="The Typing of the Dead · TODi18n" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Typing of the Dead · TODi18n&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Multilingual native port of the typing shooter</sup><br>
+<sup><a href="https://github.com/todi18n/TODi18n">Source</a> · <a href="games/the-typing-of-the-dead-todi18n.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="assets/thumbs/gunzrs.jpg" alt="GunZ: The Duel · GunZRs" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GunZ: The Duel · GunZRs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust/Bevy rebuild for Linux and Windows</sup><br>
+<sup><a href="https://github.com/OpenRsG/GunZRs">Source</a> · <a href="games/gunzrs.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/thumbs/max-payne-re.jpg" alt="Max Payne · WebAssembly Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Max Payne · WebAssembly Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>x86-to-WebAssembly recompilation with WebGPU</sup><br>
+<sup><a href="https://github.com/Caliko06/maxpayne-re">Source</a> · <a href="games/max-payne-re.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-role-playing"></a>
+
+## Role-playing
+
+34 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claudered.dev"><img src="assets/thumbs/pokemon-claude-red.jpg" alt="Pokémon Claude Red" title="Play in browser" width="100%"></a><br>
+<b><a href="https://claudered.dev"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pokémon Claude Red&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>JavaScript rebuild for desktop and mobile web</sup><br>
+<sup><a href="https://github.com/levy-street/pokemon-claude-red">Source</a> · <a href="games/pokemon-claude-red.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://runescapeclassic.gold/"><img src="assets/thumbs/web-runescape-classic.jpg" alt="RuneScape Classic" title="Play in browser" width="100%"></a><br>
+<b><a href="https://runescapeclassic.gold/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RuneScape Classic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Unofficial community browser edition</sup><br>
+<sup><a href="games/web-runescape-classic.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://d07riv.github.io/diabloweb/"><img src="assets/thumbs/d07riv-diabloweb.jpg" alt="Diablo Web · Shareware demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://d07riv.github.io/diabloweb/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diablo Web · Shareware demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port with the shareware demo</sup><br>
+<sup><a href="https://github.com/d07RiV/diabloweb">Source</a> · <a href="games/d07riv-diabloweb.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://johnimril.github.io/diablo_web/"><img src="assets/thumbs/web-diablo.jpg" alt="Diablo (diablo_web)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://johnimril.github.io/diablo_web/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diablo (diablo_web)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser client on a WASM engine, shareware demo</sup><br>
+<sup><a href="https://github.com/JohnImril/diablo_web">Source</a> · <a href="games/web-diablo.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wasm.continuation-labs.com/arxdemo/"><img src="assets/thumbs/arxwasm.jpg" alt="Arx Fatalis · Arxwasm demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wasm.continuation-labs.com/arxdemo/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Arx Fatalis · Arxwasm demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Experimental WASM port running the demo</sup><br>
+<sup><a href="https://github.com/gabrielcuvillier/arxwasm">Source</a> · <a href="games/arxwasm.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Interkarma/daggerfall-unity/blob/master/README.md"><img src="assets/thumbs/daggerfall-unity.jpg" alt="Daggerfall Unity" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/Interkarma/daggerfall-unity/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Daggerfall Unity&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Unity recreation for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/Interkarma/daggerfall-unity">Source</a> · <a href="games/daggerfall-unity.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md"><img src="assets/thumbs/diasurgical-devilutionx.jpg" alt="Diablo and Hellfire · DevilutionX" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diablo and Hellfire · DevilutionX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Modern port for desktop, Android and iOS</sup><br>
+<sup><a href="https://github.com/diasurgical/DevilutionX">Source</a> · <a href="games/diasurgical-devilutionx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wiki.openmw.org/index.php?title=Development_Environment_Setup"><img src="assets/thumbs/openmw-openmw.jpg" alt="The Elder Scrolls III: Morrowind · OpenMW" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://wiki.openmw.org/index.php?title=Development_Environment_Setup"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Elder Scrolls III: Morrowind · OpenMW&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Open-source engine for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/OpenMW/openmw">Source</a> · <a href="games/openmw-openmw.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/freefrank/LostOdysseyRecomp/blob/main/docs/BUILDING.md"><img src="assets/thumbs/lost-odyssey-recomp.jpg" alt="Lost Odyssey · Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/freefrank/LostOdysseyRecomp/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lost Odyssey · Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 recompilation for desktop and Android</sup><br>
+<sup><a href="https://github.com/freefrank/LostOdysseyRecomp">Source</a> · <a href="games/lost-odyssey-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/opennox/opennox/blob/dev/README.md"><img src="assets/thumbs/opennox.jpg" alt="Nox · OpenNox" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/opennox/opennox/blob/dev/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nox · OpenNox&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine extension and compatibility project</sup><br>
+<sup><a href="https://github.com/opennox/opennox">Source</a> · <a href="games/opennox.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/BUILD.md"><img src="assets/thumbs/xenoblade-chronicles-2-switch-2-recomp.jpg" alt="Xenoblade Chronicles 2 · Switch 2 Edition Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/weile10000/xc2-ns2-recomp/blob/v0.3.5/docs/BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Xenoblade Chronicles 2 · Switch 2 Edition Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch 2 recompilation for Windows</sup><br>
+<sup><a href="https://github.com/weile10000/xc2-ns2-recomp">Source</a> · <a href="games/xenoblade-chronicles-2-switch-2-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/morerokk/MHGURecomp/blob/master/README.md"><img src="assets/thumbs/mhgu-recomp.jpg" alt="Monster Hunter Generations Ultimate · MHGU Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/morerokk/MHGURecomp/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Monster Hunter Generations Ultimate · MHGU Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/morerokk/MHGURecomp">Source</a> · <a href="games/mhgu-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/troyedwardsjr/z2rs/blob/main/README.md"><img src="assets/thumbs/troyedwardsjr-z2rs.jpg" alt="Zelda II: The Adventure of Link · z2rs" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/troyedwardsjr/z2rs/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zelda II: The Adventure of Link · z2rs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust rebuild for desktop, browser and Android</sup><br>
+<sup><a href="https://github.com/troyedwardsjr/z2rs">Source</a> · <a href="games/troyedwardsjr-z2rs.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md"><img src="assets/thumbs/soul-sacrifice-delta-recomp.jpg" alt="Soul Sacrifice Delta · ss-delta" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Soul Sacrifice Delta · ss-delta&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita recompilation for desktop and Android</sup><br>
+<sup><a href="https://github.com/vita-recomps/ss-delta">Source</a> · <a href="games/soul-sacrifice-delta-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/imbaner/fallout2-ce-mobile/blob/v1.3.0-mobile.12/os/web/README.md"><img src="assets/thumbs/fallout-2-touch.jpg" alt="Fallout 2 · F2 Touch" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/imbaner/fallout2-ce-mobile/blob/v1.3.0-mobile.12/os/web/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fallout 2 · F2 Touch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Community-engine port with touch UI for mobile</sup><br>
+<sup><a href="https://github.com/imbaner/fallout2-ce-mobile">Source</a> · <a href="games/fallout-2-touch.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Roman215/Weltall/blob/main/README.md"><img src="assets/thumbs/weltall.jpg" alt="Xenogears · Weltall" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Roman215/Weltall/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Xenogears · Weltall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Unreal Engine 5 rebuild for PC and Android</sup><br>
+<sup><a href="https://github.com/Roman215/Weltall">Source</a> · <a href="games/weltall.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/bhuiyah/ff9-recomp-android/blob/v1.0.37/README.md#building-the-apk"><img src="assets/thumbs/final-fantasy-ix-android-ff9recomp.jpg" alt="Final Fantasy IX · FF9Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/bhuiyah/ff9-recomp-android/blob/v1.0.37/README.md#building-the-apk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Final Fantasy IX · FF9Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Android port with dual-screen support</sup><br>
+<sup><a href="https://github.com/bhuiyah/ff9-recomp-android">Source</a> · <a href="games/final-fantasy-ix-android-ff9recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="assets/thumbs/rekhcom.jpg" alt="Kingdom Hearts: Chain of Memories · ReKHCoM" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kingdom Hearts: Chain of Memories · ReKHCoM&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Desktop and browser port of the GBA rebuild</sup><br>
+<sup><a href="https://github.com/MatyMeatBoy/ReKHCoM">Source</a> · <a href="games/rekhcom.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/README.md#building-from-source"><img src="assets/thumbs/dark-souls-ii-sotfs-android.jpg" alt="Dark Souls II: Scholar of the First Sin · Android" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp/blob/v0.6.1/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dark Souls II: Scholar of the First Sin · Android&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 recompilation for Android</sup><br>
+<sup><a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp">Source</a> · <a href="games/dark-souls-ii-sotfs-android.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="assets/thumbs/odin-sphere-pc.jpg" alt="Odin Sphere Leifthrasir · PC port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Odin Sphere Leifthrasir · PC port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Early PC port of the PS4 game</sup><br>
+<sup><a href="https://github.com/saulob/odin-sphere-leifthrasir-pc">Source</a> · <a href="games/odin-sphere-pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/thumbs/fable-2-steam-deck-darokk.jpg" alt="Fable II · Steam Deck port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fable II · Steam Deck port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 RPG ported to Steam Deck</sup><br>
+<sup><a href="https://github.com/darokk/Fable-2-Recomp">Source</a> · <a href="games/fable-2-steam-deck-darokk.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/thumbs/torchlight-rekindled.jpg" alt="Torchlight · Rekindled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Torchlight · Rekindled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform engine based on Xbox 360 logic</sup><br>
+<sup><a href="https://github.com/GreenSwampDweller/torchlight-rekindled">Source</a> · <a href="games/torchlight-rekindled.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source"><img src="assets/thumbs/baroque-native.jpg" alt="Baroque · Native PC Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Arch61s/Baroque-Decomp/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Baroque · Native PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows port of the PS2 version</sup><br>
+<sup><a href="https://github.com/Arch61s/Baroque-Decomp">Source</a> · <a href="games/baroque-native.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/thumbs/xenogears-project-exodus.jpg" alt="Xenogears · Project Exodus" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Xenogears · Project Exodus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform port based on original logic</sup><br>
+<sup><a href="https://github.com/EtherAura/xenogears-pc">Source</a> · <a href="games/xenogears-project-exodus.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/thumbs/bakugan-battle-brawlers-ps3-recomp.jpg" alt="Bakugan: Battle Brawlers · PS3 Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bakugan: Battle Brawlers · PS3 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC recompilation of the PS3 game</sup><br>
+<sup><a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp">Source</a> · <a href="games/bakugan-battle-brawlers-ps3-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/BUILDING.md"><img src="assets/thumbs/dsouls-nx.jpg" alt="Demon’s Souls · DSouls NX Public Preview" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/plv890/dsouls-nx/blob/b64f7982e5d6c1851dfa4d913508cfbda53294d9/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Demon’s Souls · DSouls NX Public Preview&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3-to-Switch recompilation, tutorial preview</sup><br>
+<sup><a href="https://github.com/plv890/dsouls-nx">Source</a> · <a href="games/dsouls-nx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/thumbs/deus-ex-aerugo.jpg" alt="Deus Ex · Aerugo" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deus Ex · Aerugo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust engine rewrite for Windows and Linux</sup><br>
+<sup><a href="https://github.com/Rugaliz/Deus-Ex-Aerugo">Source</a> · <a href="games/deus-ex-aerugo.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/thumbs/ultima6.jpg" alt="Ultima VI — Amiga port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ultima VI — Amiga port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust port of the Amiga version, native and web</sup><br>
+<sup><a href="https://github.com/2lab-ai/ultima6">Source</a> · <a href="games/ultima6.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="assets/thumbs/diablo2-rust-wasm.jpg" alt="Diablo II · Rust/WASM prototype" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/shpaw415/diablo2-wasm/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diablo II · Rust/WASM prototype&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust/WASM browser prototype of Rogue Encampment</sup><br>
+<sup><a href="https://github.com/shpaw415/diablo2-wasm">Source</a> · <a href="games/diablo2-rust-wasm.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="assets/thumbs/legaia.jpg" alt="Legend of Legaia" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Legend of Legaia&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform Rust engine reimplementation</sup><br>
+<sup><a href="https://github.com/AndrewAltimit/legend-of-legaia-re">Source</a> · <a href="games/legaia.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/thumbs/sdlpal.jpg" alt="Sword and Fairy · SDLPal" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sword and Fairy · SDLPal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform engine reimplementation</sup><br>
+<sup><a href="https://github.com/sdlpal/sdlpal">Source</a> · <a href="games/sdlpal.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/arx/ArxLibertatis/blob/master/README.md"><img src="assets/thumbs/arx-libertatis.jpg" alt="Arx Fatalis · Arx Libertatis" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/arx/ArxLibertatis/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Arx Fatalis · Arx Libertatis&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform engine from the published source</sup><br>
+<sup><a href="https://github.com/arx/ArxLibertatis">Source</a> · <a href="games/arx-libertatis.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="assets/thumbs/wow-shadowfang-slice.jpg" alt="WoW: Shadowfang Keep · Standalone slice" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WoW: Shadowfang Keep · Standalone slice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Godot single-scene rebuild for Windows and iOS</sup><br>
+<sup><a href="https://github.com/wubing733-prog/wow-mobile-ios">Source</a> · <a href="games/wow-shadowfang-slice.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="assets/thumbs/dicing-knight.jpg" alt="Dicing Knight. · Native recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dicing Knight. · Native recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Early C11 recompilation of the WonderSwan game</sup><br>
+<sup><a href="https://github.com/aoxzh/dicing-knight-static-recomp">Source</a> · <a href="games/dicing-knight.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-strategy"></a>
+
+## Strategy & tower defense
+
+19 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://panzermarshal.com/"><img src="assets/thumbs/panzer-marshal.jpg" alt="Panzer Marshal · Open Panzer" title="Play in browser" width="100%"></a><br>
+<b><a href="https://panzermarshal.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Panzer Marshal · Open Panzer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>HTML5 browser game inspired by Panzer General II</sup><br>
+<sup><a href="https://github.com/nicupavel/openpanzer">Source</a> · <a href="games/panzer-marshal.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://atbfun.github.io/kingdomrush/"><img src="assets/thumbs/atb-kingdomrush.jpg" alt="Kingdom Rush Frontiers · ATB HTML5" title="Play in browser" width="100%"></a><br>
+<b><a href="https://atbfun.github.io/kingdomrush/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kingdom Rush Frontiers · ATB HTML5&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>HTML5 rebuild for desktop and mobile browsers</sup><br>
+<sup><a href="https://github.com/atbfun/kingdomrush">Source</a> · <a href="games/atb-kingdomrush.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://s-macke.github.io/weltendaemmerung/"><img src="assets/thumbs/weltendaemmerung.jpg" alt="Weltendämmerung" title="Play in browser" width="100%"></a><br>
+<b><a href="https://s-macke.github.io/weltendaemmerung/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Weltendämmerung&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser reimplementation of the C64 original</sup><br>
+<sup><a href="https://github.com/s-macke/weltendaemmerung">Source</a> · <a href="games/weltendaemmerung.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nanolathe.gg/play/"><img src="assets/thumbs/nanolathe.jpg" alt="Total Annihilation · Nanolathe" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nanolathe.gg/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Total Annihilation · Nanolathe&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine remake with a three-mission browser demo</sup><br>
+<sup><a href="https://github.com/nanolathe-gg/nanolathe">Source</a> · <a href="games/nanolathe.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://game.chronodivide.com/"><img src="assets/thumbs/web-command-conquer-red-alert-2.jpg" alt="Command &amp; Conquer: Red Alert 2" title="Play in browser" width="100%"></a><br>
+<b><a href="https://game.chronodivide.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Command &amp; Conquer: Red Alert 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser engine reimplementation for multiplayer</sup><br>
+<sup><a href="games/web-command-conquer-red-alert-2.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.openra.net/download/"><img src="assets/thumbs/openra-openra.jpg" alt="OpenRA: Red Alert, Tiberian Dawn and Dune 2000" title="Download" width="100%"></a><br>
+<b><a href="https://www.openra.net/download/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;OpenRA: Red Alert, Tiberian Dawn and Dune 2000&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform engine rebuild with multiplayer</sup><br>
+<sup><a href="https://github.com/OpenRA/OpenRA">Source</a> · <a href="games/openra-openra.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wz2100.net/"><img src="assets/thumbs/warzone2100-warzone2100.jpg" alt="Warzone 2100" title="Download" width="100%"></a><br>
+<b><a href="https://wz2100.net/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Warzone 2100&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Source port for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/Warzone2100/warzone2100">Source</a> · <a href="games/warzone2100-warzone2100.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ihhub/fheroes2/blob/master/README.md"><img src="assets/thumbs/fheroes2.jpg" alt="Heroes of Might and Magic II · fheroes2" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/ihhub/fheroes2/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Heroes of Might and Magic II · fheroes2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform engine reimplementation</sup><br>
+<sup><a href="https://github.com/ihhub/fheroes2">Source</a> · <a href="games/fheroes2.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/vcmi/vcmi/blob/develop/docs/Readme.md#documentation-and-guidelines-for-developers"><img src="assets/thumbs/vcmi-vcmi.jpg" alt="Heroes of Might and Magic III · VCMI" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/vcmi/vcmi/blob/develop/docs/Readme.md#documentation-and-guidelines-for-developers"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Heroes of Might and Magic III · VCMI&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine remake for desktop, Android and iOS</sup><br>
+<sup><a href="https://github.com/vcmi/vcmi">Source</a> · <a href="games/vcmi-vcmi.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/gameflorist/dunedynasty/blob/master/README.md"><img src="assets/thumbs/dune-dynasty.jpg" alt="Dune II · Dune Dynasty" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/gameflorist/dunedynasty/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dune II · Dune Dynasty&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Modern port built on the OpenDUNE engine</sup><br>
+<sup><a href="https://github.com/gameflorist/dunedynasty">Source</a> · <a href="games/dune-dynasty.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md"><img src="assets/thumbs/aoe-free-remake.jpg" alt="Age of Empires / Rise of Rome · basic reimplementation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/FolkertVanVerseveld/aoe/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Age of Empires / Rise of Rome · basic reimplementation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Basic multiplayer-focused reimplementation</sup><br>
+<sup><a href="https://github.com/FolkertVanVerseveld/aoe">Source</a> · <a href="games/aoe-free-remake.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="assets/thumbs/openciv2.jpg" alt="Civilization II Multiplayer Gold · OpenCiv2" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/richardpenman/civ2/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Civilization II Multiplayer Gold · OpenCiv2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform C++ reconstruction</sup><br>
+<sup><a href="https://github.com/richardpenman/civ2">Source</a> · <a href="games/openciv2.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/thumbs/dark-colony.jpg" alt="Open Dark Colony" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/edulazaro/open-dark-colony/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Open Dark Colony&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser reimplementation served by Node.js</sup><br>
+<sup><a href="https://github.com/edulazaro/open-dark-colony">Source</a> · <a href="games/dark-colony.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/origami-ltd/wasm-generals"><img src="assets/thumbs/web-generalsx.jpg" alt="GeneralsX Web · Zero Hour" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/origami-ltd/wasm-generals"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GeneralsX Web · Zero Hour&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser port of the published source</sup><br>
+<sup><a href="games/web-generalsx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Agusx1211/NewShoes/blob/main/README.md"><img src="assets/thumbs/newshoes.jpg" alt="Command &amp; Conquer: Zero Hour · NewShoes" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Agusx1211/NewShoes/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Command &amp; Conquer: Zero Hour · NewShoes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WASM browser port of the released C++ source</sup><br>
+<sup><a href="https://github.com/Agusx1211/NewShoes">Source</a> · <a href="games/newshoes.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md"><img src="assets/thumbs/openkingdoms.jpg" alt="Total Annihilation: Kingdoms · OpenKingdoms" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Total Annihilation: Kingdoms · OpenKingdoms&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform C engine reimplementation</sup><br>
+<sup><a href="https://github.com/OpenKingdoms/OpenKingdoms">Source</a> · <a href="games/openkingdoms.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="assets/thumbs/chessmaster-web.jpg" alt="Chessmaster 9000 · Chessmaster-Web" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/senguttuvang/Chessmaster-Web/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chessmaster 9000 · Chessmaster-Web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser rebuild; lessons and audio incomplete</sup><br>
+<sup><a href="https://github.com/senguttuvang/Chessmaster-Web">Source</a> · <a href="games/chessmaster-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/stratosphere-conquest-of-the-skies.jpg" alt="Stratosphere: Conquest of the Skies" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/rodebest/Stratosphere-Remaster/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stratosphere: Conquest of the Skies&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C++ reimplementation for modern Windows</sup><br>
+<sup><a href="https://github.com/rodebest/Stratosphere-Remaster">Source</a> · <a href="games/stratosphere-conquest-of-the-skies.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenCol/OpenCol/blob/v0.15.0/docs/DEVELOPING.md#building-from-source"><img src="assets/thumbs/sid-meiers-colonization-opencol.jpg" alt="Sid Meier’s Colonization · OpenCol" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OpenCol/OpenCol/blob/v0.15.0/docs/DEVELOPING.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sid Meier’s Colonization · OpenCol&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS strategy game rebuilt for modern desktops</sup><br>
+<sup><a href="https://github.com/OpenCol/OpenCol">Source</a> · <a href="games/sid-meiers-colonization-opencol.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-simulation"></a>
+
+## Simulation, management & building
+
+13 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.graememcc.co.uk/micropolisJS"><img src="assets/thumbs/micropolisjs.jpg" alt="MicropolisJS" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.graememcc.co.uk/micropolisJS"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MicropolisJS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>JavaScript port playable in the browser</sup><br>
+<sup><a href="https://github.com/graememcc/micropolisJS">Source</a> · <a href="games/micropolisjs.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://crspytopgn.github.io/opensgolf/"><img src="assets/thumbs/opensgolf.jpg" alt="SimGolf · OpenSGolf" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crspytopgn.github.io/opensgolf/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SimGolf · OpenSGolf&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine remake for browser, desktop and Android</sup><br>
+<sup><a href="https://github.com/crspytopgn/opensgolf">Source</a> · <a href="games/opensgolf.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wasmarcade.com/minecraft"><img src="assets/thumbs/web-minecraft-1-8-8-eaglercraftx.jpg" alt="Minecraft 1.8.8 (EaglercraftX)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wasmarcade.com/minecraft"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Minecraft 1.8.8 (EaglercraftX)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser port through EaglercraftX</sup><br>
+<sup><a href="games/web-minecraft-1-8-8-eaglercraftx.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://virtueelzoetermeer.bou.ke/"><img src="assets/thumbs/virtueel-zoetermeer.jpg" alt="Virtueel Zoetermeer" title="Play in browser" width="100%"></a><br>
+<b><a href="https://virtueelzoetermeer.bou.ke/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Virtueel Zoetermeer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reconstruction ported to browser WebAssembly</sup><br>
+<sup><a href="https://github.com/bouk/virtueel-zoetermeer">Source</a> · <a href="games/virtueel-zoetermeer.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.openttd.org/downloads/openttd-releases/latest"><img src="assets/thumbs/openttd-openttd.jpg" alt="Transport Tycoon Deluxe · OpenTTD" title="Download" width="100%"></a><br>
+<b><a href="https://www.openttd.org/downloads/openttd-releases/latest"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Transport Tycoon Deluxe · OpenTTD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine remake for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/OpenTTD/OpenTTD">Source</a> · <a href="games/openttd-openttd.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/readme.md#3-building-the-game"><img src="assets/thumbs/openrct2-openrct2.jpg" alt="RollerCoaster Tycoon 2 · OpenRCT2" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/readme.md#3-building-the-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RollerCoaster Tycoon 2 · OpenRCT2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reimplementation for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/OpenRCT2/OpenRCT2">Source</a> · <a href="games/openrct2-openrct2.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile"><img src="assets/thumbs/corsixth-corsixth.jpg" alt="Theme Hospital · CorsixTH" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Theme Hospital · CorsixTH&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reimplementation for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/CorsixTH/CorsixTH">Source</a> · <a href="games/corsixth-corsixth.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/horizon-rust/horizon/blob/main/README.md"><img src="assets/thumbs/horizon.jpg" alt="Minecraft Java Edition · Horizon" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/horizon-rust/horizon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Minecraft Java Edition · Horizon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform Rust engine reimplementation</sup><br>
+<sup><a href="https://github.com/horizon-rust/horizon">Source</a> · <a href="games/horizon.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/twitchplayskh/Tropico1Recomp/blob/5df7a492c4e83ac870f3e9b425a27ba62d1d7095/README.md#building-from-source"><img src="assets/thumbs/tropico1-recomp.jpg" alt="Tropico · Tropico1Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/twitchplayskh/Tropico1Recomp/blob/5df7a492c4e83ac870f3e9b425a27ba62d1d7095/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tropico · Tropico1Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>x86 recompilation for modern Windows</sup><br>
+<sup><a href="https://github.com/twitchplayskh/Tropico1Recomp">Source</a> · <a href="games/tropico1-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md"><img src="assets/thumbs/julius.jpg" alt="Caesar III · Julius" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Caesar III · Julius&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Engine reimplementation with original gameplay</sup><br>
+<sup><a href="https://github.com/bvschaik/julius">Source</a> · <a href="games/julius.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenLoco/OpenLoco/blob/master/README.md"><img src="assets/thumbs/openloco.jpg" alt="Chris Sawyer’s Locomotion · OpenLoco" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OpenLoco/OpenLoco/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chris Sawyer’s Locomotion · OpenLoco&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform engine reimplementation</sup><br>
+<sup><a href="https://github.com/OpenLoco/OpenLoco">Source</a> · <a href="games/openloco.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md"><img src="assets/thumbs/augustus.jpg" alt="Caesar III · Augustus" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Caesar III · Augustus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Built on Julius, with added gameplay features</sup><br>
+<sup><a href="https://github.com/Keriew/augustus">Source</a> · <a href="games/augustus.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/README.md#building"><img src="assets/thumbs/holiday-island-port.jpg" alt="Holiday Island · Source Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort/blob/v1.2.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Holiday Island · Source Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C++ and SDL3 rebuild for modern Windows</sup><br>
+<sup><a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort">Source</a> · <a href="games/holiday-island-port.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-racing"></a>
+
+## Racing & driving
+
+36 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://snail.banteg.xyz"><img src="assets/thumbs/snail-mail.jpg" alt="Snail Mail" title="Play in browser" width="100%"></a><br>
+<b><a href="https://snail.banteg.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snail Mail&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebAssembly port of the decompiled Windows game</sup><br>
+<sup><a href="https://github.com/banteg/snail">Source</a> · <a href="games/snail-mail.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://phoboslab.org/wipegame/"><img src="assets/thumbs/wipeout-rewrite.jpg" alt="Wipeout Rewrite" title="Play in browser" width="100%"></a><br>
+<b><a href="https://phoboslab.org/wipegame/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wipeout Rewrite&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C rewrite with a browser port</sup><br>
+<sup><a href="https://github.com/phoboslab/wipeout-rewrite">Source</a> · <a href="games/wipeout-rewrite.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://f12006.online/"><img src="assets/thumbs/web-f1-06.jpg" alt="Formula One 06 · Browser edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://f12006.online/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Formula One 06 · Browser edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser edition of the PS2 game via WebGPU</sup><br>
+<sup><a href="games/web-f1-06.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://crspytopgn.github.io/openmcm2/play/"><img src="assets/thumbs/openmcm2.jpg" alt="Motocross Madness 2 · OpenMCM2" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crspytopgn.github.io/openmcm2/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Motocross Madness 2 · OpenMCM2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rust engine reimplementation for web and desktop</sup><br>
+<sup><a href="https://github.com/crspytopgn/openmcm2">Source</a> · <a href="games/openmcm2.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/HarbourMasters/SpaghettiKart/blob/main/docs/BUILDING.md"><img src="assets/thumbs/harbourmasters-spaghettikart.jpg" alt="Mario Kart 64 · SpaghettiKart" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/HarbourMasters/SpaghettiKart/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mario Kart 64 · SpaghettiKart&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Modern source port for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/HarbourMasters/SpaghettiKart">Source</a> · <a href="games/harbourmasters-spaghettikart.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/adriadam10/mkw-recomp/blob/main/README.md#building-from-source"><img src="assets/thumbs/mario-kart-world-mkw-recomp.jpg" alt="Mario Kart World · mkw-recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/adriadam10/mkw-recomp/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mario Kart World · mkw-recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch 2 kart racer recompiled for PC</sup><br>
+<sup><a href="https://github.com/adriadam10/mkw-recomp">Source</a> · <a href="games/mario-kart-world-mkw-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/dethrace-labs/dethrace/blob/main/README.md"><img src="assets/thumbs/dethrace-labs-dethrace.jpg" alt="Carmageddon · Dethrace" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dethrace-labs/dethrace/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carmageddon · Dethrace&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Function-by-function rebuild for modern systems</sup><br>
+<sup><a href="https://github.com/dethrace-labs/dethrace">Source</a> · <a href="games/dethrace-labs-dethrace.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/chrissotraidis/kartpad/blob/main/docs/BUILDING.md"><img src="assets/thumbs/kartpad.jpg" alt="Mario Kart Wii · KartPad" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/chrissotraidis/kartpad/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mario Kart Wii · KartPad&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii recompilation for phones, tablets and Macs</sup><br>
+<sup><a href="https://github.com/chrissotraidis/kartpad">Source</a> · <a href="games/kartpad.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/main/README.md"><img src="assets/thumbs/fh1-reimagined.jpg" alt="Forza Horizon 1 · ReImagined" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Forza Horizon 1 · ReImagined&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined">Source</a> · <a href="games/fh1-reimagined.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="assets/thumbs/gt2-pc.jpg" alt="Gran Turismo 2 · PC / Browser" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gran Turismo 2 · PC / Browser&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Port for Windows, macOS, Linux and the browser</sup><br>
+<sup><a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc">Source</a> · <a href="games/gt2-pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="assets/thumbs/open1560.jpg" alt="Midtown Madness · Open1560" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/0x1F9F1/Open1560/blob/master/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midtown Madness · Open1560&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Partial reimplementation for Windows</sup><br>
+<sup><a href="https://github.com/0x1F9F1/Open1560">Source</a> · <a href="games/open1560.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc/blob/main/README.md"><img src="assets/thumbs/wipeout-pc.jpg" alt="WipEout Omega Collection · PC port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WipEout Omega Collection · PC port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Runtime executing the PS4 program on Windows</sup><br>
+<sup><a href="https://github.com/AbdelmoumenDeghbouche/wipeout_pc">Source</a> · <a href="games/wipeout-pc.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/RenanQueiroz/mcla-recomp/blob/main/docs/building.md"><img src="assets/thumbs/mcla-renan.jpg" alt="Midnight Club: Los Angeles Complete Edition · Renan fork" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/RenanQueiroz/mcla-recomp/blob/main/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Club: Los Angeles Complete Edition · Renan fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows fork of the recompilation, adds HDR</sup><br>
+<sup><a href="https://github.com/RenanQueiroz/mcla-recomp">Source</a> · <a href="games/mcla-renan.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mininxd/NFSU2-Revived-Android/blob/v1.1.beta1/README.md#building-from-source"><img src="assets/thumbs/need-for-speed-underground-2-revived-android.jpg" alt="Need for Speed: Underground 2 · Revived Android" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/mininxd/NFSU2-Revived-Android/blob/v1.1.beta1/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Underground 2 · Revived Android&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC game recompiled for Android with Vulkan</sup><br>
+<sup><a href="https://github.com/mininxd/NFSU2-Revived-Android">Source</a> · <a href="games/need-for-speed-underground-2-revived-android.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OddTrie/MotorstormPCificRift/blob/main/README.md#install"><img src="assets/thumbs/motorstorm-pacific-rift-pcific.jpg" alt="MotorStorm: Pacific Rift · PCific Rift" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OddTrie/MotorstormPCificRift/blob/main/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MotorStorm: Pacific Rift · PCific Rift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 off-road racer recompiled for PC</sup><br>
+<sup><a href="https://github.com/OddTrie/MotorstormPCificRift">Source</a> · <a href="games/motorstorm-pacific-rift-pcific.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="assets/thumbs/nfsu2-mac.jpg" alt="Need for Speed: Underground 2 · Apple Silicon port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Underground 2 · Apple Silicon port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC version recompiled natively for Apple Silicon</sup><br>
+<sup><a href="https://github.com/TalhaMudo/NFSU2Recomp">Source</a> · <a href="games/nfsu2-mac.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="assets/thumbs/fzero-forever.jpg" alt="F-Zero · F-Zero Forever" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero · F-Zero Forever&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native SNES port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp">Source</a> · <a href="games/fzero-forever.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/thumbs/spirited-drive.jpg" alt="The Need for Speed Special Edition · Spirited Drive" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Need for Speed Special Edition · Spirited Drive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C reimplementation for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/BytesNRust/spirited-drive">Source</a> · <a href="games/spirited-drive.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="assets/thumbs/stunts-hd.jpg" alt="Stunts HD" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stunts HD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS static recompilation with a browser entry</sup><br>
+<sup><a href="https://github.com/mr-finster/stunts-hd">Source</a> · <a href="games/stunts-hd.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-iii-hot-pursuit-recomp.jpg" alt="Need for Speed III: Hot Pursuit" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed III: Hot Pursuit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC version recompiled for Windows, PS3, PS Vita</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/NFS3">Source</a> · <a href="games/need-for-speed-iii-hot-pursuit-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/thumbs/f1-ce-recomp.jpg" alt="Formula One Championship Edition · F1 CE Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Formula One Championship Edition · F1 CE Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation featuring Quick Race</sup><br>
+<sup><a href="https://github.com/mauricristiano95-hub/F1_CE_PS3">Source</a> · <a href="games/f1-ce-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="assets/thumbs/speedbreaker-carbon.jpg" alt="Need for Speed: Carbon · SpeedBreaker Carbon" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Carbon · SpeedBreaker Carbon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native Xbox 360 port for Linux, Mac and Windows</sup><br>
+<sup><a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon">Source</a> · <a href="games/speedbreaker-carbon.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/thumbs/tmb-bozos.jpg" alt="Twisted Metal: Black · The Bozos" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TheBozos/TMB_Recomp/blob/main/README.md#build-and-run"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twisted Metal: Black · The Bozos&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 static recompilation for Windows</sup><br>
+<sup><a href="https://github.com/TheBozos/TMB_Recomp">Source</a> · <a href="games/tmb-bozos.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/thumbs/gran-turismo-4-regpu.jpg" alt="Gran Turismo 4 · ReGPU" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gran Turismo 4 · ReGPU&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 decompilation-based port for Windows</sup><br>
+<sup><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU">Source</a> · <a href="games/gran-turismo-4-regpu.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/thumbs/need-for-speed-hot-pursuit-2-web-build.jpg" alt="Need for Speed: Hot Pursuit 2 · Local web build" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Hot Pursuit 2 · Local web build&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebAssembly/WebGPU port of the PS2 version</sup><br>
+<sup><a href="https://github.com/vitorinii/nfshp2-web">Source</a> · <a href="games/need-for-speed-hot-pursuit-2-web-build.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/thumbs/rush2049.jpg" alt="San Francisco Rush 2049 · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;San Francisco Rush 2049 · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>N64 static recompilation, native and WebGPU</sup><br>
+<sup><a href="https://github.com/n64hub/rush-2049-recomp">Source</a> · <a href="games/rush2049.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="assets/thumbs/kirby-air-ride.jpg" alt="Kirby Air Ride · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kirby Air Ride · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the GameCube game</sup><br>
+<sup><a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled">Source</a> · <a href="games/kirby-air-ride.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/thumbs/muppet-racemania.jpg" alt="Muppet RaceMania · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Muppet RaceMania · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 recompilation for Windows and Linux</sup><br>
+<sup><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled">Source</a> · <a href="games/muppet-racemania.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="assets/thumbs/stunt-race-fx-mabec.jpg" alt="Stunt Race FX · Mabec enhanced port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stunt Race FX · Mabec enhanced port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based enhanced port for Linux</sup><br>
+<sup><a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP">Source</a> · <a href="games/stunt-race-fx-mabec.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/thumbs/mc3-web.jpg" alt="Midnight Club 3: DUB Edition Remix · mc3-web" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Club 3: DUB Edition Remix · mc3-web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox version recompiled for the browser</sup><br>
+<sup><a href="https://github.com/LeandroDettmer/mc3-web">Source</a> · <a href="games/mc3-web.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch 2 racer recompiled for Windows and Linux</sup><br>
+<sup><a href="https://github.com/Mcm190/FZFr">Source</a> · <a href="games/fast-fusion-fzfr.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/thumbs/need-for-speed-most-wanted-u-zen.jpg" alt="Need for Speed: Most Wanted U · Zen" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Most Wanted U · Zen&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii U recompilation for Apple Silicon Macs</sup><br>
+<sup><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen">Source</a> · <a href="games/need-for-speed-most-wanted-u-zen.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/thumbs/ctr-high-octane.jpg" alt="Crash Team Racing · High Octane" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Team Racing · High Octane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WASM browser port built on reconstruction work</sup><br>
+<sup><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">Source</a> · <a href="games/ctr-high-octane.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/thumbs/goldenballoon.jpg" alt="Diddy Kong Racing · Golden Balloon" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diddy Kong Racing · Golden Balloon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based native and WebGPU port</sup><br>
+<sup><a href="https://github.com/akratch/goldenballoon">Source</a> · <a href="games/goldenballoon.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/thumbs/skyroads-definitive.jpg" alt="SkyRoads · Definitive" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/missingno7/skyroads_definitive/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SkyRoads · Definitive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native PC port with optional enhanced 3D view</sup><br>
+<sup><a href="https://github.com/missingno7/skyroads_definitive">Source</a> · <a href="games/skyroads-definitive.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/latest"><img src="assets/screenshots/dirt3-aspen-macos.png" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/latest"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DiRT 3 Complete Edition · Apple Silicon compatibility launcher&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Original Mac edition running on Apple silicon</sup><br>
+<sup><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher">Source</a> · <a href="games/dirt3-mac32.md">Details</a></sup>
+</td>
+</tr>
+</table>
+
+<a id="genre-fighting"></a>
+
+## Fighting
+
+8 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tekken5.online/"><img src="assets/thumbs/web-tekken5.jpg" alt="Tekken 5 · Browser edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tekken5.online/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tekken 5 · Browser edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser edition of the PS2 game</sup><br>
+<sup><a href="games/web-tekken5.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://smackdownvsraw.online/"><img src="assets/thumbs/web-smackdown-vs-raw.jpg" alt="WWE SmackDown! vs. RAW · Browser edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://smackdownvsraw.online/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WWE SmackDown! vs. RAW · Browser edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser port of the PS2 game</sup><br>
+<sup><a href="games/web-smackdown-vs-raw.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OpenSmash-Ultimate/ssbu-recomp/blob/main/BUILDING.md"><img src="assets/thumbs/opensmash-ultimate.jpg" alt="Super Smash Bros. Ultimate · OpenSmash" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/OpenSmash-Ultimate/ssbu-recomp/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Smash Bros. Ultimate · OpenSmash&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch static recompilation for Windows</sup><br>
+<sup><a href="https://github.com/OpenSmash-Ultimate/ssbu-recomp">Source</a> · <a href="games/opensmash-ultimate.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md"><img src="assets/thumbs/tekken-tag2-shihab.jpg" alt="Tekken Tag Tournament 2 · Shihab PC port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tekken Tag Tournament 2 · Shihab PC port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 static recompilation for Windows</sup><br>
+<sup><a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">Source</a> · <a href="games/tekken-tag2-shihab.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md#building-macos"><img src="assets/thumbs/soulcalibur2-recomp.jpg" alt="Soulcalibur II · Soulcalibur II Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/tmcleroy/soulcalibur2-recomp/blob/main/README.md#building-macos"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Soulcalibur II · Soulcalibur II Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Recompilation for macOS, Linux and Android</sup><br>
+<sup><a href="https://github.com/tmcleroy/soulcalibur2-recomp">Source</a> · <a href="games/soulcalibur2-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/README.md"><img src="assets/thumbs/brawl-recompiled.jpg" alt="Super Smash Bros. Brawl · Brawl Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/josiahg2502-glitch/BrawlRecompiled/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Smash Bros. Brawl · Brawl Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Recompilation reported to cover versus and menus</sup><br>
+<sup><a href="https://github.com/josiahg2502-glitch/BrawlRecompiled">Source</a> · <a href="games/brawl-recompiled.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md"><img src="assets/thumbs/smash4pc.jpg" alt="Super Smash Bros. for Wii U · Smash 4 PC" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/josiahg2502-glitch/Smash4PC/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Super Smash Bros. for Wii U · Smash 4 PC&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation of the Wii U game</sup><br>
+<sup><a href="https://github.com/josiahg2502-glitch/Smash4PC">Source</a> · <a href="games/smash4pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/thumbs/fightin-spirit-cd32.jpg" alt="Fightin’ Spirit · CD32 port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fightin’ Spirit · CD32 port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>CD32 fighting game port for Windows and Linux</sup><br>
+<sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">Source</a> · <a href="games/fightin-spirit-cd32.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-sports"></a>
+
+## Sports
+
+6 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pes6.optijuegos.net"><img src="assets/thumbs/web-pro-evolution-soccer-6.jpg" alt="Pro Evolution Soccer 6" title="Play in browser" width="100%"></a><br>
+<b><a href="https://pes6.optijuegos.net"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pro Evolution Soccer 6&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser recompilation of the PSP version</sup><br>
+<sup><a href="games/web-pro-evolution-soccer-6.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://ssx3.online/"><img src="assets/thumbs/web-ssx3.jpg" alt="SSX 3 · Browser edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ssx3.online/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SSX 3 · Browser edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>WebGPU browser port of the PS2 game</sup><br>
+<sup><a href="games/web-ssx3.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/BUILDING.md"><img src="assets/thumbs/openswos.jpg" alt="Sensible World of Soccer · OpenSWOS" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/benbaker76/OpenSWOS/blob/5103818fc7277047c1ac49db15644dd60bdd8b58/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sensible World of Soccer · OpenSWOS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C rewrite of the Amiga game for many platforms</sup><br>
+<sup><a href="https://github.com/benbaker76/OpenSWOS">Source</a> · <a href="games/openswos.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md"><img src="assets/thumbs/nhl2k8.jpg" alt="NHL 2K8 · Windows recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/anishchandra24/NHL2K8-Recompiled/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;NHL 2K8 · Windows recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Windows recompilation without online features</sup><br>
+<sup><a href="https://github.com/anishchandra24/NHL2K8-Recompiled">Source</a> · <a href="games/nhl2k8.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide"><img src="assets/thumbs/wasteland-recomp.jpg" alt="Tony Hawk’s American Wasteland · Wasteland Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/yishirou-01/wasteland-recomp/blob/7aaff60163e42e8ba1ae44f3089e5debb26c9fbf/README.md#quick-start-guide"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tony Hawk’s American Wasteland · Wasteland Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native Linux recompilation of the Xbox 360 game</sup><br>
+<sup><a href="https://github.com/yishirou-01/wasteland-recomp">Source</a> · <a href="games/wasteland-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="assets/thumbs/strikers-charged-vita.jpg" alt="Mario Strikers Charged · PS Vita" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mario Strikers Charged · PS Vita&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based port for PS Vita</sup><br>
+<sup><a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita">Source</a> · <a href="games/strikers-charged-vita.md">Details</a></sup>
+</td>
+</tr>
+</table>
+
+<a id="genre-rhythm"></a>
+
+## Rhythm
+
+1 game
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md"><img src="assets/thumbs/the-beatles-rock-band-recomp.jpg" alt="The Beatles: Rock Band · Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/ElGuslml/TBRBRecomp/blob/v0.1.1/docs/development.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Beatles: Rock Band · Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 recompilation for modern Windows</sup><br>
+<sup><a href="https://github.com/ElGuslml/TBRBRecomp">Source</a> · <a href="games/the-beatles-rock-band-recomp.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<a id="genre-puzzle-casual"></a>
+
+## Puzzle & casual
+
+6 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ctrh-org.github.io/cuttherope-dx/"><img src="assets/thumbs/cuttherope-dx.jpg" alt="Cut the Rope DX" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ctrh-org.github.io/cuttherope-dx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cut the Rope DX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Decompilation-based edition for browser and PC</sup><br>
+<sup><a href="https://github.com/ctrh-org/cuttherope-dx">Source</a> · <a href="games/cuttherope-dx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://az9713.github.io/untangle-rebuild/rebuild/index.html"><img src="assets/thumbs/untangle.jpg" alt="Untangle" title="Play in browser" width="100%"></a><br>
+<b><a href="https://az9713.github.io/untangle-rebuild/rebuild/index.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Untangle&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Desktop browser version, ready to play</sup><br>
+<sup><a href="https://github.com/az9713/untangle-rebuild">Source</a> · <a href="games/untangle.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://atbfun.github.io/zuma/"><img src="assets/thumbs/atb-zuma.jpg" alt="Zuma · ATB HTML5" title="Play in browser" width="100%"></a><br>
+<b><a href="https://atbfun.github.io/zuma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zuma · ATB HTML5&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Fan-made HTML5 port for desktop browsers</sup><br>
+<sup><a href="https://github.com/atbfun/zuma">Source</a> · <a href="games/atb-zuma.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://atbfun.github.io/cutrope/"><img src="assets/thumbs/atb-cutrope.jpg" alt="Cut the Rope · ATB HTML5" title="Play in browser" width="100%"></a><br>
+<b><a href="https://atbfun.github.io/cutrope/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cut the Rope · ATB HTML5&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>HTML5 port of the Flash version</sup><br>
+<sup><a href="https://github.com/atbfun/cutrope">Source</a> · <a href="games/atb-cutrope.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/k4zmu2a/SpaceCadetPinball/blob/master/README.md"><img src="assets/thumbs/k4zmu2a-spacecadetpinball.jpg" alt="3D Pinball: Space Cadet" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/k4zmu2a/SpaceCadetPinball/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;3D Pinball: Space Cadet&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C++ reconstruction for Windows, macOS and Linux</sup><br>
+<sup><a href="https://github.com/k4zmu2a/SpaceCadetPinball">Source</a> · <a href="games/k4zmu2a-spacecadetpinball.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/N0zoM1z0/dx-ball/blob/main/docs/BUILD.md"><img src="assets/thumbs/dx-ball.jpg" alt="DX-Ball 1.07" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/N0zoM1z0/dx-ball/blob/main/docs/BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DX-Ball 1.07&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>C/C++ reconstruction in progress for Windows</sup><br>
+<sup><a href="https://github.com/N0zoM1z0/dx-ball">Source</a> · <a href="games/dx-ball.md">Details</a></sup>
+</td>
+</tr>
+</table>
+
+<a id="genre-arcade-party"></a>
+
+## Arcade collections & party
+
+6 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://crashbash.app/"><img src="assets/thumbs/web-crash-bash-online.jpg" alt="Crash Bash Online" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crashbash.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bash Online&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Unofficial browser port of the party minigames</sup><br>
+<sup><a href="games/web-crash-bash-online.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/thumbs/building-panic-dx.jpg" alt="Building Panic DX" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/Nosperad/building-panic-dx/releases/tag/v1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Building Panic DX&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cover windows while dodging rival workers</sup><br>
+<sup><a href="https://github.com/Nosperad/building-panic-dx">Source</a> · <a href="games/building-panic-dx.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="assets/thumbs/namco-2x-systems.jpg" alt="Namco 2x Systems · arcade reconstructions" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/spacestate1/namco22-decompile/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Namco 2x Systems · arcade reconstructions&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>12 arcade reconstructions for Windows and Linux</sup><br>
+<sup><a href="https://github.com/spacestate1/namco22-decompile">Source</a> · <a href="games/namco-2x-systems.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="assets/thumbs/cps2-recomp.jpg" alt="Capcom arcade recompilations · CPS-2 Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/tmcleroy/cps2recomp/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Capcom arcade recompilations · CPS-2 Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Cross-platform CPS-2 arcade recompilations</sup><br>
+<sup><a href="https://github.com/tmcleroy/cps2recomp">Source</a> · <a href="games/cps2-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mario910/buzz-quizworld-recomp/blob/main/README.md#how-to-play"><img src="assets/thumbs/buzz-quiz-world-recomp.jpg" alt="Buzz! Quiz World · Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/mario910/buzz-quizworld-recomp/blob/main/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Buzz! Quiz World · Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 multiplayer quiz recompiled for PC</sup><br>
+<sup><a href="https://github.com/mario910/buzz-quizworld-recomp">Source</a> · <a href="games/buzz-quiz-world-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/thumbs/uno-2006-xbox-360-recomp.jpg" alt="UNO (2006) · Xbox 360 recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNO (2006) · Xbox 360 recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 UNO recompiled for Windows</sup><br>
+<sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">Source</a> · <a href="games/uno-2006-xbox-360-recomp.md">Details</a></sup>
+</td>
+</tr>
+</table>
+
+<a id="genre-parkour"></a>
+
+## Bunny hopping & surfing
+
+2 games
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bunnyhop.lol"><img src="assets/thumbs/web-counter-strike-source-bunnyhop-bunnyhop-lol.jpg" alt="Counter-Strike: Source Bunnyhop (bunnyhop.lol)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bunnyhop.lol"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Counter-Strike: Source Bunnyhop (bunnyhop.lol)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser recreation of bunnyhop movement</sup><br>
+<sup><a href="games/web-counter-strike-source-bunnyhop-bunnyhop-lol.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://surfd.net"><img src="assets/thumbs/web-counter-strike-source-surf-surfd.jpg" alt="Counter-Strike: Source Surf (Surfd)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://surfd.net"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Counter-Strike: Source Surf (Surfd)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Browser surf game with timed courses</sup><br>
+<sup><a href="games/web-counter-strike-source-surf-surfd.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## About this list
+
+Decompilations, static recompilations, engine reimplementations and ports of existing games, each checked against its project, its run or build path and a real image. Many need your own copy of the original game; each detail page says which files.
+
+This list hosts no game files, and hasn’t run the games marked “Download” and “Run or build yourself”; get them only from each project’s official links.
+
+## Suggest a game
+
+To suggest a game, or to ask for a removal or correction, [open an issue](https://github.com/no7z/awesome-rebuilt-games/issues/new). See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+Original content of this list: [CC BY 4.0](LICENSE). Games, screenshots and trademarks belong to their owners; see [NOTICE.md](NOTICE.md).
