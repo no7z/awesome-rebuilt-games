@@ -4,36 +4,26 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>247</b> games · <b>13</b> genres</p>
+<p align="center"><b>248</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 34 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 13 · <a href="#genre-racing">Racing &amp; driving</a> 35 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 34 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 35 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-18)
+## Today’s additions (2026-12-19)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/thumbs/superman-64-unfortunately.jpg" alt="Superman 64 · Unfortunately" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Superman 64 · Unfortunately&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>N64 Superman recompiled for Windows and Linux</sup><br>
-<sup><a href="https://github.com/Mcm190/Superman64Unfortunately">Source</a> · <a href="games/superman-64-unfortunately.md">Details</a></sup>
+<a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/thumbs/simearth-touch.jpg" alt="SimEarth · SimEarth Touch" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SimEarth · SimEarth Touch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reimplementation for Windows and Android</sup><br>
+<sup><a href="https://github.com/olivergrosche/simearth-port">Source</a> · <a href="games/simearth-touch.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/thumbs/the-typing-of-the-dead-todi18n.jpg" alt="The Typing of the Dead · TODi18n" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Typing of the Dead · TODi18n&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Multilingual native port of the typing shooter</sup><br>
-<sup><a href="https://github.com/todi18n/TODi18n">Source</a> · <a href="games/the-typing-of-the-dead-todi18n.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/thumbs/fable-2-steam-deck-darokk.jpg" alt="Fable II · Steam Deck port" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fable II · Steam Deck port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Xbox 360 RPG ported to Steam Deck</sup><br>
-<sup><a href="https://github.com/darokk/Fable-2-Recomp">Source</a> · <a href="games/fable-2-steam-deck-darokk.md">Details</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1231,7 +1221,7 @@
 
 ## Simulation, management & building
 
-13 games
+14 games
 
 <table>
 <tr>
@@ -1321,7 +1311,12 @@
 <sup>C++ and SDL3 rebuild for modern Windows</sup><br>
 <sup><a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort">Source</a> · <a href="games/holiday-island-port.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/thumbs/simearth-touch.jpg" alt="SimEarth · SimEarth Touch" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SimEarth · SimEarth Touch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Reimplementation for Windows and Android</sup><br>
+<sup><a href="https://github.com/olivergrosche/simearth-port">Source</a> · <a href="games/simearth-touch.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>

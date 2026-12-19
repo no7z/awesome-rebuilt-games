@@ -4,36 +4,26 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>247</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>248</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 34 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 13 · <a href="#genre-racing">赛车与驾驶</a> 35 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 34 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 35 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-18）
+## 今日更新（2026-12-19）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/thumbs/superman-64-unfortunately.jpg" alt="超人 64 · Superman64Unfortunately" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Mcm190/Superman64Unfortunately/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超人 64 · Superman64Unfortunately&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>N64 超人重编译到 PC</sup><br>
-<sup><a href="https://github.com/Mcm190/Superman64Unfortunately">源码</a> · <a href="games/superman-64-unfortunately.zh-CN.md">详情</a></sup>
+<a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/thumbs/simearth-touch.jpg" alt="模拟地球 · SimEarth Touch" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;模拟地球 · SimEarth Touch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>地球模拟重实现，支持触屏</sup><br>
+<sup><a href="https://github.com/olivergrosche/simearth-port">源码</a> · <a href="games/simearth-touch.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/thumbs/the-typing-of-the-dead-todi18n.jpg" alt="死亡打字机 · TODi18n" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;死亡打字机 · TODi18n&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>多语言打字射击原生移植</sup><br>
-<sup><a href="https://github.com/todi18n/TODi18n">源码</a> · <a href="games/the-typing-of-the-dead-todi18n.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/thumbs/fable-2-steam-deck-darokk.jpg" alt="神鬼寓言 II · Steam Deck 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;神鬼寓言 II · Steam Deck 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Xbox 360 RPG 移植到掌机</sup><br>
-<sup><a href="https://github.com/darokk/Fable-2-Recomp">源码</a> · <a href="games/fable-2-steam-deck-darokk.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1231,7 +1221,7 @@
 
 ## 模拟、经营与建造
 
-13 款游戏
+14 款游戏
 
 <table>
 <tr>
@@ -1321,7 +1311,12 @@
 <sup>C++/SDL3 重建，支持 Windows</sup><br>
 <sup><a href="https://github.com/BockwurstWilly/HolidayIsland-SourcePort">源码</a> · <a href="games/holiday-island-port.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/thumbs/simearth-touch.jpg" alt="模拟地球 · SimEarth Touch" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;模拟地球 · SimEarth Touch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>地球模拟重实现，支持触屏</sup><br>
+<sup><a href="https://github.com/olivergrosche/simearth-port">源码</a> · <a href="games/simearth-touch.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
