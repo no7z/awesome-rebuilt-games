@@ -4,25 +4,30 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>248</b> games · <b>13</b> genres</p>
+<p align="center"><b>250</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 34 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 35 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 34 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 37 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-19)
+## Today’s additions (2026-12-20)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/thumbs/simearth-touch.jpg" alt="SimEarth · SimEarth Touch" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/olivergrosche/simearth-port/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SimEarth · SimEarth Touch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Reimplementation for Windows and Android</sup><br>
-<sup><a href="https://github.com/olivergrosche/simearth-port">Source</a> · <a href="games/simearth-touch.md">Details</a></sup>
+<a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/thumbs/twisted-metal-2-opentm2.jpg" alt="Twisted Metal 2 · OpenTM2" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twisted Metal 2 · OpenTM2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native desktop port of the PS1 car battler</sup><br>
+<sup><a href="https://github.com/Tokatta007/OpenTM2">Source</a> · <a href="games/twisted-metal-2-opentm2.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="FlatOut &amp; FlatOut 2 · Mac Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FlatOut &amp; FlatOut 2 · Mac Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Two Xbox demolition racers rebuilt for Mac</sup><br>
+<sup><a href="https://github.com/sanyokkua/flatout-xbox-port">Source</a> · <a href="games/flatout-xbox-mac.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1325,7 +1330,7 @@
 
 ## Racing & driving
 
-35 games
+37 games
 
 <table>
 <tr>
@@ -1442,13 +1447,19 @@
 <sup><a href="https://github.com/RetroPortingToolKit/FZeroSNESRecomp">Source</a> · <a href="games/fzero-forever.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/thumbs/twisted-metal-2-opentm2.jpg" alt="Twisted Metal 2 · OpenTM2" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twisted Metal 2 · OpenTM2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Native desktop port of the PS1 car battler</sup><br>
+<sup><a href="https://github.com/Tokatta007/OpenTM2">Source</a> · <a href="games/twisted-metal-2-opentm2.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/thumbs/spirited-drive.jpg" alt="The Need for Speed Special Edition · Spirited Drive" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Need for Speed Special Edition · Spirited Drive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>C reimplementation for Windows, macOS and Linux</sup><br>
 <sup><a href="https://github.com/BytesNRust/spirited-drive">Source</a> · <a href="games/spirited-drive.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="assets/thumbs/stunts-hd.jpg" alt="Stunts HD" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/mr-finster/stunts-hd/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stunts HD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1461,14 +1472,14 @@
 <sup>PC version recompiled for Windows, PS3, PS Vita</sup><br>
 <sup><a href="https://github.com/Buyukcaglar/NFS3">Source</a> · <a href="games/need-for-speed-iii-hot-pursuit-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/thumbs/f1-ce-recomp.jpg" alt="Formula One Championship Edition · F1 CE Recomp" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/mauricristiano95-hub/F1_CE_PS3/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Formula One Championship Edition · F1 CE Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Windows recompilation featuring Quick Race</sup><br>
 <sup><a href="https://github.com/mauricristiano95-hub/F1_CE_PS3">Source</a> · <a href="games/f1-ce-recomp.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="assets/thumbs/speedbreaker-carbon.jpg" alt="Need for Speed: Carbon · SpeedBreaker Carbon" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Carbon · SpeedBreaker Carbon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1481,14 +1492,14 @@
 <sup>PS2 static recompilation for Windows</sup><br>
 <sup><a href="https://github.com/TheBozos/TMB_Recomp">Source</a> · <a href="games/tmb-bozos.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/thumbs/gran-turismo-4-regpu.jpg" alt="Gran Turismo 4 · ReGPU" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/blob/53473109a8a696d5dafd3072e9050ff00a8879d1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gran Turismo 4 · ReGPU&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS2 decompilation-based port for Windows</sup><br>
 <sup><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU">Source</a> · <a href="games/gran-turismo-4-regpu.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/thumbs/need-for-speed-hot-pursuit-2-web-build.jpg" alt="Need for Speed: Hot Pursuit 2 · Local web build" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/vitorinii/nfshp2-web/blob/e69a279da9044456982786c3bc7536bb230d5711/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Hot Pursuit 2 · Local web build&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1501,14 +1512,14 @@
 <sup>N64 static recompilation, native and WebGPU</sup><br>
 <sup><a href="https://github.com/n64hub/rush-2049-recomp">Source</a> · <a href="games/rush2049.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="assets/thumbs/kirby-air-ride.jpg" alt="Kirby Air Ride · Recompiled" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kirby Air Ride · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Windows recompilation of the GameCube game</sup><br>
 <sup><a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled">Source</a> · <a href="games/kirby-air-ride.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/thumbs/muppet-racemania.jpg" alt="Muppet RaceMania · Recompiled" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Muppet RaceMania · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1521,14 +1532,14 @@
 <sup>Decompilation-based enhanced port for Linux</sup><br>
 <sup><a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP">Source</a> · <a href="games/stunt-race-fx-mabec.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/thumbs/mc3-web.jpg" alt="Midnight Club 3: DUB Edition Remix · mc3-web" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Club 3: DUB Edition Remix · mc3-web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox version recompiled for the browser</sup><br>
 <sup><a href="https://github.com/LeandroDettmer/mc3-web">Source</a> · <a href="games/mc3-web.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1541,14 +1552,14 @@
 <sup>Wii U recompilation for Apple Silicon Macs</sup><br>
 <sup><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen">Source</a> · <a href="games/need-for-speed-most-wanted-u-zen.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/thumbs/ctr-high-octane.jpg" alt="Crash Team Racing · High Octane" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Team Racing · High Octane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WASM browser port built on reconstruction work</sup><br>
 <sup><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">Source</a> · <a href="games/ctr-high-octane.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/thumbs/goldenballoon.jpg" alt="Diddy Kong Racing · Golden Balloon" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diddy Kong Racing · Golden Balloon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1561,6 +1572,15 @@
 <sup>Native PC port with optional enhanced 3D view</sup><br>
 <sup><a href="https://github.com/missingno7/skyroads_definitive">Source</a> · <a href="games/skyroads-definitive.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="FlatOut &amp; FlatOut 2 · Mac Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FlatOut &amp; FlatOut 2 · Mac Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Two Xbox demolition racers rebuilt for Mac</sup><br>
+<sup><a href="https://github.com/sanyokkua/flatout-xbox-port">Source</a> · <a href="games/flatout-xbox-mac.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
