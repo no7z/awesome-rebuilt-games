@@ -4,30 +4,25 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>250</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>251</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 34 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 37 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 35 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 37 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-20）
+## 今日更新（2026-12-21）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/thumbs/twisted-metal-2-opentm2.jpg" alt="烈火战车 2 · OpenTM2" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;烈火战车 2 · OpenTM2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 车战移植到桌面平台</sup><br>
-<sup><a href="https://github.com/Tokatta007/OpenTM2">源码</a> · <a href="games/twisted-metal-2-opentm2.zh-CN.md">详情</a></sup>
+<a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/thumbs/valkyrie-profile-2-silmeria-vp2s.jpg" alt="北欧女神 2：希尔梅莉亚 · VP2S Recomp" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;北欧女神 2：希尔梅莉亚 · VP2S Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 角色扮演静态重编译到电脑</sup><br>
+<sup><a href="https://github.com/TheBozos/VP2S_Recomp">源码</a> · <a href="games/valkyrie-profile-2-silmeria-vp2s.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="横冲直撞 1 与 2 · Mac 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;横冲直撞 1 与 2 · Mac 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Xbox 碰撞竞速重编译到 Mac</sup><br>
-<sup><a href="https://github.com/sanyokkua/flatout-xbox-port">源码</a> · <a href="games/flatout-xbox-mac.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -848,7 +843,7 @@
 
 ## 角色扮演
 
-34 款游戏
+35 款游戏
 
 <table>
 <tr>
@@ -979,19 +974,25 @@
 <sup><a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp">源码</a> · <a href="games/dark-souls-ii-sotfs-android.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/thumbs/valkyrie-profile-2-silmeria-vp2s.jpg" alt="北欧女神 2：希尔梅莉亚 · VP2S Recomp" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;北欧女神 2：希尔梅莉亚 · VP2S Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 角色扮演静态重编译到电脑</sup><br>
+<sup><a href="https://github.com/TheBozos/VP2S_Recomp">源码</a> · <a href="games/valkyrie-profile-2-silmeria-vp2s.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="assets/thumbs/odin-sphere-pc.jpg" alt="奥丁领域：里普特拉西尔 · PC移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;奥丁领域：里普特拉西尔 · PC移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS4 版早期 PC 移植</sup><br>
 <sup><a href="https://github.com/saulob/odin-sphere-leifthrasir-pc">源码</a> · <a href="games/odin-sphere-pc.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/thumbs/fable-2-steam-deck-darokk.jpg" alt="神鬼寓言 II · Steam Deck 移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;神鬼寓言 II · Steam Deck 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 360 RPG 移植到掌机</sup><br>
 <sup><a href="https://github.com/darokk/Fable-2-Recomp">源码</a> · <a href="games/fable-2-steam-deck-darokk.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/thumbs/torchlight-rekindled.jpg" alt="火炬之光 · Rekindled" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;火炬之光 · Rekindled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1004,14 +1005,14 @@
 <sup>PS2 版的 Windows 移植，支持宽屏</sup><br>
 <sup><a href="https://github.com/Arch61s/Baroque-Decomp">源码</a> · <a href="games/baroque-native.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/thumbs/xenogears-project-exodus.jpg" alt="异度装甲 · Project Exodus" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;异度装甲 · Project Exodus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>以原版逻辑重建的跨平台移植</sup><br>
 <sup><a href="https://github.com/EtherAura/xenogears-pc">源码</a> · <a href="games/xenogears-project-exodus.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/thumbs/bakugan-battle-brawlers-ps3-recomp.jpg" alt="爆丸：战斗斗士 · PS3 重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;爆丸：战斗斗士 · PS3 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1024,14 +1025,14 @@
 <sup>PS3 版静态重编译至 Switch，预览版</sup><br>
 <sup><a href="https://github.com/plv890/dsouls-nx">源码</a> · <a href="games/dsouls-nx.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/thumbs/deus-ex-aerugo.jpg" alt="杀出重围 · Deus Ex Aerugo" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;杀出重围 · Deus Ex Aerugo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Rust 引擎重实现，支持宽屏</sup><br>
 <sup><a href="https://github.com/Rugaliz/Deus-Ex-Aerugo">源码</a> · <a href="games/deus-ex-aerugo.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/thumbs/ultima6.jpg" alt="Ultima VI：Amiga 版移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ultima VI：Amiga 版移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1044,14 +1045,14 @@
 <sup>Rust/WASM 浏览器原型，仅罗格营地</sup><br>
 <sup><a href="https://github.com/shpaw415/diablo2-wasm">源码</a> · <a href="games/diablo2-rust-wasm.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="assets/thumbs/legaia.jpg" alt="乐雅传说 · Legend of Legaia" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;乐雅传说 · Legend of Legaia&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>基于逆向记录的 Rust 引擎重实现</sup><br>
 <sup><a href="https://github.com/AndrewAltimit/legend-of-legaia-re">源码</a> · <a href="games/legaia.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/thumbs/sdlpal.jpg" alt="仙剑奇侠传 · SDLPal" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;仙剑奇侠传 · SDLPal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1064,21 +1065,20 @@
 <sup>基于公开源码的跨平台现代引擎</sup><br>
 <sup><a href="https://github.com/arx/ArxLibertatis">源码</a> · <a href="games/arx-libertatis.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="assets/thumbs/wow-shadowfang-slice.jpg" alt="魔兽世界：影牙城堡 · 单机演示" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;魔兽世界：影牙城堡 · 单机演示&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Godot 单场景重建，含 iOS 版</sup><br>
 <sup><a href="https://github.com/wubing733-prog/wow-mobile-ios">源码</a> · <a href="games/wow-shadowfang-slice.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="assets/thumbs/dicing-knight.jpg" alt="骰子骑士 · Dicing Knight原生重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;骰子骑士 · Dicing Knight原生重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WonderSwan 版早期 C11 重编译</sup><br>
 <sup><a href="https://github.com/aoxzh/dicing-knight-static-recomp">源码</a> · <a href="games/dicing-knight.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>

@@ -4,30 +4,25 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>250</b> games · <b>13</b> genres</p>
+<p align="center"><b>251</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 34 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 37 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 35 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 37 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-20)
+## Today’s additions (2026-12-21)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/thumbs/twisted-metal-2-opentm2.jpg" alt="Twisted Metal 2 · OpenTM2" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Tokatta007/OpenTM2/blob/main/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twisted Metal 2 · OpenTM2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Native desktop port of the PS1 car battler</sup><br>
-<sup><a href="https://github.com/Tokatta007/OpenTM2">Source</a> · <a href="games/twisted-metal-2-opentm2.md">Details</a></sup>
+<a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/thumbs/valkyrie-profile-2-silmeria-vp2s.jpg" alt="Valkyrie Profile 2: Silmeria · VP2S Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valkyrie Profile 2: Silmeria · VP2S Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 RPG recompiled for Windows and Linux</sup><br>
+<sup><a href="https://github.com/TheBozos/VP2S_Recomp">Source</a> · <a href="games/valkyrie-profile-2-silmeria-vp2s.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="FlatOut &amp; FlatOut 2 · Mac Port" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FlatOut &amp; FlatOut 2 · Mac Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Two Xbox demolition racers rebuilt for Mac</sup><br>
-<sup><a href="https://github.com/sanyokkua/flatout-xbox-port">Source</a> · <a href="games/flatout-xbox-mac.md">Details</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -848,7 +843,7 @@
 
 ## Role-playing
 
-34 games
+35 games
 
 <table>
 <tr>
@@ -979,19 +974,25 @@
 <sup><a href="https://github.com/Lazaer-YZY/ds2-sotfs-recomp">Source</a> · <a href="games/dark-souls-ii-sotfs-android.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/thumbs/valkyrie-profile-2-silmeria-vp2s.jpg" alt="Valkyrie Profile 2: Silmeria · VP2S Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valkyrie Profile 2: Silmeria · VP2S Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 RPG recompiled for Windows and Linux</sup><br>
+<sup><a href="https://github.com/TheBozos/VP2S_Recomp">Source</a> · <a href="games/valkyrie-profile-2-silmeria-vp2s.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="assets/thumbs/odin-sphere-pc.jpg" alt="Odin Sphere Leifthrasir · PC port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/saulob/odin-sphere-leifthrasir-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Odin Sphere Leifthrasir · PC port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Early PC port of the PS4 game</sup><br>
 <sup><a href="https://github.com/saulob/odin-sphere-leifthrasir-pc">Source</a> · <a href="games/odin-sphere-pc.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/thumbs/fable-2-steam-deck-darokk.jpg" alt="Fable II · Steam Deck port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/darokk/Fable-2-Recomp/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fable II · Steam Deck port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 360 RPG ported to Steam Deck</sup><br>
 <sup><a href="https://github.com/darokk/Fable-2-Recomp">Source</a> · <a href="games/fable-2-steam-deck-darokk.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/thumbs/torchlight-rekindled.jpg" alt="Torchlight · Rekindled" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Torchlight · Rekindled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1004,14 +1005,14 @@
 <sup>Windows port of the PS2 version</sup><br>
 <sup><a href="https://github.com/Arch61s/Baroque-Decomp">Source</a> · <a href="games/baroque-native.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/thumbs/xenogears-project-exodus.jpg" alt="Xenogears · Project Exodus" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Xenogears · Project Exodus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Cross-platform port based on original logic</sup><br>
 <sup><a href="https://github.com/EtherAura/xenogears-pc">Source</a> · <a href="games/xenogears-project-exodus.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/thumbs/bakugan-battle-brawlers-ps3-recomp.jpg" alt="Bakugan: Battle Brawlers · PS3 Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp/blob/v1.5.2.7/docs/BUILD_FROM_SOURCE.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bakugan: Battle Brawlers · PS3 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1024,14 +1025,14 @@
 <sup>PS3-to-Switch recompilation, tutorial preview</sup><br>
 <sup><a href="https://github.com/plv890/dsouls-nx">Source</a> · <a href="games/dsouls-nx.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/thumbs/deus-ex-aerugo.jpg" alt="Deus Ex · Aerugo" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Rugaliz/Deus-Ex-Aerugo/blob/d040bd013b41ea9431cc2d05880451d6297bf2c9/README.md#how-to-build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deus Ex · Aerugo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Rust engine rewrite for Windows and Linux</sup><br>
 <sup><a href="https://github.com/Rugaliz/Deus-Ex-Aerugo">Source</a> · <a href="games/deus-ex-aerugo.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/thumbs/ultima6.jpg" alt="Ultima VI — Amiga port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/2lab-ai/ultima6/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ultima VI — Amiga port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1044,14 +1045,14 @@
 <sup>Rust/WASM browser prototype of Rogue Encampment</sup><br>
 <sup><a href="https://github.com/shpaw415/diablo2-wasm">Source</a> · <a href="games/diablo2-rust-wasm.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="assets/thumbs/legaia.jpg" alt="Legend of Legaia" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/AndrewAltimit/legend-of-legaia-re/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Legend of Legaia&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Cross-platform Rust engine reimplementation</sup><br>
 <sup><a href="https://github.com/AndrewAltimit/legend-of-legaia-re">Source</a> · <a href="games/legaia.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/thumbs/sdlpal.jpg" alt="Sword and Fairy · SDLPal" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/sdlpal/sdlpal/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sword and Fairy · SDLPal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1064,21 +1065,20 @@
 <sup>Cross-platform engine from the published source</sup><br>
 <sup><a href="https://github.com/arx/ArxLibertatis">Source</a> · <a href="games/arx-libertatis.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="assets/thumbs/wow-shadowfang-slice.jpg" alt="WoW: Shadowfang Keep · Standalone slice" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/wubing733-prog/wow-mobile-ios/blob/main/docs/IOS-BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WoW: Shadowfang Keep · Standalone slice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Godot single-scene rebuild for Windows and iOS</sup><br>
 <sup><a href="https://github.com/wubing733-prog/wow-mobile-ios">Source</a> · <a href="games/wow-shadowfang-slice.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="assets/thumbs/dicing-knight.jpg" alt="Dicing Knight. · Native recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/aoxzh/dicing-knight-static-recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dicing Knight. · Native recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Early C11 recompilation of the WonderSwan game</sup><br>
 <sup><a href="https://github.com/aoxzh/dicing-knight-static-recomp">Source</a> · <a href="games/dicing-knight.md">Details</a></sup>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
