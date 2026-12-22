@@ -4,25 +4,30 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>251</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>253</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 35 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 37 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 49 · <a href="#genre-role-playing">角色扮演</a> 35 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 39 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-21）
+## 今日更新（2026-12-22）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/thumbs/valkyrie-profile-2-silmeria-vp2s.jpg" alt="北欧女神 2：希尔梅莉亚 · VP2S Recomp" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;北欧女神 2：希尔梅莉亚 · VP2S Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 角色扮演静态重编译到电脑</sup><br>
-<sup><a href="https://github.com/TheBozos/VP2S_Recomp">源码</a> · <a href="games/valkyrie-profile-2-silmeria-vp2s.zh-CN.md">详情</a></sup>
+<a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-high-stakes-recomp.jpg" alt="极品飞车 4：孤注一掷" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 4：孤注一掷&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC 竞速重编译到电脑及主机</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfs4">源码</a> · <a href="games/need-for-speed-high-stakes-recomp.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="极品飞车 5：保时捷之旅" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 5：保时捷之旅&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC 竞速重编译到电脑及主机</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfspu">源码</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1330,7 +1335,7 @@
 
 ## 赛车与驾驶
 
-37 款游戏
+39 款游戏
 
 <table>
 <tr>
@@ -1535,11 +1540,25 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-high-stakes-recomp.jpg" alt="极品飞车 4：孤注一掷" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 4：孤注一掷&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC 竞速重编译到电脑及主机</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfs4">源码</a> · <a href="games/need-for-speed-high-stakes-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="极品飞车 5：保时捷之旅" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 5：保时捷之旅&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC 竞速重编译到电脑及主机</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfspu">源码</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/thumbs/mc3-web.jpg" alt="午夜俱乐部3：DUB版Remix · mc3-web" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;午夜俱乐部3：DUB版Remix · mc3-web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 版的浏览器重编译</sup><br>
 <sup><a href="https://github.com/LeandroDettmer/mc3-web">源码</a> · <a href="games/mc3-web.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1552,14 +1571,14 @@
 <sup>Wii U 版重编译为 Mac 应用</sup><br>
 <sup><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen">源码</a> · <a href="games/need-for-speed-most-wanted-u-zen.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/thumbs/ctr-high-octane.jpg" alt="古惑狼赛车 · High Octane" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;古惑狼赛车 · High Octane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>基于重建成果的 WASM 浏览器移植</sup><br>
 <sup><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">源码</a> · <a href="games/ctr-high-octane.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/thumbs/goldenballoon.jpg" alt="迪迪金刚赛车 · Golden Balloon" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;迪迪金刚赛车 · Golden Balloon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1572,16 +1591,12 @@
 <sup>PC 原生移植，可选增强 3D 画面</sup><br>
 <sup><a href="https://github.com/missingno7/skyroads_definitive">源码</a> · <a href="games/skyroads-definitive.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="横冲直撞 1 与 2 · Mac 移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;横冲直撞 1 与 2 · Mac 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 碰撞竞速重编译到 Mac</sup><br>
 <sup><a href="https://github.com/sanyokkua/flatout-xbox-port">源码</a> · <a href="games/flatout-xbox-mac.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 

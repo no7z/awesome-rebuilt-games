@@ -4,25 +4,30 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>251</b> games · <b>13</b> genres</p>
+<p align="center"><b>253</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 35 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 37 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 49 · <a href="#genre-role-playing">Role-playing</a> 35 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 39 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-21)
+## Today’s additions (2026-12-22)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/thumbs/valkyrie-profile-2-silmeria-vp2s.jpg" alt="Valkyrie Profile 2: Silmeria · VP2S Recomp" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/TheBozos/VP2S_Recomp/blob/main/README.md#play-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valkyrie Profile 2: Silmeria · VP2S Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 RPG recompiled for Windows and Linux</sup><br>
-<sup><a href="https://github.com/TheBozos/VP2S_Recomp">Source</a> · <a href="games/valkyrie-profile-2-silmeria-vp2s.md">Details</a></sup>
+<a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-high-stakes-recomp.jpg" alt="Need for Speed: High Stakes" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: High Stakes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfs4">Source</a> · <a href="games/need-for-speed-high-stakes-recomp.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="Need for Speed: Porsche Unleashed" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Porsche Unleashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfspu">Source</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1330,7 +1335,7 @@
 
 ## Racing & driving
 
-37 games
+39 games
 
 <table>
 <tr>
@@ -1535,11 +1540,25 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-high-stakes-recomp.jpg" alt="Need for Speed: High Stakes" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: High Stakes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfs4">Source</a> · <a href="games/need-for-speed-high-stakes-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="Need for Speed: Porsche Unleashed" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Porsche Unleashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
+<sup><a href="https://github.com/Buyukcaglar/nfspu">Source</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/thumbs/mc3-web.jpg" alt="Midnight Club 3: DUB Edition Remix · mc3-web" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Club 3: DUB Edition Remix · mc3-web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox version recompiled for the browser</sup><br>
 <sup><a href="https://github.com/LeandroDettmer/mc3-web">Source</a> · <a href="games/mc3-web.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/thumbs/fast-fusion-fzfr.jpg" alt="FAST Fusion · FZFr" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Mcm190/FZFr/blob/v1.0.0/docs/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FAST Fusion · FZFr&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1552,14 +1571,14 @@
 <sup>Wii U recompilation for Apple Silicon Macs</sup><br>
 <sup><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen">Source</a> · <a href="games/need-for-speed-most-wanted-u-zen.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/thumbs/ctr-high-octane.jpg" alt="Crash Team Racing · High Octane" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Team Racing · High Octane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WASM browser port built on reconstruction work</sup><br>
 <sup><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">Source</a> · <a href="games/ctr-high-octane.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/thumbs/goldenballoon.jpg" alt="Diddy Kong Racing · Golden Balloon" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diddy Kong Racing · Golden Balloon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1572,16 +1591,12 @@
 <sup>Native PC port with optional enhanced 3D view</sup><br>
 <sup><a href="https://github.com/missingno7/skyroads_definitive">Source</a> · <a href="games/skyroads-definitive.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="FlatOut &amp; FlatOut 2 · Mac Port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FlatOut &amp; FlatOut 2 · Mac Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Two Xbox demolition racers rebuilt for Mac</sup><br>
 <sup><a href="https://github.com/sanyokkua/flatout-xbox-port">Source</a> · <a href="games/flatout-xbox-mac.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
