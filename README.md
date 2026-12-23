@@ -4,43 +4,43 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>255</b> games · <b>13</b> genres</p>
+<p align="center"><b>259</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 45 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 35 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 40 · <a href="#genre-fighting">Fighting</a> 8 · <a href="#genre-sports">Sports</a> 6 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 47 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 35 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 40 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-22)
+## Today’s additions (2026-12-23)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/thumbs/project-igi-reversed.jpg" alt="Project I.G.I. · Reversed" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project I.G.I. · Reversed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Hybrid C11 reconstruction; macOS alpha</sup><br>
-<sup><a href="https://github.com/heaven-hm/project-igi-reversed">Source</a> · <a href="games/project-igi-reversed.md">Details</a></sup>
+<a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/thumbs/zangeki-no-reginleiv-reslashed.jpg" alt="Zangeki no Reginleiv: ReSlashed" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zangeki no Reginleiv: ReSlashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii action game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed">Source</a> · <a href="games/zangeki-no-reginleiv-reslashed.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/PipeKnight/drig-race-driver/blob/v0.1.3/README.md#developers-building-from-source"><img src="assets/thumbs/drig-race-driver.jpg" alt="Race Driver: GRID · DRIG" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/PipeKnight/drig-race-driver/blob/v0.1.3/README.md#developers-building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Race Driver: GRID · DRIG&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>GRID engine rebuilt for desktop and Android</sup><br>
-<sup><a href="https://github.com/PipeKnight/drig-race-driver">Source</a> · <a href="games/drig-race-driver.md">Details</a></sup>
+<a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/crimson-skies-high-road-to-revenge-ps5.jpg" alt="Crimson Skies: High Road to Revenge · PS5" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crimson Skies: High Road to Revenge · PS5&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox aerial action recompiled for PS5</sup><br>
+<sup><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5">Source</a> · <a href="games/crimson-skies-high-road-to-revenge-ps5.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-high-stakes-recomp.jpg" alt="Need for Speed: High Stakes" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: High Stakes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
-<sup><a href="https://github.com/Buyukcaglar/nfs4">Source</a> · <a href="games/need-for-speed-high-stakes-recomp.md">Details</a></sup>
+<a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/project-justice-recompiled.jpg" alt="Project Justice Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project Justice Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Dreamcast fighter recompiled for desktop</sup><br>
+<sup><a href="https://github.com/Mcm190/ProjectJusticeRecomp">Source</a> · <a href="games/project-justice-recompiled.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="Need for Speed: Porsche Unleashed" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Porsche Unleashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
-<sup><a href="https://github.com/Buyukcaglar/nfspu">Source</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.md">Details</a></sup>
+<a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/thumbs/fifa-07-xbox360-pc-recomp.jpg" alt="FIFA 07 · Xbox 360 PC Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FIFA 07 · Xbox 360 PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 football game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/ChunchunQ/fifa07-pc">Source</a> · <a href="games/fifa-07-xbox360-pc-recomp.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -51,7 +51,7 @@
 
 ## Action & adventure
 
-45 games
+47 games
 
 <table>
 <tr>
@@ -316,6 +316,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/thumbs/zangeki-no-reginleiv-reslashed.jpg" alt="Zangeki no Reginleiv: ReSlashed" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zangeki no Reginleiv: ReSlashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii action game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed">Source</a> · <a href="games/zangeki-no-reginleiv-reslashed.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="assets/thumbs/alice-web.jpg" alt="American McGee’s Alice · Alice Web" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;American McGee’s Alice · Alice Web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Browser build of a Rust engine reimplementation</sup><br>
@@ -327,20 +333,28 @@
 <sup>XBLA Prince of Persia recompiled for Windows</sup><br>
 <sup><a href="https://github.com/retrogameworld/PoPClassic-Recomp">Source</a> · <a href="games/prince-of-persia-classic-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/crimson-skies-high-road-to-revenge-ps5.jpg" alt="Crimson Skies: High Road to Revenge · PS5" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crimson Skies: High Road to Revenge · PS5&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox aerial action recompiled for PS5</sup><br>
+<sup><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5">Source</a> · <a href="games/crimson-skies-high-road-to-revenge-ps5.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/zelda-web.jpg" alt="The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WebGPU browser fork of the static recompilation</sup><br>
 <sup><a href="https://github.com/n64hub/Zelda64Recomp-web">Source</a> · <a href="games/zelda-web.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/thumbs/day-of-the-viper-3d.jpg" alt="Day of the Viper 3D" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Day of the Viper 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>DOS maze rebuilt for Windows and Android</sup><br>
 <sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">Source</a> · <a href="games/day-of-the-viper-3d.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="The Punisher · Mega Drive to Xbox 360" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Punisher · Mega Drive to Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -353,6 +367,7 @@
 <sup>PS2 brawler recompiled for Windows</sup><br>
 <sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">Source</a> · <a href="games/the-bouncer-recompiled.md">Details</a></sup>
 </td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1500,8 +1515,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-iii-hot-pursuit-recomp.jpg" alt="Need for Speed III: Hot Pursuit" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed III: Hot Pursuit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.7/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-iii-hot-pursuit-recomp.jpg" alt="Need for Speed III: Hot Pursuit" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.7/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed III: Hot Pursuit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PC version recompiled for Windows, PS3, PS Vita</sup><br>
 <sup><a href="https://github.com/Buyukcaglar/NFS3">Source</a> · <a href="games/need-for-speed-iii-hot-pursuit-recomp.md">Details</a></sup>
 </td>
@@ -1634,7 +1649,7 @@
 
 ## Fighting
 
-8 games
+9 games
 
 <table>
 <tr>
@@ -1685,12 +1700,17 @@
 <sup><a href="https://github.com/josiahg2502-glitch/Smash4PC">Source</a> · <a href="games/smash4pc.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/project-justice-recompiled.jpg" alt="Project Justice Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project Justice Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Dreamcast fighter recompiled for desktop</sup><br>
+<sup><a href="https://github.com/Mcm190/ProjectJusticeRecomp">Source</a> · <a href="games/project-justice-recompiled.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/thumbs/fightin-spirit-cd32.jpg" alt="Fightin’ Spirit · CD32 port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fightin’ Spirit · CD32 port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>CD32 fighting game port for Windows and Linux</sup><br>
 <sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">Source</a> · <a href="games/fightin-spirit-cd32.md">Details</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1698,7 +1718,7 @@
 
 ## Sports
 
-6 games
+7 games
 
 <table>
 <tr>
@@ -1740,6 +1760,16 @@
 <sup>Decompilation-based port for PS Vita</sup><br>
 <sup><a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita">Source</a> · <a href="games/strikers-charged-vita.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/thumbs/fifa-07-xbox360-pc-recomp.jpg" alt="FIFA 07 · Xbox 360 PC Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FIFA 07 · Xbox 360 PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 football game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/ChunchunQ/fifa07-pc">Source</a> · <a href="games/fifa-07-xbox360-pc-recomp.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

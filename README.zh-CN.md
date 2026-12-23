@@ -4,43 +4,43 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>255</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>259</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 45 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 50 · <a href="#genre-role-playing">角色扮演</a> 35 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 40 · <a href="#genre-fighting">格斗</a> 8 · <a href="#genre-sports">体育</a> 6 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 47 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 50 · <a href="#genre-role-playing">角色扮演</a> 35 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 40 · <a href="#genre-fighting">格斗</a> 9 · <a href="#genre-sports">体育</a> 7 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-22）
+## 今日更新（2026-12-23）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/thumbs/project-igi-reversed.jpg" alt="秘密潜入 · Project I.G.I. Reversed" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;秘密潜入 · Project I.G.I. Reversed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>C11 混合重建，Mac Alpha</sup><br>
-<sup><a href="https://github.com/heaven-hm/project-igi-reversed">源码</a> · <a href="games/project-igi-reversed.zh-CN.md">详情</a></sup>
+<a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/thumbs/zangeki-no-reginleiv-reslashed.jpg" alt="斩击的女武神 · ReSlashed" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斩击的女武神 · ReSlashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii 动作游戏静态重编译至 Windows</sup><br>
+<sup><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed">源码</a> · <a href="games/zangeki-no-reginleiv-reslashed.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/PipeKnight/drig-race-driver/blob/v0.1.3/README.md#developers-building-from-source"><img src="assets/thumbs/drig-race-driver.jpg" alt="超级房车赛：起点 · DRIG" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/PipeKnight/drig-race-driver/blob/v0.1.3/README.md#developers-building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超级房车赛：起点 · DRIG&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>原生引擎重实现，支持电脑与安卓</sup><br>
-<sup><a href="https://github.com/PipeKnight/drig-race-driver">源码</a> · <a href="games/drig-race-driver.zh-CN.md">详情</a></sup>
+<a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/crimson-skies-high-road-to-revenge-ps5.jpg" alt="赤色天空：复仇之路 · PS5 移植" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;赤色天空：复仇之路 · PS5 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 空战游戏原生移植 PS5</sup><br>
+<sup><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5">源码</a> · <a href="games/crimson-skies-high-road-to-revenge-ps5.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-high-stakes-recomp.jpg" alt="极品飞车 4：孤注一掷" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Buyukcaglar/nfs4/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 4：孤注一掷&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PC 竞速重编译到电脑及主机</sup><br>
-<sup><a href="https://github.com/Buyukcaglar/nfs4">源码</a> · <a href="games/need-for-speed-high-stakes-recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/project-justice-recompiled.jpg" alt="私立正义学园 2 · Project Justice" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;私立正义学园 2 · Project Justice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Dreamcast 格斗重编译至电脑</sup><br>
+<sup><a href="https://github.com/Mcm190/ProjectJusticeRecomp">源码</a> · <a href="games/project-justice-recompiled.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="极品飞车 5：保时捷之旅" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 5：保时捷之旅&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PC 竞速重编译到电脑及主机</sup><br>
-<sup><a href="https://github.com/Buyukcaglar/nfspu">源码</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/thumbs/fifa-07-xbox360-pc-recomp.jpg" alt="FIFA 07 · Xbox 360 PC 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FIFA 07 · Xbox 360 PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 足球重编译至 PC</sup><br>
+<sup><a href="https://github.com/ChunchunQ/fifa07-pc">源码</a> · <a href="games/fifa-07-xbox360-pc-recomp.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -51,7 +51,7 @@
 
 ## 动作与冒险
 
-45 款游戏
+47 款游戏
 
 <table>
 <tr>
@@ -316,6 +316,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/thumbs/zangeki-no-reginleiv-reslashed.jpg" alt="斩击的女武神 · ReSlashed" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed/blob/v0.2.0/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斩击的女武神 · ReSlashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii 动作游戏静态重编译至 Windows</sup><br>
+<sup><a href="https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed">源码</a> · <a href="games/zangeki-no-reginleiv-reslashed.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="assets/thumbs/alice-web.jpg" alt="爱丽丝梦游魔境2000 · Alice Web" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/yselimarslan98-dot/alice-web/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;爱丽丝梦游魔境2000 · Alice Web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Rust 重实现引擎的浏览器版</sup><br>
@@ -327,20 +333,28 @@
 <sup>XBLA 经典版重编译到 Windows</sup><br>
 <sup><a href="https://github.com/retrogameworld/PoPClassic-Recomp">源码</a> · <a href="games/prince-of-persia-classic-recomp.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/crimson-skies-high-road-to-revenge-ps5.jpg" alt="赤色天空：复仇之路 · PS5 移植" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;赤色天空：复仇之路 · PS5 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 空战游戏原生移植 PS5</sup><br>
+<sup><a href="https://github.com/thesmokesession-bit/crimsonskies-ps5">源码</a> · <a href="games/crimson-skies-high-road-to-revenge-ps5.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/zelda-web.jpg" alt="塞尔达传说：姆吉拉的假面 · n64hub网页版" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;塞尔达传说：姆吉拉的假面 · n64hub网页版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>静态重编译版的 WebGPU 网页移植</sup><br>
 <sup><a href="https://github.com/n64hub/Zelda64Recomp-web">源码</a> · <a href="games/zelda-web.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/thumbs/day-of-the-viper-3d.jpg" alt="Day of the Viper 3D" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/olivergrosche/day-of-the-viper-3d/blob/v1.1.1/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Day of the Viper 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>DOS 迷宫重建到电脑和安卓</sup><br>
 <sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">源码</a> · <a href="games/day-of-the-viper-3d.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="惩罚者 · Mega Drive 版移植到 Xbox 360" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;惩罚者 · Mega Drive 版移植到 Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -353,6 +367,7 @@
 <sup>PS2 格斗动作游戏重编译到 PC</sup><br>
 <sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">源码</a> · <a href="games/the-bouncer-recompiled.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1500,8 +1515,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-iii-hot-pursuit-recomp.jpg" alt="极品飞车 III：热力追踪" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.1/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 III：热力追踪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.7/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-iii-hot-pursuit-recomp.jpg" alt="极品飞车 III：热力追踪" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Buyukcaglar/NFS3/blob/v1.3.7/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;极品飞车 III：热力追踪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>重编译至 PC、PS3 与 PS Vita</sup><br>
 <sup><a href="https://github.com/Buyukcaglar/NFS3">源码</a> · <a href="games/need-for-speed-iii-hot-pursuit-recomp.zh-CN.md">详情</a></sup>
 </td>
@@ -1634,7 +1649,7 @@
 
 ## 格斗
 
-8 款游戏
+9 款游戏
 
 <table>
 <tr>
@@ -1685,12 +1700,17 @@
 <sup><a href="https://github.com/josiahg2502-glitch/Smash4PC">源码</a> · <a href="games/smash4pc.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/thumbs/project-justice-recompiled.jpg" alt="私立正义学园 2 · Project Justice" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Mcm190/ProjectJusticeRecomp/blob/v1.0.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;私立正义学园 2 · Project Justice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Dreamcast 格斗重编译至电脑</sup><br>
+<sup><a href="https://github.com/Mcm190/ProjectJusticeRecomp">源码</a> · <a href="games/project-justice-recompiled.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/thumbs/fightin-spirit-cd32.jpg" alt="Fightin’ Spirit · CD32 移植" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze/blob/v1.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fightin’ Spirit · CD32 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>CD32 格斗游戏移植到 PC</sup><br>
 <sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">源码</a> · <a href="games/fightin-spirit-cd32.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1698,7 +1718,7 @@
 
 ## 体育
 
-6 款游戏
+7 款游戏
 
 <table>
 <tr>
@@ -1740,6 +1760,16 @@
 <sup>基于反编译的 PS Vita 移植</sup><br>
 <sup><a href="https://github.com/CBOC-Vita-Lab/strikers-charged-vita">源码</a> · <a href="games/strikers-charged-vita.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/thumbs/fifa-07-xbox360-pc-recomp.jpg" alt="FIFA 07 · Xbox 360 PC 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/ChunchunQ/fifa07-pc/blob/v2026.12.22.1704/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FIFA 07 · Xbox 360 PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox 360 足球重编译至 PC</sup><br>
+<sup><a href="https://github.com/ChunchunQ/fifa07-pc">源码</a> · <a href="games/fifa-07-xbox360-pc-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
