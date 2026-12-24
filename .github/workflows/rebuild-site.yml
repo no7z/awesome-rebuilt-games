@@ -1,0 +1,29 @@
+# https://games.no7z.com is built from this list. Every push here asks Vercel to build and publish the site
+# again, so a new game shows up there a minute or two later. The site also rebuilds itself once a day.
+name: Rebuild site
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '.github/**'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    # Forks have no deploy hook, so the job only runs in the original repository.
+    if: github.repository_owner == 'no7z'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ask Vercel to publish again
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::The VERCEL_DEPLOY_HOOK secret is not set in this repository."
+            exit 1
+          fi
+          curl --fail --silent --show-error --max-time 30 -X POST "$HOOK" > /dev/null
