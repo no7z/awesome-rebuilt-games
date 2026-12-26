@@ -4,56 +4,46 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>265</b> games · <b>13</b> genres</p>
+<p align="center"><b>269</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 49 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 38 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 41 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 52 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 38 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 41 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-24)
+## Today’s additions (2026-12-26)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/nikita-crt/CyborgKitty/blob/v0.3.3/README.md#building-from-source"><img src="assets/thumbs/rengoku-ii-cyborg-kitty.jpg" alt="Rengoku II · Cyborg Kitty" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/nikita-crt/CyborgKitty/blob/v0.3.3/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rengoku II · Cyborg Kitty&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PSP action RPG recompiled for Linux</sup><br>
-<sup><a href="https://github.com/nikita-crt/CyborgKitty">Source</a> · <a href="games/rengoku-ii-cyborg-kitty.md">Details</a></sup>
+<a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/thumbs/resident-evil-outbreak-enhanced.jpg" alt="Resident Evil Outbreak · Enhanced" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Resident Evil Outbreak · Enhanced&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 survival horror enhanced PC recompilation</sup><br>
+<sup><a href="https://github.com/slurrps-mcgee/reo">Source</a> · <a href="games/resident-evil-outbreak-enhanced.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/nikita-crt/SpookyCerberus/blob/v0.2.0/README.md#building-from-source"><img src="assets/thumbs/lego-harry-potter-spooky-cerberus.jpg" alt="LEGO Harry Potter: Years 1–4 · Spooky Cerberus" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/nikita-crt/SpookyCerberus/blob/v0.2.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LEGO Harry Potter: Years 1–4 · Spooky Cerberus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PSP LEGO adventure recompiled for Linux</sup><br>
-<sup><a href="https://github.com/nikita-crt/SpookyCerberus">Source</a> · <a href="games/lego-harry-potter-spooky-cerberus.md">Details</a></sup>
+<a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/thumbs/men-in-black-recomp.jpg" alt="Men in Black: The Game · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Men in Black: The Game · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>1997 PC game recompiled for Linux and Windows</sup><br>
+<sup><a href="https://github.com/CodaLilitari/mib-recomp">Source</a> · <a href="games/men-in-black-recomp.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/LostMystic/u8-ether-gate/blob/v0.28.6/README.md#running-it"><img src="assets/thumbs/u8-ether-gate.jpg" alt="Ultima VIII: Pagan · U8 Ether Gate" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/LostMystic/u8-ether-gate/blob/v0.28.6/README.md#running-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ultima VIII: Pagan · U8 Ether Gate&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Engine reimplementation for Linux and web</sup><br>
-<sup><a href="https://github.com/LostMystic/u8-ether-gate">Source</a> · <a href="games/u8-ether-gate.md">Details</a></sup>
+<a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/thumbs/silent-hill-shattered-memories-pc.jpg" alt="Silent Hill: Shattered Memories · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill: Shattered Memories · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii horror game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/VictorMarcinschi/ShatteredMemories">Source</a> · <a href="games/silent-hill-shattered-memories-pc.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/v1.0.0/README.md#installing-windows"><img src="assets/thumbs/breath-of-fire-iv-yorae.jpg" alt="Breath of Fire IV · Yorae Project" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/v1.0.0/README.md#installing-windows"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Breath of Fire IV · Yorae Project&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 RPG recompiled for desktop</sup><br>
-<sup><a href="https://github.com/richenberg/yorae-breath-of-fire-iv-recomp">Source</a> · <a href="games/breath-of-fire-iv-yorae.md">Details</a></sup>
+<a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/thumbs/kof-xi-united.jpg" alt="The King of Fighters XI · United" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The King of Fighters XI · United&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 and arcade KOF XI native Windows port</sup><br>
+<sup><a href="https://github.com/LetramChi/kofxi-united">Source</a> · <a href="games/kof-xi-united.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/caesarnothere/vk3g-recomp/blob/v0.1.1/README.md#how-to-install"><img src="assets/thumbs/valhalla-knights-3-gold-pc.jpg" alt="Valhalla Knights 3 GOLD · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/caesarnothere/vk3g-recomp/blob/v0.1.1/README.md#how-to-install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valhalla Knights 3 GOLD · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS Vita RPG recompiled for Windows</sup><br>
-<sup><a href="https://github.com/caesarnothere/vk3g-recomp">Source</a> · <a href="games/valhalla-knights-3-gold-pc.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/samuelMadureira23/lbp-karting-port/blob/v0.1.1-exp3/README.md#how-to-install"><img src="assets/thumbs/littlebigplanet-karting-pc.jpg" alt="LittleBigPlanet Karting · PC Port" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/samuelMadureira23/lbp-karting-port/blob/v0.1.1-exp3/README.md#how-to-install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LittleBigPlanet Karting · PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS3 kart racer recompiled for Windows</sup><br>
-<sup><a href="https://github.com/samuelMadureira23/lbp-karting-port">Source</a> · <a href="games/littlebigplanet-karting-pc.md">Details</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -61,7 +51,7 @@
 
 ## Action & adventure
 
-49 games
+52 games
 
 <table>
 <tr>
@@ -390,6 +380,26 @@
 <b><a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Bouncer · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS2 brawler recompiled for Windows</sup><br>
 <sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">Source</a> · <a href="games/the-bouncer-recompiled.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/thumbs/resident-evil-outbreak-enhanced.jpg" alt="Resident Evil Outbreak · Enhanced" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Resident Evil Outbreak · Enhanced&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 survival horror enhanced PC recompilation</sup><br>
+<sup><a href="https://github.com/slurrps-mcgee/reo">Source</a> · <a href="games/resident-evil-outbreak-enhanced.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/thumbs/men-in-black-recomp.jpg" alt="Men in Black: The Game · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Men in Black: The Game · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>1997 PC game recompiled for Linux and Windows</sup><br>
+<sup><a href="https://github.com/CodaLilitari/mib-recomp">Source</a> · <a href="games/men-in-black-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/thumbs/silent-hill-shattered-memories-pc.jpg" alt="Silent Hill: Shattered Memories · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill: Shattered Memories · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii horror game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/VictorMarcinschi/ShatteredMemories">Source</a> · <a href="games/silent-hill-shattered-memories-pc.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -1699,7 +1709,7 @@
 
 ## Fighting
 
-9 games
+10 games
 
 <table>
 <tr>
@@ -1761,6 +1771,16 @@
 <sup>CD32 fighting game port for Windows and Linux</sup><br>
 <sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">Source</a> · <a href="games/fightin-spirit-cd32.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/thumbs/kof-xi-united.jpg" alt="The King of Fighters XI · United" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The King of Fighters XI · United&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 and arcade KOF XI native Windows port</sup><br>
+<sup><a href="https://github.com/LetramChi/kofxi-united">Source</a> · <a href="games/kof-xi-united.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

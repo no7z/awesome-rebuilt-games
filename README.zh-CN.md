@@ -4,56 +4,46 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>265</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>269</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 49 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 50 · <a href="#genre-role-playing">角色扮演</a> 38 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 41 · <a href="#genre-fighting">格斗</a> 9 · <a href="#genre-sports">体育</a> 7 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 52 · <a href="#genre-platformer">平台跳跃</a> 23 · <a href="#genre-shooter">射击与弹幕</a> 50 · <a href="#genre-role-playing">角色扮演</a> 38 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 41 · <a href="#genre-fighting">格斗</a> 10 · <a href="#genre-sports">体育</a> 7 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 6 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-24）
+## 今日更新（2026-12-26）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/nikita-crt/CyborgKitty/blob/v0.3.3/README.md#building-from-source"><img src="assets/thumbs/rengoku-ii-cyborg-kitty.jpg" alt="炼狱 II · Cyborg Kitty" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/nikita-crt/CyborgKitty/blob/v0.3.3/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;炼狱 II · Cyborg Kitty&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PSP 动作角色扮演重编译至 Linux</sup><br>
-<sup><a href="https://github.com/nikita-crt/CyborgKitty">源码</a> · <a href="games/rengoku-ii-cyborg-kitty.zh-CN.md">详情</a></sup>
+<a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/thumbs/resident-evil-outbreak-enhanced.jpg" alt="生化危机：爆发 · Enhanced" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;生化危机：爆发 · Enhanced&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 生化危机重编译增强版</sup><br>
+<sup><a href="https://github.com/slurrps-mcgee/reo">源码</a> · <a href="games/resident-evil-outbreak-enhanced.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/nikita-crt/SpookyCerberus/blob/v0.2.0/README.md#building-from-source"><img src="assets/thumbs/lego-harry-potter-spooky-cerberus.jpg" alt="乐高哈利·波特：第 1–4 年 · Spooky Cerberus" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/nikita-crt/SpookyCerberus/blob/v0.2.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;乐高哈利·波特：第 1–4 年 · Spooky Cerberus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PSP 乐高冒险重编译至 Linux</sup><br>
-<sup><a href="https://github.com/nikita-crt/SpookyCerberus">源码</a> · <a href="games/lego-harry-potter-spooky-cerberus.zh-CN.md">详情</a></sup>
+<a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/thumbs/men-in-black-recomp.jpg" alt="黑衣人：游戏 · 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黑衣人：游戏 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>1997 PC 游戏重编译至电脑</sup><br>
+<sup><a href="https://github.com/CodaLilitari/mib-recomp">源码</a> · <a href="games/men-in-black-recomp.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/LostMystic/u8-ether-gate/blob/v0.28.6/README.md#running-it"><img src="assets/thumbs/u8-ether-gate.jpg" alt="创世纪 VIII：异教徒 · Ether Gate" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/LostMystic/u8-ether-gate/blob/v0.28.6/README.md#running-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;创世纪 VIII：异教徒 · Ether Gate&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>原作引擎重实现至 Linux 与网页</sup><br>
-<sup><a href="https://github.com/LostMystic/u8-ether-gate">源码</a> · <a href="games/u8-ether-gate.zh-CN.md">详情</a></sup>
+<a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/thumbs/silent-hill-shattered-memories-pc.jpg" alt="寂静岭：破碎的记忆 · PC 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;寂静岭：破碎的记忆 · PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii 寂静岭重编译至 Windows</sup><br>
+<sup><a href="https://github.com/VictorMarcinschi/ShatteredMemories">源码</a> · <a href="games/silent-hill-shattered-memories-pc.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/v1.0.0/README.md#installing-windows"><img src="assets/thumbs/breath-of-fire-iv-yorae.jpg" alt="龙战士 IV · Yorae Project" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/richenberg/yorae-breath-of-fire-iv-recomp/blob/v1.0.0/README.md#installing-windows"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;龙战士 IV · Yorae Project&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 角色扮演重编译至电脑</sup><br>
-<sup><a href="https://github.com/richenberg/yorae-breath-of-fire-iv-recomp">源码</a> · <a href="games/breath-of-fire-iv-yorae.zh-CN.md">详情</a></sup>
+<a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/thumbs/kof-xi-united.jpg" alt="拳皇 XI · United" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;拳皇 XI · United&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 与街机拳皇原生移植</sup><br>
+<sup><a href="https://github.com/LetramChi/kofxi-united">源码</a> · <a href="games/kof-xi-united.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/caesarnothere/vk3g-recomp/blob/v0.1.1/README.md#how-to-install"><img src="assets/thumbs/valhalla-knights-3-gold-pc.jpg" alt="瓦尔哈拉骑士 3 GOLD · PC 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/caesarnothere/vk3g-recomp/blob/v0.1.1/README.md#how-to-install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;瓦尔哈拉骑士 3 GOLD · PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS Vita RPG 重编译至电脑</sup><br>
-<sup><a href="https://github.com/caesarnothere/vk3g-recomp">源码</a> · <a href="games/valhalla-knights-3-gold-pc.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/samuelMadureira23/lbp-karting-port/blob/v0.1.1-exp3/README.md#how-to-install"><img src="assets/thumbs/littlebigplanet-karting-pc.jpg" alt="小小大星球卡丁车 · PC 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/samuelMadureira23/lbp-karting-port/blob/v0.1.1-exp3/README.md#how-to-install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;小小大星球卡丁车 · PC 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS3 卡丁车静态重编译至 Windows</sup><br>
-<sup><a href="https://github.com/samuelMadureira23/lbp-karting-port">源码</a> · <a href="games/littlebigplanet-karting-pc.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -61,7 +51,7 @@
 
 ## 动作与冒险
 
-49 款游戏
+52 款游戏
 
 <table>
 <tr>
@@ -390,6 +380,26 @@
 <b><a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;保镖 · The Bouncer Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS2 格斗动作游戏重编译到 PC</sup><br>
 <sup><a href="https://github.com/ZacheerKour/TheBouncerRecomp">源码</a> · <a href="games/the-bouncer-recompiled.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/thumbs/resident-evil-outbreak-enhanced.jpg" alt="生化危机：爆发 · Enhanced" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;生化危机：爆发 · Enhanced&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 生化危机重编译增强版</sup><br>
+<sup><a href="https://github.com/slurrps-mcgee/reo">源码</a> · <a href="games/resident-evil-outbreak-enhanced.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/thumbs/men-in-black-recomp.jpg" alt="黑衣人：游戏 · 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黑衣人：游戏 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>1997 PC 游戏重编译至电脑</sup><br>
+<sup><a href="https://github.com/CodaLilitari/mib-recomp">源码</a> · <a href="games/men-in-black-recomp.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/thumbs/silent-hill-shattered-memories-pc.jpg" alt="寂静岭：破碎的记忆 · PC 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;寂静岭：破碎的记忆 · PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Wii 寂静岭重编译至 Windows</sup><br>
+<sup><a href="https://github.com/VictorMarcinschi/ShatteredMemories">源码</a> · <a href="games/silent-hill-shattered-memories-pc.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -1699,7 +1709,7 @@
 
 ## 格斗
 
-9 款游戏
+10 款游戏
 
 <table>
 <tr>
@@ -1761,6 +1771,16 @@
 <sup>CD32 格斗游戏移植到 PC</sup><br>
 <sup><a href="https://github.com/kingpinzero/Fightin-Spirit-Perpetual-Craze">源码</a> · <a href="games/fightin-spirit-cd32.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/thumbs/kof-xi-united.jpg" alt="拳皇 XI · United" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;拳皇 XI · United&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS2 与街机拳皇原生移植</sup><br>
+<sup><a href="https://github.com/LetramChi/kofxi-united">源码</a> · <a href="games/kof-xi-united.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
