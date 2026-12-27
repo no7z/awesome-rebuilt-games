@@ -28,6 +28,7 @@ tmp/
 # Homepage screenshots (maintained by the local renderer).
 !/assets/screenshots/007-eon.jpg
 !/assets/screenshots/007-frwl-xbe.jpg
+!/assets/screenshots/a2-racer-ii.jpg
 !/assets/screenshots/aerofoil-entry.jpg
 !/assets/screenshots/alice-web.jpg
 !/assets/screenshots/aoe-free-remake.jpg
@@ -59,6 +60,8 @@ tmp/
 !/assets/screenshots/corsixth-corsixth.jpg
 !/assets/screenshots/cps2-recomp.png
 !/assets/screenshots/crash-bandicoot-2-online.jpg
+!/assets/screenshots/crash-bandicoot-3-recomp.jpg
+!/assets/screenshots/crash-bash-recomp.jpg
 !/assets/screenshots/crimson-skies-high-road-to-revenge-ps5.jpg
 !/assets/screenshots/crusader-no-regret-reimplementation.jpg
 !/assets/screenshots/ctr-high-octane.jpg
@@ -84,6 +87,7 @@ tmp/
 !/assets/screenshots/dune-dynasty.jpg
 !/assets/screenshots/dwasm-entry.jpg
 !/assets/screenshots/dx-ball.jpg
+!/assets/screenshots/f-zero-gx-pc.jpg
 !/assets/screenshots/f1-ce-recomp.jpg
 !/assets/screenshots/fable-2-steam-deck-darokk.jpg
 !/assets/screenshots/fallout-2-touch.jpg
@@ -99,8 +103,10 @@ tmp/
 !/assets/screenshots/god-of-war-chains-of-olympus-psp-web.jpg
 !/assets/screenshots/goldenballoon-entry.jpg
 !/assets/screenshots/goldeneye-jkdansereau.jpg
+!/assets/screenshots/gotcha-force-pc.jpg
 !/assets/screenshots/gow-native-pc.png
 !/assets/screenshots/gow2-santi.jpg
+!/assets/screenshots/gran-turismo-2-recomp.jpg
 !/assets/screenshots/gran-turismo-4-regpu.jpg
 !/assets/screenshots/grand-theft-auto-2-reg2.jpg
 !/assets/screenshots/gravity-rush2-pc.jpg
@@ -118,6 +124,7 @@ tmp/
 !/assets/screenshots/house-of-the-dead-local-web-recomp.png
 !/assets/screenshots/igi-re.jpg
 !/assets/screenshots/isle-launcher.jpg
+!/assets/screenshots/jet-grind-radio-recompiled.jpg
 !/assets/screenshots/julius.png
 !/assets/screenshots/k4zmu2a-spacecadetpinball.jpg
 !/assets/screenshots/kartpad.jpg
@@ -186,6 +193,7 @@ tmp/
 !/assets/screenshots/pyrrhus.jpg
 !/assets/screenshots/qwasm-entry.jpg
 !/assets/screenshots/qwasm2-entry.jpg
+!/assets/screenshots/rayman-ps1-recomp.jpg
 !/assets/screenshots/rekhcom.png
 !/assets/screenshots/rengoku-ii-cyborg-kitty.jpg
 !/assets/screenshots/resident-evil-outbreak-enhanced.jpg

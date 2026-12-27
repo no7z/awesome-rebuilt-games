@@ -4,45 +4,70 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>269</b> games · <b>13</b> genres</p>
+<p align="center"><b>277</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 52 · <a href="#genre-platformer">Platformers</a> 23 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 38 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 41 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 6 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 54 · <a href="#genre-platformer">Platformers</a> 25 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 38 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 44 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 7 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-26)
+## Today’s additions (2026-12-27)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/thumbs/resident-evil-outbreak-enhanced.jpg" alt="Resident Evil Outbreak · Enhanced" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/slurrps-mcgee/reo/blob/v2.0.0-alpha.2/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Resident Evil Outbreak · Enhanced&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 survival horror enhanced PC recompilation</sup><br>
-<sup><a href="https://github.com/slurrps-mcgee/reo">Source</a> · <a href="games/resident-evil-outbreak-enhanced.md">Details</a></sup>
+<a href="https://github.com/artem03r/jgr-recomp/blob/v0.1.1/README.md#building-from-source"><img src="assets/thumbs/jet-grind-radio-recompiled.jpg" alt="Jet Grind Radio · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/artem03r/jgr-recomp/blob/v0.1.1/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jet Grind Radio · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Dreamcast skating game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/artem03r/jgr-recomp">Source</a> · <a href="games/jet-grind-radio-recompiled.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/thumbs/men-in-black-recomp.jpg" alt="Men in Black: The Game · Recompilation" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Men in Black: The Game · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>1997 PC game recompiled for Linux and Windows</sup><br>
-<sup><a href="https://github.com/CodaLilitari/mib-recomp">Source</a> · <a href="games/men-in-black-recomp.md">Details</a></sup>
+<a href="https://github.com/Quof/gacha-force/blob/HEAD/README.md#how-to-play"><img src="assets/thumbs/gotcha-force-pc.jpg" alt="Gotcha Force · Windows Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Quof/gacha-force/blob/HEAD/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gotcha Force · Windows Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>GameCube action game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/Quof/gacha-force">Source</a> · <a href="games/gotcha-force-pc.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/thumbs/silent-hill-shattered-memories-pc.jpg" alt="Silent Hill: Shattered Memories · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill: Shattered Memories · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Wii horror game recompiled for Windows</sup><br>
-<sup><a href="https://github.com/VictorMarcinschi/ShatteredMemories">Source</a> · <a href="games/silent-hill-shattered-memories-pc.md">Details</a></sup>
+<a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bandicoot-3-recomp.jpg" alt="Crash Bandicoot 3: Warped · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bandicoot 3: Warped · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Crash Bandicoot 3 recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/CrashBandicoot3Recomp">Source</a> · <a href="games/crash-bandicoot-3-recomp.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/thumbs/kof-xi-united.jpg" alt="The King of Fighters XI · United" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/LetramChi/kofxi-united/blob/v0.1.1/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The King of Fighters XI · United&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 and arcade KOF XI native Windows port</sup><br>
-<sup><a href="https://github.com/LetramChi/kofxi-united">Source</a> · <a href="games/kof-xi-united.md">Details</a></sup>
+<a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/rayman-ps1-recomp.jpg" alt="Rayman · PS1 Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rayman · PS1 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Rayman recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/RaymanRecomp">Source</a> · <a href="games/rayman-ps1-recomp.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/NL-Retro-Decomps/a2racer2/blob/HEAD/README.md#play"><img src="assets/thumbs/a2-racer-ii.jpg" alt="A2 Racer II" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/NL-Retro-Decomps/a2racer2/blob/HEAD/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A2 Racer II&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Racer reimplemented for Linux and browser</sup><br>
+<sup><a href="https://github.com/NL-Retro-Decomps/a2racer2">Source</a> · <a href="games/a2-racer-ii.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/thumbs/f-zero-gx-pc.jpg" alt="F-Zero GX · PC Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero GX · PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>GameCube F-Zero GX ported to desktop</sup><br>
+<sup><a href="https://github.com/karamzov123/fzero-gx-pc">Source</a> · <a href="games/f-zero-gx-pc.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/BenGlut/GranTurismo2Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/gran-turismo-2-recomp.jpg" alt="Gran Turismo 2 · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/GranTurismo2Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gran Turismo 2 · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Gran Turismo 2 recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/GranTurismo2Recomp">Source</a> · <a href="games/gran-turismo-2-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BenGlut/CrashBashRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bash-recomp.jpg" alt="Crash Bash · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/CrashBashRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bash · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Crash Bash recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/CrashBashRecomp">Source</a> · <a href="games/crash-bash-recomp.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -51,7 +76,7 @@
 
 ## Action & adventure
 
-52 games
+54 games
 
 <table>
 <tr>
@@ -356,6 +381,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/artem03r/jgr-recomp/blob/v0.1.1/README.md#building-from-source"><img src="assets/thumbs/jet-grind-radio-recompiled.jpg" alt="Jet Grind Radio · Recompiled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/artem03r/jgr-recomp/blob/v0.1.1/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jet Grind Radio · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Dreamcast skating game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/artem03r/jgr-recomp">Source</a> · <a href="games/jet-grind-radio-recompiled.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/zelda-web.jpg" alt="The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/Zelda64Recomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Legend of Zelda: Majora&#x27;s Mask · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WebGPU browser fork of the static recompilation</sup><br>
@@ -367,14 +398,14 @@
 <sup>DOS maze rebuilt for Windows and Android</sup><br>
 <sup><a href="https://github.com/olivergrosche/day-of-the-viper-3d">Source</a> · <a href="games/day-of-the-viper-3d.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/thumbs/the-punisher-mega-drive-x360.jpg" alt="The Punisher · Mega Drive to Xbox 360" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Punisher · Mega Drive to Xbox 360&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Mega Drive brawler ported to Xbox 360</sup><br>
 <sup><a href="https://github.com/EduDicaseGameplay/ThePunisher-MD-X360">Source</a> · <a href="games/the-punisher-mega-drive-x360.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/thumbs/the-bouncer-recompiled.jpg" alt="The Bouncer · Recompiled" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/ZacheerKour/TheBouncerRecomp/blob/main/README.md#build-and-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Bouncer · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -387,22 +418,26 @@
 <sup>PS2 survival horror enhanced PC recompilation</sup><br>
 <sup><a href="https://github.com/slurrps-mcgee/reo">Source</a> · <a href="games/resident-evil-outbreak-enhanced.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/thumbs/men-in-black-recomp.jpg" alt="Men in Black: The Game · Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/CodaLilitari/mib-recomp/blob/HEAD/README.md#quickstart-linux"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Men in Black: The Game · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>1997 PC game recompiled for Linux and Windows</sup><br>
 <sup><a href="https://github.com/CodaLilitari/mib-recomp">Source</a> · <a href="games/men-in-black-recomp.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/thumbs/silent-hill-shattered-memories-pc.jpg" alt="Silent Hill: Shattered Memories · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/VictorMarcinschi/ShatteredMemories/blob/v0.1.9/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silent Hill: Shattered Memories · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Wii horror game recompiled for Windows</sup><br>
 <sup><a href="https://github.com/VictorMarcinschi/ShatteredMemories">Source</a> · <a href="games/silent-hill-shattered-memories-pc.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/Quof/gacha-force/blob/HEAD/README.md#how-to-play"><img src="assets/thumbs/gotcha-force-pc.jpg" alt="Gotcha Force · Windows Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Quof/gacha-force/blob/HEAD/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gotcha Force · Windows Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>GameCube action game recompiled for Windows</sup><br>
+<sup><a href="https://github.com/Quof/gacha-force">Source</a> · <a href="games/gotcha-force-pc.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -410,7 +445,7 @@
 
 ## Platformers
 
-23 games
+25 games
 
 <table>
 <tr>
@@ -566,6 +601,21 @@
 <sup>3DS recompilation for homebrew Xbox 360</sup><br>
 <sup><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360">Source</a> · <a href="games/new-super-mario-bros-2-xbox-360.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bandicoot-3-recomp.jpg" alt="Crash Bandicoot 3: Warped · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bandicoot 3: Warped · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Crash Bandicoot 3 recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/CrashBandicoot3Recomp">Source</a> · <a href="games/crash-bandicoot-3-recomp.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/rayman-ps1-recomp.jpg" alt="Rayman · PS1 Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rayman · PS1 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Rayman recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/RaymanRecomp">Source</a> · <a href="games/rayman-ps1-recomp.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1425,7 +1475,7 @@
 
 ## Racing & driving
 
-41 games
+44 games
 
 <table>
 <tr>
@@ -1610,6 +1660,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/NL-Retro-Decomps/a2racer2/blob/HEAD/README.md#play"><img src="assets/thumbs/a2-racer-ii.jpg" alt="A2 Racer II" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/NL-Retro-Decomps/a2racer2/blob/HEAD/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A2 Racer II&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Racer reimplemented for Linux and browser</sup><br>
+<sup><a href="https://github.com/NL-Retro-Decomps/a2racer2">Source</a> · <a href="games/a2-racer-ii.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/thumbs/rush2049.jpg" alt="San Francisco Rush 2049 · Recompiled" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/rush-2049-recomp/blob/main/README.md#in-a-browser"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;San Francisco Rush 2049 · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>N64 static recompilation, native and WebGPU</sup><br>
@@ -1621,14 +1677,14 @@
 <sup>Windows recompilation of the GameCube game</sup><br>
 <sup><a href="https://github.com/sonsegajp/Kirby-Air-Ride-Recompiled">Source</a> · <a href="games/kirby-air-ride.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/thumbs/muppet-racemania.jpg" alt="Muppet RaceMania · Recompiled" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled/blob/main/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Muppet RaceMania · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS1 recompilation for Windows and Linux</sup><br>
 <sup><a href="https://github.com/TekRantGaming/muppet-racemania-recompiled">Source</a> · <a href="games/muppet-racemania.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="assets/thumbs/stunt-race-fx-mabec.jpg" alt="Stunt Race FX · Mabec enhanced port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Mabec-games/Stunt-Race-FX-DECOMP/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stunt Race FX · Mabec enhanced port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1641,14 +1697,14 @@
 <sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
 <sup><a href="https://github.com/Buyukcaglar/nfs4">Source</a> · <a href="games/need-for-speed-high-stakes-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/thumbs/need-for-speed-porsche-unleashed-recomp.jpg" alt="Need for Speed: Porsche Unleashed" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Buyukcaglar/nfspu/blob/main/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Porsche Unleashed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PC racer recompiled for Windows, PS3, PS Vita</sup><br>
 <sup><a href="https://github.com/Buyukcaglar/nfspu">Source</a> · <a href="games/need-for-speed-porsche-unleashed-recomp.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/thumbs/mc3-web.jpg" alt="Midnight Club 3: DUB Edition Remix · mc3-web" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/LeandroDettmer/mc3-web/blob/main/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Club 3: DUB Edition Remix · mc3-web&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1661,20 +1717,28 @@
 <sup>Switch 2 racer recompiled for Windows and Linux</sup><br>
 <sup><a href="https://github.com/Mcm190/FZFr">Source</a> · <a href="games/fast-fusion-fzfr.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/thumbs/need-for-speed-most-wanted-u-zen.jpg" alt="Need for Speed: Most Wanted U · Zen" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen/blob/78406450aa773d674d0900f3d05065bb762445f2/README.md#build-it-by-hand"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Most Wanted U · Zen&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Wii U recompilation for Apple Silicon Macs</sup><br>
 <sup><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen">Source</a> · <a href="games/need-for-speed-most-wanted-u-zen.md">Details</a></sup>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/thumbs/f-zero-gx-pc.jpg" alt="F-Zero GX · PC Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero GX · PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>GameCube F-Zero GX ported to desktop</sup><br>
+<sup><a href="https://github.com/karamzov123/fzero-gx-pc">Source</a> · <a href="games/f-zero-gx-pc.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/thumbs/ctr-high-octane.jpg" alt="Crash Team Racing · High Octane" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Team Racing · High Octane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WASM browser port built on reconstruction work</sup><br>
 <sup><a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane">Source</a> · <a href="games/ctr-high-octane.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/thumbs/goldenballoon.jpg" alt="Diddy Kong Racing · Golden Balloon" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/akratch/goldenballoon/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Diddy Kong Racing · Golden Balloon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1687,19 +1751,25 @@
 <sup>Native PC port with optional enhanced 3D view</sup><br>
 <sup><a href="https://github.com/missingno7/skyroads_definitive">Source</a> · <a href="games/skyroads-definitive.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/thumbs/flatout-xbox-mac.jpg" alt="FlatOut &amp; FlatOut 2 · Mac Port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/sanyokkua/flatout-xbox-port/blob/main/README.md#build-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FlatOut &amp; FlatOut 2 · Mac Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Two Xbox demolition racers rebuilt for Mac</sup><br>
 <sup><a href="https://github.com/sanyokkua/flatout-xbox-port">Source</a> · <a href="games/flatout-xbox-mac.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/samuelMadureira23/lbp-karting-port/blob/v0.1.1-exp3/README.md#how-to-install"><img src="assets/thumbs/littlebigplanet-karting-pc.jpg" alt="LittleBigPlanet Karting · PC Port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/samuelMadureira23/lbp-karting-port/blob/v0.1.1-exp3/README.md#how-to-install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LittleBigPlanet Karting · PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS3 kart racer recompiled for Windows</sup><br>
 <sup><a href="https://github.com/samuelMadureira23/lbp-karting-port">Source</a> · <a href="games/littlebigplanet-karting-pc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BenGlut/GranTurismo2Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/gran-turismo-2-recomp.jpg" alt="Gran Turismo 2 · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/GranTurismo2Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gran Turismo 2 · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Gran Turismo 2 recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/GranTurismo2Recomp">Source</a> · <a href="games/gran-turismo-2-recomp.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -1915,7 +1985,7 @@
 
 ## Arcade collections & party
 
-6 games
+7 games
 
 <table>
 <tr>
@@ -1957,6 +2027,16 @@
 <sup>Xbox 360 UNO recompiled for Windows</sup><br>
 <sup><a href="https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation">Source</a> · <a href="games/uno-2006-xbox-360-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/BenGlut/CrashBashRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bash-recomp.jpg" alt="Crash Bash · Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/BenGlut/CrashBashRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bash · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 Crash Bash recompiled for desktop</sup><br>
+<sup><a href="https://github.com/BenGlut/CrashBashRecomp">Source</a> · <a href="games/crash-bash-recomp.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
