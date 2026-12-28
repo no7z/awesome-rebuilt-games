@@ -4,9 +4,9 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>277</b> games · <b>13</b> genres</p>
+<p align="center"><b>278</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 54 · <a href="#genre-platformer">Platformers</a> 25 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 38 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 44 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 7 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 54 · <a href="#genre-platformer">Platformers</a> 25 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 50 · <a href="#genre-role-playing">Role-playing</a> 38 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 14 · <a href="#genre-racing">Racing &amp; driving</a> 45 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-rhythm">Rhythm</a> 1 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 6 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 7 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
@@ -1771,7 +1771,12 @@
 <sup>PS1 Gran Turismo 2 recompiled for desktop</sup><br>
 <sup><a href="https://github.com/BenGlut/GranTurismo2Recomp">Source</a> · <a href="games/gran-turismo-2-recomp.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/latest"><img src="assets/screenshots/dirt3-aspen-macos.png" alt="DiRT 3 Complete Edition Aspen gameplay in a macOS window" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher/releases/latest"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DiRT 3 Complete Edition · Apple Silicon compatibility launcher&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Original Mac edition running on Apple silicon</sup><br>
+<sup><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher">Source</a> · <a href="games/dirt3-mac32.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
