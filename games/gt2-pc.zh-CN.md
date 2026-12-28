@@ -12,13 +12,13 @@
 
 **平台**: Windows / macOS / Linux
 
-**启动方式**: 按README使用对应平台构建脚本；浏览器构建见docs/WEB.md，运行时选择自己的完整BIN镜像。
+**启动方式**: v1.3.1 可用 Windows MSI、macOS DMG（ARM64 / Intel）、Linux / Steam Deck Flatpak；README 另有源码构建说明。网页版导入完整 BIN，托管页版本未确认。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 自己的完整2352字节/扇区BIN镜像；网页版不支持VR或联机。
+**所需文件**: 自备完整 2352 字节/扇区 BIN/CUE；浏览器只选完整 BIN，不支持 VR 或联机。
 
-[构建说明](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md) · [源码](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) · [网页版 · 查看文件要求](https://ydubr-gt2.surge.sh)
+[构建说明](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/v1.3.1/README.md) · [源码](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) · [网页版 · 查看文件要求](https://ydubr-gt2.surge.sh) · [v1.3.1 作者发行包](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/tag/v1.3.1)
 
 ---
 

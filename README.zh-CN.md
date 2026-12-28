@@ -4,71 +4,56 @@
 
 <p align="center">反编译、重编译、引擎重写和移植的游戏，附预览和试玩、下载或构建入口。</p>
 
-<p align="center"><b>277</b> 款游戏 · <b>13</b> 个类型</p>
+<p align="center"><b>283</b> 款游戏 · <b>13</b> 个类型</p>
 
-<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 54 · <a href="#genre-platformer">平台跳跃</a> 25 · <a href="#genre-shooter">射击与弹幕</a> 50 · <a href="#genre-role-playing">角色扮演</a> 38 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 44 · <a href="#genre-fighting">格斗</a> 10 · <a href="#genre-sports">体育</a> 7 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 7 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">动作与冒险</a> 54 · <a href="#genre-platformer">平台跳跃</a> 28 · <a href="#genre-shooter">射击与弹幕</a> 51 · <a href="#genre-role-playing">角色扮演</a> 38 · <a href="#genre-strategy">策略与塔防</a> 19 · <a href="#genre-simulation">模拟、经营与建造</a> 14 · <a href="#genre-racing">赛车与驾驶</a> 44 · <a href="#genre-fighting">格斗</a> 11 · <a href="#genre-sports">体育</a> 8 · <a href="#genre-rhythm">音乐节奏</a> 1 · <a href="#genre-puzzle-casual">益智与休闲</a> 6 · <a href="#genre-arcade-party">街机合集与派对</a> 7 · <a href="#genre-parkour">连跳与滑翔</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-27）
+## 今日更新（2026-12-28）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/artem03r/jgr-recomp/blob/v0.1.1/README.md#building-from-source"><img src="assets/thumbs/jet-grind-radio-recompiled.jpg" alt="涂鸦小子 · 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/artem03r/jgr-recomp/blob/v0.1.1/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;涂鸦小子 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>DC 涂鸦滑冰重编译至 Windows</sup><br>
-<sup><a href="https://github.com/artem03r/jgr-recomp">源码</a> · <a href="games/jet-grind-radio-recompiled.zh-CN.md">详情</a></sup>
+<a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/super-meat-boy-vita-android.jpg" alt="超级肉肉哥 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超级肉肉哥 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp">源码</a> · <a href="games/super-meat-boy-vita-android.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Quof/gacha-force/blob/HEAD/README.md#how-to-play"><img src="assets/thumbs/gotcha-force-pc.jpg" alt="Gotcha Force · Windows 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Quof/gacha-force/blob/HEAD/README.md#how-to-play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gotcha Force · Windows 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>GC 动作游戏重编译至 Windows</sup><br>
-<sup><a href="https://github.com/Quof/gacha-force">源码</a> · <a href="games/gotcha-force-pc.zh-CN.md">详情</a></sup>
+<a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/rayman-legends-vita-android.jpg" alt="雷曼：传奇 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雷曼：传奇 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp">源码</a> · <a href="games/rayman-legends-vita-android.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bandicoot-3-recomp.jpg" alt="古惑狼 3 · 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;古惑狼 3 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 古惑狼 3 原生重编译</sup><br>
-<sup><a href="https://github.com/BenGlut/CrashBandicoot3Recomp">源码</a> · <a href="games/crash-bandicoot-3-recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/spelunky-vita-android.jpg" alt="洞穴探险 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;洞穴探险 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp">源码</a> · <a href="games/spelunky-vita-android.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/rayman-ps1-recomp.jpg" alt="雷曼 · PS1 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雷曼 · PS1 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 雷曼原生重编译至电脑</sup><br>
-<sup><a href="https://github.com/BenGlut/RaymanRecomp">源码</a> · <a href="games/rayman-ps1-recomp.zh-CN.md">详情</a></sup>
+<a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/blob/HEAD/README.md"><img src="assets/thumbs/killzone-hd-pc-recomp.jpg" alt="杀戮地带 HD · PC 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/blob/HEAD/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;杀戮地带 HD · PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 射击游戏原生重编译</sup><br>
+<sup><a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp">源码</a> · <a href="games/killzone-hd-pc-recomp.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/NL-Retro-Decomps/a2racer2/blob/HEAD/README.md#play"><img src="assets/thumbs/a2-racer-ii.jpg" alt="A2 Racer II" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/NL-Retro-Decomps/a2racer2/blob/HEAD/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A2 Racer II&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>赛车引擎重实现至 Linux 与网页</sup><br>
-<sup><a href="https://github.com/NL-Retro-Decomps/a2racer2">源码</a> · <a href="games/a2-racer-ii.zh-CN.md">详情</a></sup>
+<a href="https://github.com/BelmanteGu/StreetFighterXTekkenPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/street-fighter-x-tekken-vita-android.jpg" alt="街头霸王 X 铁拳 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/StreetFighterXTekkenPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;街头霸王 X 铁拳 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/StreetFighterXTekkenPSVitaRecomp">源码</a> · <a href="games/street-fighter-x-tekken-vita-android.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/thumbs/f-zero-gx-pc.jpg" alt="F-Zero GX · PC 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero GX · PC 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>GC F-Zero GX 原生移植至电脑</sup><br>
-<sup><a href="https://github.com/karamzov123/fzero-gx-pc">源码</a> · <a href="games/f-zero-gx-pc.zh-CN.md">详情</a></sup>
+<a href="https://github.com/gallaux/space-jam-recomp/blob/HEAD/README.md"><img src="assets/thumbs/space-jam-recomp.jpg" alt="太空也入樽 · 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/gallaux/space-jam-recomp/blob/HEAD/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;太空也入樽 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS 篮球游戏原生重编译</sup><br>
+<sup><a href="https://github.com/gallaux/space-jam-recomp">源码</a> · <a href="games/space-jam-recomp.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/BenGlut/GranTurismo2Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/gran-turismo-2-recomp.jpg" alt="GT 赛车 2 · 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/BenGlut/GranTurismo2Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GT 赛车 2 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 GT 赛车原生重编译至电脑</sup><br>
-<sup><a href="https://github.com/BenGlut/GranTurismo2Recomp">源码</a> · <a href="games/gran-turismo-2-recomp.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/BenGlut/CrashBashRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bash-recomp.jpg" alt="古惑狼嘉年华 · 重编译" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/BenGlut/CrashBashRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;古惑狼嘉年华 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 古惑狼派对原生重编译</sup><br>
-<sup><a href="https://github.com/BenGlut/CrashBashRecomp">源码</a> · <a href="games/crash-bash-recomp.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -445,7 +430,7 @@
 
 ## 平台跳跃
 
-25 款游戏
+28 款游戏
 
 <table>
 <tr>
@@ -615,6 +600,26 @@
 <sup>PS1 雷曼原生重编译至电脑</sup><br>
 <sup><a href="https://github.com/BenGlut/RaymanRecomp">源码</a> · <a href="games/rayman-ps1-recomp.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/super-meat-boy-vita-android.jpg" alt="超级肉肉哥 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;超级肉肉哥 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp">源码</a> · <a href="games/super-meat-boy-vita-android.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/rayman-legends-vita-android.jpg" alt="雷曼：传奇 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雷曼：传奇 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp">源码</a> · <a href="games/rayman-legends-vita-android.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/spelunky-vita-android.jpg" alt="洞穴探险 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;洞穴探险 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp">源码</a> · <a href="games/spelunky-vita-android.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -624,7 +629,7 @@
 
 ## 射击与弹幕
 
-50 款游戏
+51 款游戏
 
 <table>
 <tr>
@@ -889,6 +894,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/blob/HEAD/README.md"><img src="assets/thumbs/killzone-hd-pc-recomp.jpg" alt="杀戮地带 HD · PC 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp/blob/HEAD/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;杀戮地带 HD · PC 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 射击游戏原生重编译</sup><br>
+<sup><a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp">源码</a> · <a href="games/killzone-hd-pc-recomp.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/thumbs/th095.jpg" alt="东方文花帖 TH095" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;东方文花帖 TH095&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>原版 Windows 程序重建</sup><br>
@@ -900,14 +911,14 @@
 <sup>PS2 版的 Linux 原生重编译</sup><br>
 <sup><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp">源码</a> · <a href="games/timesplitters2-native.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/thumbs/doom-eternal-recomp.jpg" alt="毁灭战士：永恒 · Apple Silicon 重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp/blob/v1.0.0/README.md#build-instructions"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;毁灭战士：永恒 · Apple Silicon 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Mac 原生重编译，Metal 渲染</sup><br>
 <sup><a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp">源码</a> · <a href="games/doom-eternal-recomp.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/thumbs/igi-re.jpg" alt="秘密潜入 · IGI-RE" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;秘密潜入 · IGI-RE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -920,14 +931,14 @@
 <sup>Windows 版重编译为浏览器版</sup><br>
 <sup><a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web">源码</a> · <a href="games/house-of-the-dead-local-web-recomp.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/thumbs/virtua-cop-2-web.jpg" alt="VR 战警 2 · Virtua Cop 2" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/awkto/virtua-cop-2-decomp/blob/main/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VR 战警 2 · Virtua Cop 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>反编译为 C，移植到浏览器与 Linux</sup><br>
 <sup><a href="https://github.com/awkto/virtua-cop-2-decomp">源码</a> · <a href="games/virtua-cop-2-web.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/thumbs/riddick-escape-from-butcher-bay-recompiled.jpg" alt="星际传奇：逃离屠夫湾 · XBE 重编译" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星际传奇：逃离屠夫湾 · XBE 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -940,14 +951,14 @@
 <sup>多语言打字射击原生移植</sup><br>
 <sup><a href="https://github.com/todi18n/TODi18n">源码</a> · <a href="games/the-typing-of-the-dead-todi18n.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="assets/thumbs/gunzrs.jpg" alt="GunZ：The Duel · GunZRs" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/OpenRsG/GunZRs/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GunZ：The Duel · GunZRs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Rust 重建版，Linux/Windows</sup><br>
 <sup><a href="https://github.com/OpenRsG/GunZRs">源码</a> · <a href="games/gunzrs.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/thumbs/project-igi-reversed.jpg" alt="秘密潜入 · Project I.G.I. Reversed" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;秘密潜入 · Project I.G.I. Reversed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -960,7 +971,6 @@
 <sup>x86 程序重编译为 WebAssembly</sup><br>
 <sup><a href="https://github.com/Caliko06/maxpayne-re">源码</a> · <a href="games/max-payne-re.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1540,8 +1550,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="assets/thumbs/gt2-pc.jpg" alt="跑车浪漫旅2 · GT2 PC / Browser" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;跑车浪漫旅2 · GT2 PC / Browser&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/v1.3.1/README.md"><img src="assets/thumbs/gt2-pc.jpg" alt="跑车浪漫旅2 · GT2 PC / Browser" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/blob/v1.3.1/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;跑车浪漫旅2 · GT2 PC / Browser&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>桌面与浏览器移植版</sup><br>
 <sup><a href="https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc">源码</a> · <a href="games/gt2-pc.zh-CN.md">详情</a></sup>
 </td>
@@ -1726,10 +1736,10 @@
 <sup><a href="https://github.com/Zen-recomp/Need.for.Speed.Most.Wanted.U-Zen">源码</a> · <a href="games/need-for-speed-most-wanted-u-zen.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/thumbs/f-zero-gx-pc.jpg" alt="F-Zero GX · PC 移植" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/karamzov123/fzero-gx-pc/blob/HEAD/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero GX · PC 移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>GC F-Zero GX 原生移植至电脑</sup><br>
-<sup><a href="https://github.com/karamzov123/fzero-gx-pc">源码</a> · <a href="games/f-zero-gx-pc.zh-CN.md">详情</a></sup>
+<a href="https://github.com/karamzov123/FZGX-Native/blob/v0.2.2/README.md#build-it-yourself"><img src="assets/thumbs/f-zero-gx-pc.jpg" alt="F-Zero GX · 原生移植" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/karamzov123/FZGX-Native/blob/v0.2.2/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;F-Zero GX · 原生移植&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>GC 赛车原生移植至电脑与安卓</sup><br>
+<sup><a href="https://github.com/karamzov123/FZGX-Native">源码</a> · <a href="games/f-zero-gx-pc.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml"><img src="assets/thumbs/ctr-high-octane.jpg" alt="古惑狼赛车 · High Octane" title="自行运行或构建" width="100%"></a><br>
@@ -1779,7 +1789,7 @@
 
 ## 格斗
 
-10 款游戏
+11 款游戏
 
 <table>
 <tr>
@@ -1849,7 +1859,12 @@
 <sup>PS2 与街机拳皇原生移植</sup><br>
 <sup><a href="https://github.com/LetramChi/kofxi-united">源码</a> · <a href="games/kof-xi-united.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/BelmanteGu/StreetFighterXTekkenPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/street-fighter-x-tekken-vita-android.jpg" alt="街头霸王 X 铁拳 · 安卓重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/BelmanteGu/StreetFighterXTekkenPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;街头霸王 X 铁拳 · 安卓重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS Vita 游戏原生重编译至安卓</sup><br>
+<sup><a href="https://github.com/BelmanteGu/StreetFighterXTekkenPSVitaRecomp">源码</a> · <a href="games/street-fighter-x-tekken-vita-android.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1858,7 +1873,7 @@
 
 ## 体育
 
-7 款游戏
+8 款游戏
 
 <table>
 <tr>
@@ -1908,7 +1923,12 @@
 <sup>Xbox 360 足球重编译至 PC</sup><br>
 <sup><a href="https://github.com/ChunchunQ/fifa07-pc">源码</a> · <a href="games/fifa-07-xbox360-pc-recomp.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/gallaux/space-jam-recomp/blob/HEAD/README.md"><img src="assets/thumbs/space-jam-recomp.jpg" alt="太空也入樽 · 重编译" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/gallaux/space-jam-recomp/blob/HEAD/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;太空也入樽 · 重编译&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS 篮球游戏原生重编译</sup><br>
+<sup><a href="https://github.com/gallaux/space-jam-recomp">源码</a> · <a href="games/space-jam-recomp.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
