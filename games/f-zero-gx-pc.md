@@ -12,7 +12,7 @@ Native source port of the GameCube racer, based on decompilation and Aurora, wit
 
 **Platform**: Windows, Linux, Android 10+ (ARM64, Vulkan 1.1)
 
-**Run**: v0.2.2 prerelease offers Windows, Linux and Android APK packages; desktop build steps are in the README. Android needs 1.6 GB and imports your disc in-app. Author tested one Android handheld; phones and Japanese Android discs are untested.
+**Run**: v0.2.2 prerelease offers Windows, Linux and Android APK packages; desktop build steps are in the README. Android needs 1.6 GB and imports your disc in-app. Author tested one Android handheld; phones and Japanese Android discs are untested. Real Windows PCs are untested (author used Wine); online players must all use v0.2.2, incompatible with earlier versions.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 

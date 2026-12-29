@@ -10,15 +10,15 @@
 
 Explore dungeons and collect loot in a modern port of Diablo and Hellfire.
 
-**Platform**: Windows / macOS / Linux / Android / iOS
+**Platform**: Windows / macOS / Linux / Android / iOS (sideload)
 
-**Run**: Install the documented dependencies and build with CMake, then add the required MPQ files or supported shareware data.
+**Run**: 1.5.5 offers Windows ZIPs, macOS DMGs, Linux AppImage, Android APK and iOS IPA. Android imports MPQ data per the guide. iOS/iPadOS requires an IPA sideloading tool and separate data import, not ordinary App Store installation. CMake build is also documented.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: DIABDAT.MPQ for the full game; additional Hellfire data for the expansion. Shareware data is also supported.
+**Files needed**: DIABDAT.MPQ for full Diablo; Hellfire needs hellfire.mpq, hfmonk.mpq, hfmusic.mpq and hfvoice.mpq. spawn.mpq provides shareware content only.
 
-[Build instructions](https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md) · [Source](https://github.com/diasurgical/DevilutionX)
+[Download](https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5) · [Source](https://github.com/diasurgical/DevilutionX) · [Platform installation guide](https://github.com/diasurgical/DevilutionX/blob/1.5.5/docs/installing.md) · [Build from source](https://github.com/diasurgical/DevilutionX/blob/1.5.5/docs/building.md) · [Get game data](https://www.gog.com/en/game/diablo)
 
 ---
 

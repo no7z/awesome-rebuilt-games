@@ -12,13 +12,13 @@ Explore Morrowind with a modern open-source engine and an accompanying construct
 
 **Platform**: Windows 10+ (64-bit) / macOS 14.8+ / Linux (64-bit)
 
-**Run**: Follow the official development-environment guide to build the engine, then select your Morrowind data in the setup wizard.
+**Run**: Official 0.52.0 includes Windows x64 installer, Apple Silicon/Intel macOS DMGs and Linux x86_64 archive. Use the setup wizard to locate your Morrowind.esm; source build remains available.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own Morrowind installation data; expansion content needs the matching files.
+**Files needed**: Your own PC Morrowind installation data (e.g. GOG, Steam or CD); expansions need their data.
 
-[Build instructions](https://wiki.openmw.org/index.php?title=Development_Environment_Setup) · [Source](https://github.com/OpenMW/openmw)
+[Download](https://github.com/OpenMW/openmw/releases/tag/openmw-0.52.0) · [Source](https://github.com/OpenMW/openmw) · [Game data setup](https://openmw.readthedocs.io/en/openmw-0.52.0/manuals/installation/install-game-files.html) · [Build from source](https://wiki.openmw.org/index.php?title=Development_Environment_Setup) · [Get game data](https://www.gog.com/en/game/the_elder_scrolls_iii_morrowind_goty_edition)
 
 ---
 

@@ -12,7 +12,7 @@ GameCube 赛车的原生源码移植，基于反编译及 Aurora，支持宽屏�
 
 **平台**: Windows、Linux、Android 10+（ARM64、Vulkan 1.1）
 
-**启动方式**: v0.2.2 预发布提供 Windows、Linux 与 Android APK；桌面可按 README 构建。Android 需 1.6 GB 空间，在应用内导入自备镜像；作者仅测过一台 Android 掌机，手机和日版未测。
+**启动方式**: v0.2.2 预发布提供 Windows、Linux 与 Android APK；桌面可按 README 构建。Android 需 1.6 GB 空间，在应用内导入自备镜像；作者仅测过一台 Android 掌机，手机和日版未测。 Windows 实机未测（作者仅 Wine）；联机所有玩家须同为 v0.2.2，旧版不互通。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 

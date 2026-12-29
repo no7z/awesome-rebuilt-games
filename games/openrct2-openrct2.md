@@ -10,15 +10,15 @@
 
 Build rides and manage a theme park with a modern reimplementation and cooperative multiplayer.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows / macOS / Linux / Android
 
-**Run**: Follow the platform build guide linked in the README, compile the project and point first-run setup to your RCT2 data.
+**Run**: v0.5.8 provides Windows installer/portable builds, macOS universal build, Linux AppImage/distribution packages and an Android APK. Android requires copying your desktop RCT2/RCT Classic assets per the guide; desktop setup points to owned data.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own RollerCoaster Tycoon 2 game files.
+**Files needed**: Your own desktop RollerCoaster Tycoon 2 data; mobile RCT Classic data is not supported by the Android port.
 
-[Build instructions](https://github.com/OpenRCT2/OpenRCT2/blob/develop/readme.md#3-building-the-game) · [Source](https://github.com/OpenRCT2/OpenRCT2)
+[Download](https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.8) · [Source](https://github.com/OpenRCT2/OpenRCT2) · [Android setup](https://github.com/OpenRCT2/OpenRCT2/wiki/Android) · [Build from source](https://github.com/OpenRCT2/OpenRCT2/blob/v0.5.8/readme.md#3-building-the-game) · [Get game data](https://www.gog.com/en/game/rollercoaster_tycoon_2)
 
 ---
 

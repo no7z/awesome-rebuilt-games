@@ -10,15 +10,15 @@
 
 探索地牢、收集装备，体验面向现代系统改进的暗黑破坏神引擎。
 
-**平台**: Windows / macOS / Linux / Android / iOS
+**平台**: Windows / macOS / Linux / Android / iOS（侧载）
 
-**启动方式**: 按构建指南安装依赖并用CMake编译，再按说明放入MPQ游戏数据；也可使用支持的Shareware演示数据。
+**启动方式**: 1.5.5 提供 Windows ZIP、macOS DMG、Linux AppImage、Android APK、iOS IPA。Android 可按官方指南导入 MPQ；iOS/iPadOS 需第三方侧载工具安装 IPA 后再拷贝数据，不是普通 App Store 安装。也可用 CMake 源码构建。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 完整版需 DIABDAT.MPQ；地狱火另需扩展数据，也支持 shareware 数据。
+**所需文件**: 完整版需 DIABDAT.MPQ；地狱火另需 hellfire.mpq、hfmonk.mpq、hfmusic.mpq、hfvoice.mpq；spawn.mpq 仅为 shareware 范围。
 
-[构建说明](https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md) · [源码](https://github.com/diasurgical/DevilutionX)
+[下载](https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5) · [源码](https://github.com/diasurgical/DevilutionX) · [各平台安装说明](https://github.com/diasurgical/DevilutionX/blob/1.5.5/docs/installing.md) · [源码构建](https://github.com/diasurgical/DevilutionX/blob/1.5.5/docs/building.md) · [资源获取](https://www.gog.com/en/game/diablo)
 
 ---
 

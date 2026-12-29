@@ -12,13 +12,13 @@
 
 **平台**: Windows 10+（64位）/ macOS 14.8+ / Linux（64位）
 
-**启动方式**: 按官方开发环境指南配置工具链并构建，运行配置向导选择自己的Morrowind数据目录。
+**启动方式**: 0.52.0 正式版提供 Windows x64 安装包、macOS Apple Silicon/Intel DMG、Linux x86_64 压缩包。启动向导选择自有 Morrowind.esm；也可源码构建。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 自己的 Morrowind 安装数据；扩展内容需对应数据。
+**所需文件**: 自备晨风 PC 版安装数据（如 GOG/Steam/CD）；扩展需对应数据。
 
-[构建说明](https://wiki.openmw.org/index.php?title=Development_Environment_Setup) · [源码](https://github.com/OpenMW/openmw)
+[下载](https://github.com/OpenMW/openmw/releases/tag/openmw-0.52.0) · [源码](https://github.com/OpenMW/openmw) · [数据导入指南](https://openmw.readthedocs.io/en/openmw-0.52.0/manuals/installation/install-game-files.html) · [源码构建](https://wiki.openmw.org/index.php?title=Development_Environment_Setup) · [资源获取](https://www.gog.com/en/game/the_elder_scrolls_iii_morrowind_goty_edition)
 
 ---
 
