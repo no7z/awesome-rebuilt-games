@@ -10,15 +10,15 @@
 
 通过静态重编译提供原生运行、高帧率、宽屏与模组支持。
 
-**平台**: Windows / Linux（源码构建指南）
+**平台**: Windows、macOS 13+、Linux x64/ARM64
 
-**启动方式**: 按BUILDING.md准备工具链与美版ROM，完成ROM解压、代码生成和CMake/Ninja构建。
+**启动方式**: 已有 v1.2.2（2025年8月）官方 Windows、macOS、Linux x64/ARM64 与 Flatpak x64 包；macOS 13+ Apple Silicon 或作者指定 Intel GPU。按 BUILDING.md 也可源码构建。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 自己的受支持北美版 ROM，以及符合项目要求的 GPU。
+**所需文件**: 自备受支持 N64 美版 Majora’s Mask ROM，符合 D3D12/Vulkan/Metal 要求；不是任意ROM模拟器。
 
-[构建说明](https://github.com/Zelda64Recomp/Zelda64Recomp/blob/dev/BUILDING.md) · [源码](https://github.com/Zelda64Recomp/Zelda64Recomp)
+[构建说明](https://github.com/Zelda64Recomp/Zelda64Recomp/blob/dev/BUILDING.md) · [源码](https://github.com/Zelda64Recomp/Zelda64Recomp) · [v1.2.2 官方发行](https://github.com/Zelda64Recomp/Zelda64Recomp/releases/tag/v1.2.2) · [系统要求](https://github.com/Zelda64Recomp/Zelda64Recomp#system-requirements)
 
 ---
 

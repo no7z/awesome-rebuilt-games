@@ -10,15 +10,15 @@
 
 A Unity recreation of Daggerfall for exploring towns and dungeons, completing quests and developing your character.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows, macOS, Linux
 
-**Run**: Download and extract the build for your system, then point it at the free DOS Daggerfall installation.
+**Run**: Prefer author v1.1.1-cve-2025 security update (Oct 2025): Win32/64, Mac universal, Linux64 assets; Linux package unchanged. Extract and point to free official DOS Daggerfall data.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: DOS Daggerfall data is required; the author links the free Steam edition.
+**Files needed**: Official free DOS Daggerfall data required; author links the Steam edition.
 
-[Download](https://github.com/Interkarma/daggerfall-unity/blob/master/README.md) · [Source](https://github.com/Interkarma/daggerfall-unity) · [Get game data](https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/)
+[Download](https://github.com/Interkarma/daggerfall-unity/releases/tag/v1.1.1-cve-2025) · [Source](https://github.com/Interkarma/daggerfall-unity) · [Author documentation](https://github.com/Interkarma/daggerfall-unity/blob/master/README.md) · [Get game data](https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/)
 
 ---
 

@@ -10,15 +10,15 @@
 
 Explore maps, build towns and fight turn-based battles with support for extended mods.
 
-**Platform**: Windows / macOS / Linux / Android / iOS
+**Platform**: Windows, macOS, Linux, Android, iOS/iPadOS (TestFlight/sideload)
 
-**Run**: Use the platform build guide in the developer documentation; Windows supports Visual Studio, Conan and CMake. Import your Heroes III data to play.
+**Run**: Official 1.8.0 provides Windows x86/x64/ARM64, Intel/Apple Silicon macOS, Linux x64/ARM64 and Android APK/store. iOS/iPadOS uses official TestFlight or signed sideload, not an ordinary App Store install. Import owned full game data; source builds remain available.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own Heroes III game data; follow the official compatibility instructions.
+**Files needed**: Your own Heroes III Complete or Shadow of Death data; HD Edition alone is insufficient.
 
-[Build instructions](https://github.com/vcmi/vcmi/blob/develop/docs/Readme.md#documentation-and-guidelines-for-developers) · [Source](https://github.com/vcmi/vcmi)
+[Download](https://github.com/vcmi/vcmi/releases/tag/1.8.0) · [Source](https://github.com/vcmi/vcmi) · [Official platform download guide](https://vcmi.eu/download/) · [Source build](https://github.com/vcmi/vcmi/blob/develop/docs/Readme.md#documentation-and-guidelines-for-developers) · [Get game data](https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition)
 
 ---
 

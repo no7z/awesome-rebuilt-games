@@ -10,15 +10,15 @@
 
 A port based on CTR reconstruction work, with kart racing, items, time trials and a WASM entry.
 
-**Platform**: Build on Windows / Linux / macOS; run in browser
+**Platform**: Desktop browser; Windows x64, PS Vita (appropriate runtime); build on Windows/Linux/macOS
 
-**Run**: Follow the deployment workflow with Emscripten 6.0.9, CMake and Ninja, configure build-web with emcmake and compile; supply your disc for browser play.
+**Run**: Official hosted browser entry selects your owned US BIN; highoctane.key is optional for online leaderboards. Existing v.1.5 (Oct 12) also provides Win64 ZIP/Vita VPK; place ctr-u.bin per author guide. Emscripten/CMake source build retained; hosted version not inferred.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own supported US CTR PS1 BIN; online play has a separate key-file input.
+**Files needed**: Your own US PS1 CTR BIN (ctr-u.bin); highoctane.key is separate for online leaderboards only.
 
-[Build instructions](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml) · [Source](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) · [Browser edition · check file requirements](https://rinnegatamante.github.io/Crash-Team-Racing-High-Octane)
+[Build instructions](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/blob/vita/.github/workflows/deploy-pages.yml) · [Source](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) · [Browser edition · check file requirements](https://rinnegatamante.github.io/Crash-Team-Racing-High-Octane/) · [Author v.1.5 packages](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane/releases/tag/v.1.5)
 
 ---
 

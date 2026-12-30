@@ -10,15 +10,15 @@
 
 使用Unity重实现匕首雨，探索城镇与地下城、完成任务并发展角色。
 
-**平台**: Windows / macOS / Linux
+**平台**: Windows、macOS、Linux
 
-**启动方式**: 从Releases下载对应系统版本并解压，启动后指定免费DOS版Daggerfall的安装目录。
+**启动方式**: 优先使用作者 2025年10月 v1.1.1-cve-2025 正式安全更新；Windows32/64、Mac通用包、Linux64资产，Linux 包不变。解压并选择官方免费 DOS Daggerfall 文件。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 需要DOS版Daggerfall数据；作者给出Steam免费版获取入口。
+**所需文件**: 需要官方免费 DOS Daggerfall 数据；作者链接 Steam 版。
 
-[下载](https://github.com/Interkarma/daggerfall-unity/blob/master/README.md) · [源码](https://github.com/Interkarma/daggerfall-unity) · [资源获取](https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/)
+[下载](https://github.com/Interkarma/daggerfall-unity/releases/tag/v1.1.1-cve-2025) · [源码](https://github.com/Interkarma/daggerfall-unity) · [作者说明](https://github.com/Interkarma/daggerfall-unity/blob/master/README.md) · [资源获取](https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/)
 
 ---
 

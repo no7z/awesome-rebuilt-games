@@ -10,15 +10,15 @@
 
 A static recompilation of the Xbox 360 game for Windows and Linux with widescreen and high frame rates.
 
-**Platform**: Windows / Linux / macOS (source build)
+**Platform**: Windows, Linux/Steam Deck
 
-**Run**: Clone recursively, prepare supported Xbox 360 files and updates, then use the platform dependency and CMake instructions.
+**Run**: Existing official v1.0.3 (Apr 2025) Windows ZIP and Linux Flatpak ZIP. Import your own original game and required title update per installer guide; CMake source build remains documented. macOS not confirmed.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own US or EU Xbox 360 game files and the required update; Japanese data is unsupported.
+**Files needed**: Your own US/EU Xbox 360 Sonic Unleashed game data and required title update; Japanese edition unsupported, DLC optional.
 
-[Build instructions](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/BUILDING.md) · [Source](https://github.com/hedge-dev/UnleashedRecomp)
+[Build instructions](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/BUILDING.md) · [Source](https://github.com/hedge-dev/UnleashedRecomp) · [Official v1.0.3 packages](https://github.com/hedge-dev/UnleashedRecomp/releases/tag/v1.0.3) · [Installation guide](https://github.com/hedge-dev/UnleashedRecomp#how-to-install)
 
 ---
 
