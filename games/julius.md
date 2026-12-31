@@ -10,15 +10,15 @@
 
 An engine reimplementation preserving the original gameplay, for building Roman cities and balancing housing, employment and supplies.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows, Linux, macOS, Android, Switch/Vita, self-hosted web
 
-**Run**: Prepare a compiler, CMake, SDL2 and SDL2_mixer, configure and make in build, then point Julius at the Caesar III data folder.
+**Run**: Existing v1.8.0 Windows ZIP, Linux x64 ZIP/AppImage/Flatpak, Mac DMG, Android APK, Emscripten self-host ZIP; Switch/Vita appropriate environment. CMake/SDL2 build remains; original saves compatible.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own Caesar III data, updated to 1.0.1.0 as required.
+**Files needed**: Own Caesar III 1.0.1.0 data and writable directory.
 
-[Build instructions](https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md) · [Source](https://github.com/bvschaik/julius)
+[Build instructions](https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md) · [Source](https://github.com/bvschaik/julius) · [Author release packages](https://github.com/bvschaik/julius/releases/tag/v1.8.0)
 
 ---
 

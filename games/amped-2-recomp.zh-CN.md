@@ -10,9 +10,9 @@
 
 初代 Xbox 单板滑雪游戏原生重编译，支持自定义山道、宽屏及手柄。
 
-**平台**: Windows 10/11 x64、Linux x64/ARM64（脚本）、Steam Deck、Android（由 Windows 构建）
+**平台**: Windows x64、Linux x64/ARM64 源码、Steam Deck、Android 10+ ARM64
 
-**启动方式**: 按 README Windows 安装器或 Linux 源码安装脚本从自有光盘本地编译；Android 由 Windows 工具从光盘生成。作者报告 Steam Deck 和 Galaxy S25 等测试，Mac 未测；README 0.7.0，包版本本轮 API 限流未核。
+**启动方式**: v0.7.0 作者 Windows x64 安装器/ZIP、Linux x64 AppImage/tar.gz、Android ARM64 辅助 APK（仍需 Windows 工具从自有光盘生成数据包）。Linux ARM64 按源码；作者新增 Trysil、Geilo、Tryvann 夜场山道，Mac 未验证。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
@@ -20,7 +20,7 @@
 
 **收录**: 2026-12-30
 
-[构建说明](https://github.com/Nico-D-eu/RE-Amped2/blob/HEAD/README.md#install) · [源码](https://github.com/Nico-D-eu/RE-Amped2) · [作者发行（版本未核）](https://github.com/Nico-D-eu/RE-Amped2/releases)
+[构建说明](https://github.com/Nico-D-eu/RE-Amped2/blob/HEAD/README.md#install) · [源码](https://github.com/Nico-D-eu/RE-Amped2) · [作者发行包](https://github.com/Nico-D-eu/RE-Amped2/releases/tag/v0.7.0) · [作者山道说明](https://github.com/Nico-D-eu/RE-Amped2/blob/v0.7.0/docs/mountains.md)
 
 ---
 

@@ -10,15 +10,15 @@
 
 用Rust重实现洞窟物语，进行平台跳跃、射击与探索，支持原免费版及受支持的Cave Story+数据。
 
-**平台**: Windows / macOS / Linux
+**平台**: Windows、Linux、macOS、Android、Switch
 
-**启动方式**: 按上游CI列出的系统依赖准备Rust，cargo build --release --locked --bin doukutsu-rs；与受支持原版数据配合运行。
+**启动方式**: 1.0.0 Win x86/x64、Linux x64、Mac Intel/ARM、Android universal APK、Switch ARM64 NRO；Android 需手动配置数据。保留 Rust/CI 构建路线。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
 **所需文件**: 自己的受支持免费版或Cave Story+数据；原免费版首次提取还需Doukutsu.exe。
 
-[构建说明](https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml) · [源码](https://github.com/doukutsu-rs/doukutsu-rs)
+[构建说明](https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml) · [源码](https://github.com/doukutsu-rs/doukutsu-rs) · [作者发行包](https://github.com/doukutsu-rs/doukutsu-rs/releases/tag/1.0.0)
 
 ---
 

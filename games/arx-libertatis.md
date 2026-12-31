@@ -10,15 +10,15 @@
 
 A modern engine maintained from the published source, with dungeon exploration, crafting and rune spellcasting.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows, Linux, macOS
 
-**Run**: Prepare CMake, SDL, OpenAL and the documented dependencies, configure and make in build, then run arx with original or demo data.
+**Run**: Existing 1.2.1 Windows installer/portable and Linux binary; Mac Homebrew separately per official guide. CMake build via README. CD needs 1.21 patch; demo is only a demo.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own Arx Fatalis retail or demo data.
+**Files needed**: Owned supported PC Arx Fatalis data (not Xbox) or official demo data.
 
-[Build instructions](https://github.com/arx/ArxLibertatis/blob/master/README.md) · [Source](https://github.com/arx/ArxLibertatis)
+[Build instructions](https://github.com/arx/ArxLibertatis/blob/master/README.md) · [Source](https://github.com/arx/ArxLibertatis) · [Author release packages](https://github.com/arx/ArxLibertatis/releases/tag/1.2.1)
 
 ---
 

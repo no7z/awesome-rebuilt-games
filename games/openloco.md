@@ -10,15 +10,15 @@
 
 A Locomotion engine reimplementation for building routes and managing rail, road and other transport networks.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows x86/x64, Linux x64, macOS ARM64
 
-**Run**: Install the documented libraries, configure and build with the posix presets on Linux/macOS or the windows presets on Windows.
+**Run**: Author v26.12 Windows x86/x64 portable ZIP, Linux x64 AppImage, unsigned macOS ARM64 ZIP; no multiplayer. Source build via README presets.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
 **Files needed**: Your own Chris Sawyer’s Locomotion assets.
 
-[Build instructions](https://github.com/OpenLoco/OpenLoco/blob/master/README.md) · [Source](https://github.com/OpenLoco/OpenLoco)
+[Build instructions](https://github.com/OpenLoco/OpenLoco/blob/master/README.md) · [Source](https://github.com/OpenLoco/OpenLoco) · [Author release packages](https://github.com/OpenLoco/OpenLoco/releases/tag/v26.12) · [Official v26.12 announcement](https://openloco.io/news/2026/12/openloco-v26.12.html)
 
 ---
 

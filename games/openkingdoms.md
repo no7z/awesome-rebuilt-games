@@ -10,15 +10,15 @@
 
 A C reimplementation of the fantasy RTS engine, for economy building, armies and magical battles.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows x64, Linux x64, macOS ARM64, browser
 
-**Run**: Prepare CMake and SDL2, set TAK_GAME_DIR, configure, build and run tak-re; a browser import entry is also available.
+**Run**: v0.8.2 Win x64 ZIP, Linux x64 tar, macOS ARM64 tar. Browser imports owned directory/HPI; separate expansion data, multiplayer same version and replays recorded version. Hosted version unverified; CMake/SDL2 build documented.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
 **Files needed**: Your own Total Annihilation: Kingdoms folder or archives; expansions need matching data.
 
-[Build instructions](https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md) · [Source](https://github.com/OpenKingdoms/OpenKingdoms) · [Browser edition · check file requirements](https://openkingdoms.net)
+[Build instructions](https://github.com/OpenKingdoms/OpenKingdoms/blob/main/README.md) · [Source](https://github.com/OpenKingdoms/OpenKingdoms) · [Browser edition · check file requirements](https://openkingdoms.net) · [Author release packages](https://github.com/OpenKingdoms/OpenKingdoms/releases/tag/v0.8.2)
 
 ---
 

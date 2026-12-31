@@ -10,15 +10,15 @@
 
 经典仙剑奇侠传的跨平台引擎重实现，提供剧情探索、迷宫与回合制战斗。
 
-**平台**: Windows / macOS / Linux
+**平台**: Windows、Linux、macOS、Android、iOS 侧载、浏览器
 
-**启动方式**: 按README更新子模块；Linux在unix目录运行make，Windows使用提供的工程，macOS用Xcode；网页版导入原版资源ZIP。
+**启动方式**: v3.0.2025.0616 Linux x64 AppImage、Win32 MinGW/MSVC、Mac DMG、Android APK、未签名 iOS IPA（需另行签名，非 App Store）、Emscripten ZIP；网页版导入自己的资源 ZIP。亦可按 README 编译。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
 **所需文件**: 自己的受支持仙剑原版资源；网页版需完整资源ZIP，路径与文件名注意小写。
 
-[构建说明](https://github.com/sdlpal/sdlpal/blob/master/README.md) · [源码](https://github.com/sdlpal/sdlpal) · [网页版 · 查看文件要求](https://sdlpal.github.io/demo/sdlpal.html)
+[构建说明](https://github.com/sdlpal/sdlpal/blob/master/README.md) · [源码](https://github.com/sdlpal/sdlpal) · [网页版 · 查看文件要求](https://sdlpal.github.io/demo/sdlpal.html) · [作者发行包](https://github.com/sdlpal/sdlpal/releases/tag/v3.0.2025.0616)
 
 ---
 

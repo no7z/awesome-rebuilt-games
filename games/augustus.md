@@ -10,15 +10,15 @@
 
 A Julius-based city builder adding roadblocks, a global labor pool and improved warehouse management.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows, Linux, macOS, Android, Switch/Vita
 
-**Run**: Use the linked BUILDING guide with CMake, SDL2 and SDL2_mixer, then build and point the executable at your original data.
+**Run**: Existing v4.0.0 32-bit Windows, Linux AppImage, Mac DMG, Android APK, Switch/Vita appropriate environment; BUILDING guide retained. Original/Julius saves import one-way.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
 **Files needed**: Your own Caesar III 1.0.1.0 data; Augustus saves are incompatible with the original/Julius.
 
-[Build instructions](https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md) · [Source](https://github.com/Keriew/augustus)
+[Build instructions](https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md) · [Source](https://github.com/Keriew/augustus) · [Author release packages](https://github.com/Keriew/augustus/releases/tag/v4.0.0)
 
 ---
 

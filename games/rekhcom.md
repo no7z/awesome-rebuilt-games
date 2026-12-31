@@ -10,15 +10,15 @@
 
 A desktop and browser port of the reconstructed GBA game, combining action combat and card decks.
 
-**Platform**: Windows build; Linux, Android and browser editions also available
+**Platform**: Windows, Linux, Android beta, browser beta, select handheld/console test builds
 
-**Run**: Follow the README with Python/PyYAML, llvm-mingw, SDL3 and Ninja; generate with configure_pc.py and build with Ninja.
+**Run**: Author v3.0.0 Win/Linux x86/x64 including Steam Deck, Android ARM64 beta; R36S, Anbernic, GA36 and PS4/PS5/Switch/Vita test packages or appropriate environments. Browser beta; source guide retained.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
 **Files needed**: Your own unpatched US, Japanese or European GBA ROM; language depends on the ROM.
 
-[Build instructions](https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md) · [Source](https://github.com/MatyMeatBoy/ReKHCoM) · [Browser edition · check file requirements](https://matymeatboy.github.io/ReKHCoM/)
+[Build instructions](https://github.com/MatyMeatBoy/ReKHCoM/blob/main/README.md) · [Source](https://github.com/MatyMeatBoy/ReKHCoM) · [Browser edition · check file requirements](https://matymeatboy.github.io/ReKHCoM/) · [Author release packages](https://github.com/MatyMeatBoy/ReKHCoM/releases/tag/v3.0.0)
 
 ---
 

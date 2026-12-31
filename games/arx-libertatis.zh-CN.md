@@ -10,15 +10,15 @@
 
 基于公开源码维护的现代引擎，进行地下城探索、物品制作和符文施法。
 
-**平台**: Windows / macOS / Linux
+**平台**: Windows、Linux、macOS
 
-**启动方式**: 按README准备CMake及SDL、OpenAL等依赖，在build目录配置并make，运行arx并指向原版或演示数据。
+**启动方式**: 历史 1.2.1 Windows 安装/便携、Linux 二进制；Mac Homebrew 另行按官方指南。或按 README 用 CMake 编译。CD 版需 1.21 补丁；演示仅试玩。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 自己的Arx Fatalis原版或演示数据。
+**所需文件**: 自备受支持 PC 版 Arx Fatalis 数据（不是 Xbox 版），或官方演示数据。
 
-[构建说明](https://github.com/arx/ArxLibertatis/blob/master/README.md) · [源码](https://github.com/arx/ArxLibertatis)
+[构建说明](https://github.com/arx/ArxLibertatis/blob/master/README.md) · [源码](https://github.com/arx/ArxLibertatis) · [作者发行包](https://github.com/arx/ArxLibertatis/releases/tag/1.2.1)
 
 ---
 

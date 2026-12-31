@@ -10,15 +10,15 @@
 
 保留原作玩法逻辑的引擎重实现，建设罗马城市并平衡住房、就业与物资。
 
-**平台**: Windows / macOS / Linux
+**平台**: Windows、Linux、macOS、Android、Switch/Vita、Web 自托管
 
-**启动方式**: 准备编译器、CMake、SDL2和SDL2_mixer，在build目录执行cmake与make，再指定Caesar III数据目录。
+**启动方式**: 历史 v1.8.0 Windows ZIP、Linux x64 ZIP/AppImage/Flatpak、Mac DMG、Android APK、Emscripten 自托管 ZIP；Switch/Vita 需对应环境。保留 CMake/SDL2 源码构建，原版存档兼容。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
-**所需文件**: 自己的Caesar III游戏资源，按项目要求更新到1.0.1.0。
+**所需文件**: 自备 Caesar III 1.0.1.0 数据与可写目录。
 
-[构建说明](https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md) · [源码](https://github.com/bvschaik/julius)
+[构建说明](https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md) · [源码](https://github.com/bvschaik/julius) · [作者发行包](https://github.com/bvschaik/julius/releases/tag/v1.8.0)
 
 ---
 

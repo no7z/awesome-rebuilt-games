@@ -10,15 +10,15 @@
 
 Decompiles and recompiles GOAL programs into modern native applications for platforming, exploration and adventure.
 
-**Platform**: Windows / Linux; macOS through Rosetta
+**Platform**: Windows, Linux; macOS per installation guide
 
-**Run**: Build the C++ tools, extract your PS2 disc assets and run the GOAL compiler for the selected game.
+**Run**: v0.4.3 tools/runtime; official Q4 report adds Jak X offline beta, launcher >=2.13.1, author-reported local splitscreen, no online. Source build remains; Mac tooling is not proof of native ARM gameplay, follow Rosetta/performance guidance.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
 **Files needed**: Your own supported retail PS2 game; later console rereleases are unsupported.
 
-[Build instructions](https://github.com/open-goal/jak-project/blob/master/README.md) · [Source](https://github.com/open-goal/jak-project)
+[Build instructions](https://github.com/open-goal/jak-project/blob/master/README.md) · [Source](https://github.com/open-goal/jak-project) · [Author release packages](https://github.com/open-goal/jak-project/releases/tag/v0.4.3) · [Official Jak X update](https://www.opengoal.dev/blog/progress-report-q4-2026/) · [Installation guide](https://www.opengoal.dev/docs/usage/installation/)
 
 ---
 

@@ -10,15 +10,15 @@
 
 A Rust reimplementation of Cave Story for platforming, shooting and exploration, supporting freeware and compatible Cave Story+ data.
 
-**Platform**: Windows / macOS / Linux
+**Platform**: Windows, Linux, macOS, Android, Switch
 
-**Run**: Prepare Rust and the system dependencies listed by upstream CI, run cargo build --release --locked --bin doukutsu-rs and use supported original data.
+**Run**: 1.0.0 Win x86/x64, Linux x64, Mac Intel/ARM, Android universal APK, Switch ARM64 NRO; Android needs manual data setup. Rust/CI build retained.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
 **Files needed**: Supported freeware or Cave Story+ data; initial extraction from freeware also needs Doukutsu.exe.
 
-[Build instructions](https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml) · [Source](https://github.com/doukutsu-rs/doukutsu-rs)
+[Build instructions](https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml) · [Source](https://github.com/doukutsu-rs/doukutsu-rs) · [Author release packages](https://github.com/doukutsu-rs/doukutsu-rs/releases/tag/1.0.0)
 
 ---
 
