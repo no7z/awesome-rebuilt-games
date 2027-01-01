@@ -8,17 +8,17 @@
 
 <sub>Game screenshot supplied by the upstream project · <a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md">Image source</a></sub>
 
-Tune cars, race through the streets and explore the city in a native Mac recompilation of the PC game. Movies, gamepads and network play are not supported.
+Tune cars, race the streets and explore the city in native Mac PC recompilation; author reports movies and controllers working, no network play or steering wheels.
 
 **Platform**: macOS 11+, Apple Silicon M1 or newer
 
-**Run**: Download NFSU2.zip, open the app and choose your game folder. Source builds need Xcode Command Line Tools and Python 3: install requirements.txt, generate with tools/gen_v2.sh, then run build.sh, link.sh and pack.sh.
+**Run**: Author v2.10-2026.12.29 NFSU2.zip contains both EU/NA v1.2 native engines and HD options; open the app and choose your game folder. Audio interruption crash fixed in simulated eight-second loss, not actual lid-close testing. Source build still requires Xcode command line tools and Python.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own PC game data and European or North American v1.2 SPEED2.EXE matching the upstream hash; protected retail executables are unsupported.
+**Files needed**: Own PC installation data and an EU or North American v1.2 SPEED2.EXE matching the author hashes; protected retail executables are incompatible and the project does not remove protection.
 
-[Build instructions](https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md) · [Source](https://github.com/TalhaMudo/NFSU2Recomp)
+[Build instructions](https://github.com/TalhaMudo/NFSU2Recomp/blob/v2.10-2026.12.29/README.md) · [Source](https://github.com/TalhaMudo/NFSU2Recomp) · [v2.10-2026.12.29 author release](https://github.com/TalhaMudo/NFSU2Recomp/releases/tag/v2.10-2026.12.29)
 
 ---
 

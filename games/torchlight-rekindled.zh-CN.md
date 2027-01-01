@@ -10,15 +10,15 @@
 
 深入矿洞战斗、收集装备并培养宠物。以Xbox360版逻辑重实现的跨平台引擎。
 
-**平台**: Windows / Linux / Android12+ arm64 / Switch自制系统 / iOS（自行签名）
+**平台**: Windows、Linux、Android 12+ ARM64、Switch 自制系统、Switch 2（实验）、iOS（自行签名）
 
-**启动方式**: 可用发布包并放入自己的Pak.zip和音乐目录。源码构建需Git子模块、Python3/Pillow、CMake、Ninja及OGRE依赖，先准备依赖和OGRE，再按平台编译引擎；iOS用Xcode签名。
+**启动方式**: 1.2.1 提供 Windows/Linux ZIP、Android APK、Switch 与独立 Switch 2 ZIP；Switch 2 为实验包，仅已有适当自制运行环境，非普通商店版，作者只测试一台主机。iOS 仍需自行构建签名。原 CMake/Ninja/OGRE 源码路线保留。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
 **所需文件**: 自己的PC版或Xbox360版完整游戏Pak.zip/pak.zip；music目录用于音乐。PC资源使用仍在建设的基础界面，也可自备Xbox版界面文件。
 
-[构建说明](https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md) · [源码](https://github.com/GreenSwampDweller/torchlight-rekindled)
+[构建说明](https://github.com/GreenSwampDweller/torchlight-rekindled/blob/1.2.1/README.md) · [源码](https://github.com/GreenSwampDweller/torchlight-rekindled) · [1.2.1 作者发行](https://github.com/GreenSwampDweller/torchlight-rekindled/releases/tag/1.2.1)
 
 ---
 

@@ -8,19 +8,19 @@
 
 <sub>Cutscene screenshot from an upstream graphics-defect report · <a href="https://github.com/Zexyen/Witch-Time/issues/93">Image source</a></sub>
 
-Chain attacks, summon demons and fight through stages in a Windows and Linux recompilation of the Switch game. Visual defects and scene-dependent stutters remain possible.
+Chain attacks, summon demons and fight through stages in a desktop Switch recompilation; visual and scene-dependent performance defects remain possible.
 
-**Platform**: Windows 10/11 x64 / Linux; Vulkan
+**Platform**: Windows 10/11 x64, Linux x64/ARM64 (experimental), Apple Silicon macOS (experimental)
 
-**Run**: On Windows, extract the release ZIP, run witch-time.exe and select your decrypted dump folder for local generation. Linux release packages include build tools. Source builds need Rust/Cargo, Clang 19+/lld and SDL3, Vulkan, glslang, FFmpeg and OpenGL development libraries: build wtbuild, then run setup --dump as documented.
+**Run**: v1.6.2 provides Windows x64 and Linux x64 packages, experimental Linux ARM64 and Apple Silicon macOS DMG/tar.gz. Mac renders through MoltenVK. Author tested this version only on Linux RX 9070 XT; Mac/ARM64 devices unverified. Android remains in development with no released APK. Generate locally or build per documentation.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own compatible Bayonetta 3 dump with exefs and romfs folders; main build ID b47cc79b88b7091e. The project does not decrypt the game.
+**Files needed**: Your own compatible Bayonetta 3 (update 1.2.0); the owned exefs/romfs route remains supported. See README for other formats and verification requirements.
 
 **Added**: 2026-11-02
 
-[Build instructions](https://github.com/Zexyen/Witch-Time/blob/main/README.md) · [Source](https://github.com/Zexyen/Witch-Time)
+[Build instructions](https://github.com/Zexyen/Witch-Time/blob/v1.6.2/README.md) · [Source](https://github.com/Zexyen/Witch-Time) · [v1.6.2 author release](https://github.com/Zexyen/Witch-Time/releases/tag/v1.6.2)
 
 ---
 

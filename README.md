@@ -4,75 +4,55 @@
 
 <p align="center">Decompiled, recompiled, reimplemented and ported games, with previews and links to play, download or build them.</p>
 
-<p align="center"><b>306</b> games · <b>13</b> genres</p>
+<p align="center"><b>312</b> games · <b>13</b> genres</p>
 
-<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 61 · <a href="#genre-platformer">Platformers</a> 29 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 52 · <a href="#genre-role-playing">Role-playing</a> 41 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 19 · <a href="#genre-simulation">Simulation, management &amp; building</a> 15 · <a href="#genre-racing">Racing &amp; driving</a> 49 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-rhythm">Rhythm</a> 2 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 7 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 7 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
+<p align="center"><a href="#genre-action-adventure">Action &amp; adventure</a> 61 · <a href="#genre-platformer">Platformers</a> 31 · <a href="#genre-shooter">Shooters &amp; bullet hell</a> 53 · <a href="#genre-role-playing">Role-playing</a> 41 · <a href="#genre-strategy">Strategy &amp; tower defense</a> 20 · <a href="#genre-simulation">Simulation, management &amp; building</a> 15 · <a href="#genre-racing">Racing &amp; driving</a> 50 · <a href="#genre-fighting">Fighting</a> 13 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-rhythm">Rhythm</a> 2 · <a href="#genre-puzzle-casual">Puzzle &amp; casual</a> 7 · <a href="#genre-arcade-party">Arcade collections &amp; party</a> 7 · <a href="#genre-parkour">Bunny hopping &amp; surfing</a> 2</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-31)
+## Today’s additions (2027-01-01)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/ablindingnight/btdd-port/blob/HEAD/README.md#building-from-source"><img src="assets/thumbs/battletoads-double-dragon-port.jpg" alt="Battletoads &amp; Double Dragon · Pond to Pavement" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/ablindingnight/btdd-port/blob/HEAD/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Battletoads &amp; Double Dragon · Pond to Pavement&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>NES action game rebuilt for Windows/Linux</sup><br>
-<sup><a href="https://github.com/ablindingnight/btdd-port">Source</a> · <a href="games/battletoads-double-dragon-port.md">Details</a></sup>
+<a href="https://github.com/nekiklokan/bugslife-recomp/blob/HEAD/README.md#run-on-windows"><img src="assets/thumbs/bugs-life-ps1-recomp.jpg" alt="A Bug’s Life · PS1 Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/nekiklokan/bugslife-recomp/blob/HEAD/README.md#run-on-windows"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Bug’s Life · PS1 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 platformer recompiled for Windows/Linux</sup><br>
+<sup><a href="https://github.com/nekiklokan/bugslife-recomp">Source</a> · <a href="games/bugs-life-ps1-recomp.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/startuga/project-little-angels/blob/HEAD/README.md#building"><img src="assets/thumbs/bayonetta-2-little-angels.jpg" alt="Bayonetta 2 · Little Angels" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/startuga/project-little-angels/blob/HEAD/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bayonetta 2 · Little Angels&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch action recompilation for Windows</sup><br>
-<sup><a href="https://github.com/startuga/project-little-angels">Source</a> · <a href="games/bayonetta-2-little-angels.md">Details</a></sup>
+<a href="https://github.com/Torisutan/rayman3-pc-sdl/blob/HEAD/README.md#building"><img src="assets/thumbs/rayman3-sdl.jpg" alt="Rayman 3: Hoodlum Havoc · SDL3 Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Torisutan/rayman3-pc-sdl/blob/HEAD/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rayman 3: Hoodlum Havoc · SDL3 Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rayman 3 source port to Windows/Linux</sup><br>
+<sup><a href="https://github.com/Torisutan/rayman3-pc-sdl">Source</a> · <a href="games/rayman3-sdl.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/BTTFForever/atlantis-resurfaced/blob/HEAD/README.md#getting-started"><img src="assets/thumbs/atlantis-resurfaced.jpg" alt="Disney’s Atlantis · ReSurfaced" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/BTTFForever/atlantis-resurfaced/blob/HEAD/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Disney’s Atlantis · ReSurfaced&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS1 Atlantis rewritten natively for PC</sup><br>
-<sup><a href="https://github.com/BTTFForever/atlantis-resurfaced">Source</a> · <a href="games/atlantis-resurfaced.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/goodshepherd23/ApeEscape2-Recomp/blob/HEAD/README.md#play"><img src="assets/thumbs/ape-escape-2-recomp.jpg" alt="Ape Escape 2 · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/goodshepherd23/ApeEscape2-Recomp/blob/HEAD/README.md#play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ape Escape 2 · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 monkey-catching game on PC</sup><br>
-<sup><a href="https://github.com/goodshepherd23/ApeEscape2-Recomp">Source</a> · <a href="games/ape-escape-2-recomp.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/jeff-strutb/chronotrigger/blob/HEAD/README.md#the-native-game"><img src="assets/thumbs/chrono-trigger-native.jpg" alt="Chrono Trigger · Native Remaster" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/jeff-strutb/chronotrigger/blob/HEAD/README.md#the-native-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chrono Trigger · Native Remaster&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>SNES Chrono Trigger native desktop/mobile</sup><br>
-<sup><a href="https://github.com/jeff-strutb/chronotrigger">Source</a> · <a href="games/chrono-trigger-native.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/boruno-dev/champions-of-norrath-vita/blob/HEAD/README.md#start-here"><img src="assets/thumbs/champions-of-norrath-vita.jpg" alt="Champions of Norrath · Vita Port" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/boruno-dev/champions-of-norrath-vita/blob/HEAD/README.md#start-here"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Champions of Norrath · Vita Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>PS2 action RPG on PS Vita</sup><br>
-<sup><a href="https://github.com/boruno-dev/champions-of-norrath-vita">Source</a> · <a href="games/champions-of-norrath-vita.md">Details</a></sup>
+<a href="https://github.com/dodoflump/K3XPC/blob/HEAD/docs/BUILD.md"><img src="assets/thumbs/killzone3-k3xpc.jpg" alt="Killzone 3 · K3XPC Native Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dodoflump/K3XPC/blob/HEAD/docs/BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Killzone 3 · K3XPC Native Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 shooter recompiled for PC and Steam Deck</sup><br>
+<sup><a href="https://github.com/dodoflump/K3XPC">Source</a> · <a href="games/killzone3-k3xpc.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/woalexan/hi-octane202x/blob/HEAD/README.md#getting-started"><img src="assets/thumbs/hi-octane-202x.jpg" alt="Hi-Octane 202x" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/woalexan/hi-octane202x/blob/HEAD/README.md#getting-started"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hi-Octane 202x&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Futuristic racer engine rebuilt for Linux/PC</sup><br>
-<sup><a href="https://github.com/woalexan/hi-octane202x">Source</a> · <a href="games/hi-octane-202x.md">Details</a></sup>
+<a href="https://github.com/GeReV/dragonisles-decomp/blob/HEAD/README.md#building"><img src="assets/thumbs/dragon-isles-decomp.jpg" alt="Dragon Isles · DOS Reconstruction" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/GeReV/dragonisles-decomp/blob/HEAD/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dragon Isles · DOS Reconstruction&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS strategy game source reconstruction</sup><br>
+<sup><a href="https://github.com/GeReV/dragonisles-decomp">Source</a> · <a href="games/dragon-isles-decomp.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/yarlleyzin/Mamodo-Battles-Recompiled/blob/HEAD/README.md#quick-start"><img src="assets/thumbs/mamodo-battles-recompiled.jpg" alt="Gash Bell!! Yuujou Tag Battle 2 · Recompiled" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/yarlleyzin/Mamodo-Battles-Recompiled/blob/HEAD/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gash Bell!! Yuujou Tag Battle 2 · Recompiled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Japanese PS2 fighter recompiled for Windows</sup><br>
-<sup><a href="https://github.com/yarlleyzin/Mamodo-Battles-Recompiled">Source</a> · <a href="games/mamodo-battles-recompiled.md">Details</a></sup>
+<a href="https://github.com/Crinklestar84/MotorToon-Original/blob/HEAD/docs/developers.md"><img src="assets/thumbs/motor-toon-grand-prix-2.jpg" alt="Motor Toon Grand Prix 2 · Native Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Crinklestar84/MotorToon-Original/blob/HEAD/docs/developers.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Motor Toon Grand Prix 2 · Native Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 cartoon racer ported natively to PC</sup><br>
+<sup><a href="https://github.com/Crinklestar84/MotorToon-Original">Source</a> · <a href="games/motor-toon-grand-prix-2.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp/blob/HEAD/README.md#building-from-source"><img src="assets/thumbs/boom-boom-rocket-recomp.jpg" alt="Boom Boom Rocket · PC Recomp" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp/blob/HEAD/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Boom Boom Rocket · PC Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Xbox rhythm game recompiled for PC</sup><br>
-<sup><a href="https://github.com/CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp">Source</a> · <a href="games/boom-boom-rocket-recomp.md">Details</a></sup>
+<a href="https://github.com/dalves408/CapVSnk2EO-XB/blob/HEAD/README.md#build-it-yourself"><img src="assets/thumbs/cvs2-eo-recomp.jpg" alt="Capcom vs. SNK 2 EO · Native Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dalves408/CapVSnk2EO-XB/blob/HEAD/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Capcom vs. SNK 2 EO · Native Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox fighter recompiled for desktop/Android</sup><br>
+<sup><a href="https://github.com/dalves408/CapVSnk2EO-XB">Source</a> · <a href="games/cvs2-eo-recomp.md">Details</a></sup>
 </td>
 </tr>
 </table>
@@ -232,9 +212,9 @@
 <sup><a href="https://github.com/HayatoG/gr2_pc">Source</a> · <a href="games/gravity-rush2-pc.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="assets/thumbs/witch-time.jpg" alt="Bayonetta 3 · Witch Time" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Zexyen/Witch-Time/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bayonetta 3 · Witch Time&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch recompilation for Windows and Linux</sup><br>
+<a href="https://github.com/Zexyen/Witch-Time/blob/v1.6.2/README.md"><img src="assets/thumbs/witch-time.jpg" alt="Bayonetta 3 · Witch Time" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Zexyen/Witch-Time/blob/v1.6.2/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bayonetta 3 · Witch Time&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Switch action recompilation, experimental Mac</sup><br>
 <sup><a href="https://github.com/Zexyen/Witch-Time">Source</a> · <a href="games/witch-time.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
@@ -500,7 +480,7 @@
 
 ## Platformers
 
-29 games
+31 games
 
 <table>
 <tr>
@@ -611,19 +591,25 @@
 <sup><a href="https://github.com/ignzio/CB2-Online">Source</a> · <a href="games/crash-bandicoot-2-online.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/nekiklokan/bugslife-recomp/blob/HEAD/README.md#run-on-windows"><img src="assets/thumbs/bugs-life-ps1-recomp.jpg" alt="A Bug’s Life · PS1 Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/nekiklokan/bugslife-recomp/blob/HEAD/README.md#run-on-windows"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Bug’s Life · PS1 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 platformer recompiled for Windows/Linux</sup><br>
+<sup><a href="https://github.com/nekiklokan/bugslife-recomp">Source</a> · <a href="games/bugs-life-ps1-recomp.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/thumbs/conker-web.jpg" alt="Conker&#x27;s Bad Fur Day · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/CBFD-Recompiled-web/blob/main/README.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Conker&#x27;s Bad Fur Day · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WebGPU browser fork of the static recompilation</sup><br>
 <sup><a href="https://github.com/n64hub/CBFD-Recompiled-web">Source</a> · <a href="games/conker-web.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/thumbs/opengoal.jpg" alt="Jak and Daxter · OpenGOAL" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/open-goal/jak-project/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jak and Daxter · OpenGOAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Decompiled and recompiled for Windows and Linux</sup><br>
 <sup><a href="https://github.com/open-goal/jak-project">Source</a> · <a href="games/opengoal.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml"><img src="assets/thumbs/doukutsu-rs.jpg" alt="Cave Story · doukutsu-rs" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/doukutsu-rs/doukutsu-rs/blob/master/.github/workflows/ci.yml"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cave Story · doukutsu-rs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -636,14 +622,14 @@
 <sup>Author-released source, cross-platform</sup><br>
 <sup><a href="https://github.com/TerryCavanagh/VVVVVV">Source</a> · <a href="games/vvvvvv.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/banjo-web.jpg" alt="Banjo-Kazooie · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/BanjoRecomp-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Banjo-Kazooie · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>WebGPU browser fork of the static recompilation</sup><br>
 <sup><a href="https://github.com/n64hub/BanjoRecomp-web">Source</a> · <a href="games/banjo-web.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/thumbs/dk64-web.jpg" alt="Donkey Kong 64 · n64hub web fork" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/n64hub/Donkey-Kong-64-Recompiled-web/blob/main/BUILDING.md#the-web-page"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Donkey Kong 64 · n64hub web fork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -656,14 +642,14 @@
 <sup>3DS recompilation for homebrew Xbox 360</sup><br>
 <sup><a href="https://github.com/EduDicaseGameplay/NewSuperMarioBros2-X360">Source</a> · <a href="games/new-super-mario-bros-2-xbox-360.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/crash-bandicoot-3-recomp.jpg" alt="Crash Bandicoot 3: Warped · Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/BenGlut/CrashBandicoot3Recomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crash Bandicoot 3: Warped · Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS1 Crash Bandicoot 3 recompiled for desktop</sup><br>
 <sup><a href="https://github.com/BenGlut/CrashBandicoot3Recomp">Source</a> · <a href="games/crash-bandicoot-3-recomp.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/thumbs/rayman-ps1-recomp.jpg" alt="Rayman · PS1 Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/BenGlut/RaymanRecomp/blob/HEAD/README.md#play-in-four-steps"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rayman · PS1 Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -676,14 +662,14 @@
 <sup>PS Vita game recompiled for Android</sup><br>
 <sup><a href="https://github.com/BelmanteGu/SuperMeatBoyPSVitaRecomp">Source</a> · <a href="games/super-meat-boy-vita-android.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/rayman-legends-vita-android.jpg" alt="Rayman Legends · Android Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rayman Legends · Android Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PS Vita game recompiled for Android</sup><br>
 <sup><a href="https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp">Source</a> · <a href="games/rayman-legends-vita-android.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/thumbs/spelunky-vita-android.jpg" alt="Spelunky · Android Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/BelmanteGu/SpelunkyPSVitaRecomp/blob/HEAD/docs/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Spelunky · Android Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -696,6 +682,15 @@
 <sup>PS2 monkey-catching game on PC</sup><br>
 <sup><a href="https://github.com/goodshepherd23/ApeEscape2-Recomp">Source</a> · <a href="games/ape-escape-2-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Torisutan/rayman3-pc-sdl/blob/HEAD/README.md#building"><img src="assets/thumbs/rayman3-sdl.jpg" alt="Rayman 3: Hoodlum Havoc · SDL3 Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Torisutan/rayman3-pc-sdl/blob/HEAD/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rayman 3: Hoodlum Havoc · SDL3 Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Rayman 3 source port to Windows/Linux</sup><br>
+<sup><a href="https://github.com/Torisutan/rayman3-pc-sdl">Source</a> · <a href="games/rayman3-sdl.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -704,7 +699,7 @@
 
 ## Shooters & bullet hell
 
-52 games
+53 games
 
 <table>
 <tr>
@@ -889,6 +884,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/dodoflump/K3XPC/blob/HEAD/docs/BUILD.md"><img src="assets/thumbs/killzone3-k3xpc.jpg" alt="Killzone 3 · K3XPC Native Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dodoflump/K3XPC/blob/HEAD/docs/BUILD.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Killzone 3 · K3XPC Native Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS3 shooter recompiled for PC and Steam Deck</sup><br>
+<sup><a href="https://github.com/dodoflump/K3XPC">Source</a> · <a href="games/killzone3-k3xpc.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/thumbs/halo-3-summers-port.jpg" alt="Halo 3 · Native Port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo 3 · Native Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Decompilation-based native port, PC and Android</sup><br>
@@ -900,14 +901,14 @@
 <sup>3DS action shooter recompiled for modern systems</sup><br>
 <sup><a href="https://github.com/Angle-Brackets/UprisingRecompiled">Source</a> · <a href="games/kid-icarus-uprising-recompiled.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="assets/thumbs/gow2-santi.jpg" alt="Gears of War 2 · gow2-recomp" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/master/BUILDING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gears of War 2 · gow2-recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Xbox 360 recompilation for Windows</sup><br>
 <sup><a href="https://github.com/santiquiroz/gears-of-war-2-pc-port">Source</a> · <a href="games/gow2-santi.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/N0zoM1z0/th08/blob/main/docs/PLAY_LINUX.md#build-and-run-from-a-source-checkout"><img src="assets/thumbs/th08.jpg" alt="Touhou 8: Imperishable Night" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/N0zoM1z0/th08/blob/main/docs/PLAY_LINUX.md#build-and-run-from-a-source-checkout"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Touhou 8: Imperishable Night&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -920,14 +921,14 @@
 <sup>Windows recompilation of the original Xbox game</sup><br>
 <sup><a href="https://github.com/TGP482/007FRWL-XBERecomp">Source</a> · <a href="games/007-frwl-xbe.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="assets/thumbs/timesplitters-fp.jpg" alt="TimeSplitters: Future Perfect · Recomp" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc/blob/main/docs/development/building.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TimeSplitters: Future Perfect · Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Original Xbox port for Windows and Mac</sup><br>
 <sup><a href="https://github.com/TheDoffman/timesplitters-future-perfect-pc">Source</a> · <a href="games/timesplitters-fp.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="assets/thumbs/chupathingy.jpg" alt="Halo: Combat Evolved · Chupathingy" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/ChupathingyCE/chupathingyce/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo: Combat Evolved · Chupathingy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -940,14 +941,14 @@
 <sup>Early PS3 recompilation, first level playable</sup><br>
 <sup><a href="https://github.com/undecuple/project-pyrrhus">Source</a> · <a href="games/pyrrhus.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/thumbs/openmerc.jpg" alt="Soldier of Fortune · openMERC" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/sidreshot/openMERC/blob/v0.2.5/README.md#build-windows"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Soldier of Fortune · openMERC&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Yamagi Quake II-based rebuild, still incomplete</sup><br>
 <sup><a href="https://github.com/sidreshot/openMERC">Source</a> · <a href="games/openmerc.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/blob/HEAD/README.md#install"><img src="assets/thumbs/resistance-fall-of-man-recomp.jpg" alt="Resistance: Fall of Man · PC Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp/blob/HEAD/README.md#install"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Resistance: Fall of Man · PC Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -960,14 +961,14 @@
 <sup>Partial PS3 recompilation, mostly first level</sup><br>
 <sup><a href="https://github.com/undecuple/project-helghast">Source</a> · <a href="games/killzone3-helghast.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/thumbs/crusader-no-regret-reimplementation.jpg" alt="Crusader: No Regret" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp/blob/v1.63.0/README.md#building-from-source"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Crusader: No Regret&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Reimplementation with optional 3D lighting</sup><br>
 <sup><a href="https://github.com/sebsebseb1982/crusader-no-regret-decomp">Source</a> · <a href="games/crusader-no-regret-reimplementation.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/cheviman/sunset-port/blob/v1.0.3/README.md#building-it"><img src="assets/thumbs/sunset-riders-native.jpg" alt="Sunset Riders · Native port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/cheviman/sunset-port/blob/v1.0.3/README.md#building-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunset Riders · Native port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -980,14 +981,14 @@
 <sup>PS3 shooter recompiled for desktop</sup><br>
 <sup><a href="https://github.com/Simon3Sarkis/killzone-hd-pc-recomp">Source</a> · <a href="games/killzone-hd-pc-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/thumbs/th095.jpg" alt="Touhou 9.5: Shoot the Bullet" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/N0zoM1z0/th095/blob/main/docs/BUILD_MATCHING.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Touhou 9.5: Shoot the Bullet&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Reconstruction of the original Windows program</sup><br>
 <sup><a href="https://github.com/N0zoM1z0/th095">Source</a> · <a href="games/th095.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/thumbs/timesplitters2-native.jpg" alt="TimeSplitters 2 · Native PC Port" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TimeSplitters 2 · Native PC Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1000,14 +1001,14 @@
 <sup>Apple Silicon recompilation with Metal rendering</sup><br>
 <sup><a href="https://github.com/NightSightProductions/DOOM-Eternal-Recomp">Source</a> · <a href="games/doom-eternal-recomp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/thumbs/igi-re.jpg" alt="Project I.G.I. · IGI-RE" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/slickdaddyy/IGI-RE/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project I.G.I. · IGI-RE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Compilable C reconstruction for Windows</sup><br>
 <sup><a href="https://github.com/slickdaddyy/IGI-RE">Source</a> · <a href="games/igi-re.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/thumbs/house-of-the-dead-local-web-recomp.jpg" alt="The House of the Dead · Local web build" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web/blob/f126ad1b76e80caf2eca182cdd243fd0907d2a56/README.md#quick-start"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The House of the Dead · Local web build&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1020,14 +1021,14 @@
 <sup>C decompilation for the browser and Linux</sup><br>
 <sup><a href="https://github.com/awkto/virtua-cop-2-decomp">Source</a> · <a href="games/virtua-cop-2-web.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/thumbs/riddick-escape-from-butcher-bay-recompiled.jpg" alt="The Chronicles of Riddick: Escape from Butcher Bay · XBE Recomp" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Chronicles of Riddick: Escape from Butcher Bay · XBE Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Original Xbox recompilation for modern Windows</sup><br>
 <sup><a href="https://github.com/jeremybris/Riddick-Recompiled">Source</a> · <a href="games/riddick-escape-from-butcher-bay-recompiled.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/thumbs/the-typing-of-the-dead-todi18n.jpg" alt="The Typing of the Dead · TODi18n" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/todi18n/TODi18n/blob/main/README.md#development"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Typing of the Dead · TODi18n&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1040,21 +1041,20 @@
 <sup>Rust/Bevy rebuild for Linux and Windows</sup><br>
 <sup><a href="https://github.com/OpenRsG/GunZRs">Source</a> · <a href="games/gunzrs.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/thumbs/project-igi-reversed.jpg" alt="Project I.G.I. · Reversed" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/heaven-hm/project-igi-reversed/blob/0.0.2-alpha/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project I.G.I. · Reversed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Hybrid C11 reconstruction; macOS alpha</sup><br>
 <sup><a href="https://github.com/heaven-hm/project-igi-reversed">Source</a> · <a href="games/project-igi-reversed.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/thumbs/max-payne-re.jpg" alt="Max Payne · WebAssembly Recompilation" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Caliko06/maxpayne-re/blob/fbe7914f1228cbdb457a5b1a09cc684abb0b862d/README.md#build"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Max Payne · WebAssembly Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>x86-to-WebAssembly recompilation with WebGPU</sup><br>
 <sup><a href="https://github.com/Caliko06/maxpayne-re">Source</a> · <a href="games/max-payne-re.md">Details</a></sup>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1148,9 +1148,9 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/morerokk/MHGURecomp/blob/master/README.md"><img src="assets/thumbs/mhgu-recomp.jpg" alt="Monster Hunter Generations Ultimate · MHGU Recomp" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/morerokk/MHGURecomp/blob/master/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Monster Hunter Generations Ultimate · MHGU Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>Switch recompilation for Windows and Linux</sup><br>
+<a href="https://github.com/morerokk/MHGURecomp/blob/0.25.3/README.md"><img src="assets/thumbs/mhgu-recomp.jpg" alt="Monster Hunter Generations Ultimate · MHGU Recomp" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/morerokk/MHGURecomp/blob/0.25.3/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Monster Hunter Generations Ultimate · MHGU Recomp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Monster Hunter Switch recompilation</sup><br>
 <sup><a href="https://github.com/morerokk/MHGURecomp">Source</a> · <a href="games/mhgu-recomp.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
@@ -1220,8 +1220,8 @@
 <sup><a href="https://github.com/darokk/Fable-2-Recomp">Source</a> · <a href="games/fable-2-steam-deck-darokk.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/thumbs/torchlight-rekindled.jpg" alt="Torchlight · Rekindled" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Torchlight · Rekindled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/1.2.1/README.md"><img src="assets/thumbs/torchlight-rekindled.jpg" alt="Torchlight · Rekindled" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/GreenSwampDweller/torchlight-rekindled/blob/1.2.1/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Torchlight · Rekindled&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>Cross-platform engine based on Xbox 360 logic</sup><br>
 <sup><a href="https://github.com/GreenSwampDweller/torchlight-rekindled">Source</a> · <a href="games/torchlight-rekindled.md">Details</a></sup>
 </td>
@@ -1347,7 +1347,7 @@
 
 ## Strategy & tower defense
 
-19 games
+20 games
 
 <table>
 <tr>
@@ -1477,7 +1477,12 @@
 <sup>DOS strategy game rebuilt for modern desktops</sup><br>
 <sup><a href="https://github.com/OpenCol/OpenCol">Source</a> · <a href="games/sid-meiers-colonization-opencol.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/GeReV/dragonisles-decomp/blob/HEAD/README.md#building"><img src="assets/thumbs/dragon-isles-decomp.jpg" alt="Dragon Isles · DOS Reconstruction" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/GeReV/dragonisles-decomp/blob/HEAD/README.md#building"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dragon Isles · DOS Reconstruction&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>DOS strategy game source reconstruction</sup><br>
+<sup><a href="https://github.com/GeReV/dragonisles-decomp">Source</a> · <a href="games/dragon-isles-decomp.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1595,7 +1600,7 @@
 
 ## Racing & driving
 
-49 games
+50 games
 
 <table>
 <tr>
@@ -1700,8 +1705,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="assets/thumbs/nfsu2-mac.jpg" alt="Need for Speed: Underground 2 · Apple Silicon port" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/main/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Underground 2 · Apple Silicon port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/v2.10-2026.12.29/README.md"><img src="assets/thumbs/nfsu2-mac.jpg" alt="Need for Speed: Underground 2 · Apple Silicon port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/TalhaMudo/NFSU2Recomp/blob/v2.10-2026.12.29/README.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Need for Speed: Underground 2 · Apple Silicon port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>PC version recompiled natively for Apple Silicon</sup><br>
 <sup><a href="https://github.com/TalhaMudo/NFSU2Recomp">Source</a> · <a href="games/nfsu2-mac.md">Details</a></sup>
 </td>
@@ -1925,7 +1930,12 @@
 <sup>Hover racing engine ported to desktop/mobile</sup><br>
 <sup><a href="https://github.com/nivaldomcj/acespeeder">Source</a> · <a href="games/acespeeder-port.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/Crinklestar84/MotorToon-Original/blob/HEAD/docs/developers.md"><img src="assets/thumbs/motor-toon-grand-prix-2.jpg" alt="Motor Toon Grand Prix 2 · Native Port" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/Crinklestar84/MotorToon-Original/blob/HEAD/docs/developers.md"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Motor Toon Grand Prix 2 · Native Port&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>PS1 cartoon racer ported natively to PC</sup><br>
+<sup><a href="https://github.com/Crinklestar84/MotorToon-Original">Source</a> · <a href="games/motor-toon-grand-prix-2.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1934,7 +1944,7 @@
 
 ## Fighting
 
-12 games
+13 games
 
 <table>
 <tr>
@@ -2016,6 +2026,16 @@
 <sup>Japanese PS2 fighter recompiled for Windows</sup><br>
 <sup><a href="https://github.com/yarlleyzin/Mamodo-Battles-Recompiled">Source</a> · <a href="games/mamodo-battles-recompiled.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/dalves408/CapVSnk2EO-XB/blob/HEAD/README.md#build-it-yourself"><img src="assets/thumbs/cvs2-eo-recomp.jpg" alt="Capcom vs. SNK 2 EO · Native Recompilation" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/dalves408/CapVSnk2EO-XB/blob/HEAD/README.md#build-it-yourself"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Capcom vs. SNK 2 EO · Native Recompilation&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>Xbox fighter recompiled for desktop/Android</sup><br>
+<sup><a href="https://github.com/dalves408/CapVSnk2EO-XB">Source</a> · <a href="games/cvs2-eo-recomp.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
