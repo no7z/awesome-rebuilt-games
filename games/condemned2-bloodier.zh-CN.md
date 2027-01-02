@@ -12,7 +12,7 @@
 
 **平台**: Windows 10/11（64 位）、Linux x86-64（实验性）
 
-**启动方式**: 解压对应发布包，在启动器选好光盘镜像和标题更新，再选择 Prepare game 和 Play。Windows 也可用 Clang、CMake、Ninja 和 Windows SDK 按指南从源码构建。
+**启动方式**: v0.5.1 提供 Windows ZIP、实验性 Linux AppImage，可选择已挂载 microSD 或已有安装位置。 解压对应发布包，在启动器选好光盘镜像和标题更新，再选择 Prepare game 和 Play。Windows 也可用 Clang、CMake、Ninja 和 Windows SDK 按指南从源码构建。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
@@ -20,7 +20,7 @@
 
 **收录**: 2026-11-30
 
-[构建说明](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain) · [源码](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition) · [下载 0.3 发布包](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/tag/v0.3)
+[构建说明](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.5.1/README.md) · [源码](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition) · [v0.5.1 作者发行](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/tag/v0.5.1)
 
 ---
 

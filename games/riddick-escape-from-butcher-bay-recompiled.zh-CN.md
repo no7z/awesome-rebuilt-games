@@ -8,11 +8,11 @@
 
 <sub>作者发布的监狱场景画面 · <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/fov-110.png">图片来源</a></sub>
 
-用潜行与第一人称战斗逃离监狱。此项目将初代 Xbox 版重编译到现代 Windows。
+用潜行和第一人称战斗逃离监狱，初代 Xbox 版重编译至 Windows/Linux。
 
-**平台**: Windows 10/11 x64，显卡需支持 Direct3D 11/12 或 Vulkan 1.3
+**平台**: Windows 10/11 x64、Linux x64（glibc 2.35+、Vulkan）
 
-**启动方式**: 解压后打开 Riddick.exe 并选择游戏文件，首次启动会本地构建。源码使用 Visual Studio 2022、Clang 和 CMake，按文档运行 build.bat。
+**启动方式**: v1.5.1 提供 Linux x64 tar.xz，解包将自有美版资源放入 assets 并启动 Riddick，本机首次生成；Vulkan only，不含 D3D12 的 FSR/XeSS。 解压后打开 Riddick.exe 并选择游戏文件，首次启动会本地构建。源码使用 Visual Studio 2022、Clang 和 CMake，按文档运行 build.bat。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
@@ -20,7 +20,7 @@
 
 **收录**: 2026-12-07
 
-[构建说明](https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building) · [源码](https://github.com/jeremybris/Riddick-Recompiled) · [下载发布包](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.2.0)
+[构建说明](https://github.com/jeremybris/Riddick-Recompiled/blob/v1.5.1/README.md) · [源码](https://github.com/jeremybris/Riddick-Recompiled) · [v1.5.1 作者发行](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.5.1)
 
 ---
 

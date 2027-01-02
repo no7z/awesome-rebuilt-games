@@ -6,13 +6,13 @@
 
 <img src="../assets/screenshots/phantom-hourglass-recomp.jpg" alt="The Legend of Zelda: Phantom Hourglass · Recomp" width="760">
 
-<sub>Temple gameplay screenshot from the project author · <a href="https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/docs/images/pc-16x9-gpu.jpg">Image source</a></sub>
+<sub>Temple gameplay screenshot from the project author · <a href="https://github.com/dguillot-gh/phantom-tracks/blob/v0.4.4/docs/images/pc-16x9-gpu.jpg">Image source</a></sub>
 
 Sail between islands and solve puzzles in temples in this recompilation of the Nintendo DS game’s ARM9 code for PC and Android.
 
-**Platform**: Windows 10/11 (64-bit), Linux x86-64, Android 8 or newer (arm64)
+**Platform**: Windows 10/11 x64, Linux x64 (test build), Android ARM64
 
-**Run**: On Windows or Android, open the platform release and select your ROM so the launcher can build the game locally. On Linux, build with Nix or follow the guide for CMake, Ninja, GCC and SDL3 dependencies.
+**Run**: Shared Phantom Tracks suite-v0.2.9 provides Windows EXE, Linux test AppImage and Android APK; suite and individual game versions differ. Import your own ROM and regenerate each game after upgrading. Source build under games/ph per current README.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
@@ -20,7 +20,7 @@ Sail between islands and solve puzzles in temples in this recompilation of the N
 
 **Added**: 2026-12-02
 
-[Build instructions](https://github.com/dguillot-gh/phantom-hourglass-recomp/blob/v0.4.4/README.md#building) · [Source](https://github.com/dguillot-gh/phantom-hourglass-recomp) · [Windows and Android release](https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/tag/v0.4.4)
+[Build instructions](https://github.com/dguillot-gh/phantom-tracks/blob/suite-v0.2.9/README.md) · [Source](https://github.com/dguillot-gh/phantom-tracks) · [suite-v0.2.9 author release](https://github.com/dguillot-gh/phantom-tracks/releases/tag/suite-v0.2.9)
 
 ---
 

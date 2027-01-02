@@ -12,7 +12,7 @@
 
 **平台**: Windows x64、Linux x86-64、Android 13+（ARM64 或 x86-64）、FreeBSD 15 amd64
 
-**启动方式**: 选取对应系统发布包，首次启动选择两张游戏光盘镜像。Linux 源码构建使用 Python、CMake、Ninja、SDL3 和 Vulkan 1.3。
+**启动方式**: v2026.12.30.0 增加拍照模式（房间、战斗或地图按 P / Select + ○），修复部分手机照明。 选取对应系统发布包，首次启动选择两张游戏光盘镜像。Linux 源码构建使用 Python、CMake、Ninja、SDL3 和 Vulkan 1.3。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
@@ -20,7 +20,7 @@
 
 **收录**: 2026-12-07
 
-[构建说明](https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md) · [源码](https://github.com/EtherAura/xenogears-pc) · [下载发布包](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.06.0)
+[构建说明](https://github.com/EtherAura/xenogears-pc/blob/v2026.12.30.0/README.md) · [源码](https://github.com/EtherAura/xenogears-pc) · [v2026.12.30.0 作者发行](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.30.0)
 
 ---
 

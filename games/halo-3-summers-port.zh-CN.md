@@ -10,9 +10,9 @@
 
 基于原版 Xbox 360 游戏反编译的原生移植，提供战役、分屏和多人模式。
 
-**平台**: Windows 与 Linux x86-64、Android ARM64，需 Vulkan 1.3
+**平台**: Windows/Linux x64、Android ARM64（Vulkan 1.3）、Apple Silicon macOS 13+（Metal 预览）
 
-**启动方式**: 取得对应系统的发布包，首次启动选取原版镜像或解包目录。桌面版也可用 Docker 或 Podman 按指南构建。
+**启动方式**: v0.14.2 提供 Apple Silicon macOS 13+ 预览包，Metal；作者报告修复 M1 MacBook Air 启动崩溃并适配 8GB。 取得对应系统的发布包，首次启动选取原版镜像或解包目录。桌面版也可用 Docker 或 Podman 按指南构建。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
@@ -20,7 +20,7 @@
 
 **收录**: 2026-12-06
 
-[构建说明](https://github.com/summers-aaron/halo-3/blob/master/README.md#building-from-source) · [源码](https://github.com/summers-aaron/halo-3) · [下载发布包](https://github.com/summers-aaron/halo-3/releases/tag/v0.9.5)
+[构建说明](https://github.com/summers-aaron/halo-3/blob/v0.14.2/README.md) · [源码](https://github.com/summers-aaron/halo-3) · [v0.14.2 作者发行](https://github.com/summers-aaron/halo-3/releases/tag/v0.14.2)
 
 ---
 

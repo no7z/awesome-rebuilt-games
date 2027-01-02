@@ -12,7 +12,7 @@
 
 **平台**: Windows 10/11 x64、Linux x64 与 Steam Deck、macOS 13.3+（Apple Silicon）、Android 9+（arm64，需 Vulkan）
 
-**启动方式**: 下载对应发布包并打开程序，在导入界面选择原版文件。启动器会获取 PS Vita 固件并在本机重编译。桌面端也可按源码指南用 Python、CMake、Ninja 和对应平台工具链构建。
+**启动方式**: v0.9.2 修复 Android 设置阶段自定义 Vulkan 驱动选择。 下载对应发布包并打开程序，在导入界面选择原版文件。启动器会获取 PS Vita 固件并在本机重编译。桌面端也可按源码指南用 Python、CMake、Ninja 和对应平台工具链构建。
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从项目的官方链接获取。
 
@@ -20,7 +20,7 @@
 
 **收录**: 2026-12-04
 
-[构建说明](https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/BUILDING.md) · [源码](https://github.com/vita-recomps/ss-delta) · [下载发布包](https://github.com/vita-recomps/ss-delta/releases/tag/v0.7.2) · [安装指南](https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/INSTALLING.md)
+[构建说明](https://github.com/vita-recomps/ss-delta/blob/v0.9.2/README.md) · [源码](https://github.com/vita-recomps/ss-delta) · [v0.9.2 作者发行](https://github.com/vita-recomps/ss-delta/releases/tag/v0.9.2) · [安装指南](https://github.com/vita-recomps/ss-delta/blob/v0.7.2/docs/INSTALLING.md)
 
 ---
 

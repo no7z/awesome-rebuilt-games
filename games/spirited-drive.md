@@ -12,7 +12,7 @@ Race classic sports cars on highways and circuits. Spirited Drive reimplements t
 
 **Platform**: Windows 10/11 x64, macOS 11+ on Intel or Apple silicon, and Linux x86-64. A local web build is also documented.
 
-**Run**: Download the release for your system and select your original disc, disc image or game folder on first launch. Build the desktop edition with Nix, CMake, Ninja and SDL3, or follow the Emscripten guide for a local web build.
+**Run**: 0.22.1 provides Windows, macOS and Linux packages and follows the sky, distant lightning and tape replay changes in 0.22.0 with additional fixes. Download the release for your system and select your original disc, disc image or game folder on first launch. Build the desktop edition with Nix, CMake, Ninja and SDL3, or follow the Emscripten guide for a local web build.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
@@ -20,7 +20,7 @@ Race classic sports cars on highways and circuits. Spirited Drive reimplements t
 
 **Added**: 2026-12-04
 
-[Build instructions](https://github.com/BytesNRust/spirited-drive/blob/v0.13.1/docs/building.md) · [Source](https://github.com/BytesNRust/spirited-drive) · [Download release](https://github.com/BytesNRust/spirited-drive/releases/tag/v0.13.1)
+[Build instructions](https://github.com/BytesNRust/spirited-drive/blob/v0.22.1/README.md) · [Source](https://github.com/BytesNRust/spirited-drive) · [v0.22.1 author release](https://github.com/BytesNRust/spirited-drive/releases/tag/v0.22.1)
 
 ---
 

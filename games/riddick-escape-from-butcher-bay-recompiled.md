@@ -8,11 +8,11 @@
 
 <sub>Prison scene captured by the project author · <a href="https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/fov-110.png">Image source</a></sub>
 
-Use stealth and first-person combat to escape a prison colony. This project recompiles the original Xbox game for modern Windows.
+Escape prison using stealth and first-person combat; original Xbox recompilation for Windows/Linux.
 
-**Platform**: Windows 10/11 x64 with Direct3D 11/12 or Vulkan 1.3
+**Platform**: Windows 10/11 x64, Linux x64 (glibc 2.35+, Vulkan)
 
-**Run**: Unpack the release, run Riddick.exe and select your game files to build locally on first launch. Source builds use Visual Studio 2022, Clang, CMake and build.bat.
+**Run**: v1.5.1 adds Linux x64 tar.xz; extract, place owned US game data in assets and start Riddick to compile locally. Vulkan only, without the D3D12 FSR/XeSS features. Unpack the release, run Riddick.exe and select your game files to build locally on first launch. Source builds use Visual Studio 2022, Clang, CMake and build.bat.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
@@ -20,7 +20,7 @@ Use stealth and first-person combat to escape a prison colony. This project reco
 
 **Added**: 2026-12-07
 
-[Build instructions](https://github.com/jeremybris/Riddick-Recompiled/blob/v1.2.0/README.md#building) · [Source](https://github.com/jeremybris/Riddick-Recompiled) · [Download release](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.2.0)
+[Build instructions](https://github.com/jeremybris/Riddick-Recompiled/blob/v1.5.1/README.md) · [Source](https://github.com/jeremybris/Riddick-Recompiled) · [v1.5.1 author release](https://github.com/jeremybris/Riddick-Recompiled/releases/tag/v1.5.1)
 
 ---
 

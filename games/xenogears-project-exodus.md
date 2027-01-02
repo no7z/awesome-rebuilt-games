@@ -12,7 +12,7 @@ A port based on the original game logic, with story exploration, turn-based batt
 
 **Platform**: Windows x64, Linux x86-64, Android 13+ (ARM64 or x86-64), FreeBSD 15 amd64
 
-**Run**: Get the release for your platform and select your two disc images on first launch. Linux source builds use Python, CMake, Ninja, SDL3 and Vulkan 1.3.
+**Run**: v2026.12.30.0 adds photo mode (P or Select + Circle in rooms, battles or maps) and fixes lighting on some phones. Get the release for your platform and select your two disc images on first launch. Linux source builds use Python, CMake, Ninja, SDL3 and Vulkan 1.3.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
@@ -20,7 +20,7 @@ A port based on the original game logic, with story exploration, turn-based batt
 
 **Added**: 2026-12-07
 
-[Build instructions](https://github.com/EtherAura/xenogears-pc/blob/v2026.12.06.0/docs/building.md) · [Source](https://github.com/EtherAura/xenogears-pc) · [Download release](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.06.0)
+[Build instructions](https://github.com/EtherAura/xenogears-pc/blob/v2026.12.30.0/README.md) · [Source](https://github.com/EtherAura/xenogears-pc) · [v2026.12.30.0 author release](https://github.com/EtherAura/xenogears-pc/releases/tag/v2026.12.30.0)
 
 ---
 

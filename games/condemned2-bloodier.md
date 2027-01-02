@@ -12,7 +12,7 @@ Investigate crime scenes and fight enemies at close range in this PC recompilati
 
 **Platform**: Windows 10/11 (64-bit), Linux x86-64 (experimental)
 
-**Run**: Extract the package for your platform, select your disc image and title update in the launcher, then choose Prepare game and Play. For a Windows source build, follow the guide using Clang, CMake, Ninja and the Windows SDK.
+**Run**: v0.5.1 has a Windows ZIP and experimental Linux AppImage, with mounted microSD or existing install location options. Extract the package for your platform, select your disc image and title update in the launcher, then choose Prepare game and Play. For a Windows source build, follow the guide using Clang, CMake, Ninja and the Windows SDK.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
@@ -20,7 +20,7 @@ Investigate crime scenes and fight enemies at close range in this PC recompilati
 
 **Added**: 2026-11-30
 
-[Build instructions](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.3/docs/BUILDING.md#windows-toolchain) · [Source](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition) · [Download v0.3](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/tag/v0.3)
+[Build instructions](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/blob/v0.5.1/README.md) · [Source](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition) · [v0.5.1 author release](https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition/releases/tag/v0.5.1)
 
 ---
 

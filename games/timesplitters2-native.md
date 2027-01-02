@@ -6,21 +6,21 @@
 
 <img src="../assets/screenshots/timesplitters2-native.jpg" alt="TimeSplitters 2 · Native PC Port" width="760">
 
-<sub>Upstream screenshot of the Siberia level · <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md">Image source</a></sub>
+<sub>Upstream screenshot of the Siberia level · <a href="https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/blob/main/README.md">Image source</a></sub>
 
 Travel across eras in a first-person shooter with story missions, arcade challenges and split-screen co-op. This project recompiles the PS2 edition.
 
-**Platform**: Linux x86-64, Steam Deck
+**Platform**: Windows 10/11 x64, Linux x64, Steam Deck
 
-**Run**: Download and extract the Linux tar.xz package, with python3 installed. Run ./TS2-Recomp.sh, select your ISO, let the bundled tools build locally, then press Play. On Steam Deck, set it up in Desktop Mode and add TS2-SteamDeck.sh to Steam.
+**Run**: v1.6.10 provides Windows ZIP and Linux tar.xz; unpack, open the launcher and import your disc to generate locally. Follow Steam Deck instructions. Author reports online compatibility with 1.6.8/1.6.9.
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the project’s official links.
 
-**Files needed**: Your own USA PS2 disc ISO, SLUS-203.14.
+**Files needed**: Your own compatible US or PAL PS2 disc.
 
 **Added**: 2026-11-11
 
-[Build instructions](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp/blob/main/README.md#play-it-in-3-minutes) · [Source](https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp)
+[Build instructions](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/blob/v1.6.10/README.md) · [Source](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck) · [v1.6.10 author release](https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/releases/tag/v1.6.10)
 
 ---
 
